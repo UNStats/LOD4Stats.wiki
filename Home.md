@@ -2,42 +2,11 @@ This repository contains documentation of a proof-of-concept linked data infrast
 
 The following resources are currently exposed, and described in detail in the corresponding WIki pages.
 
-[[SDG Ontology]]:
-
-[sdgs-ontology.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdgs-ontology.ttl)
-
-
-<br> 
-
-[[SDG knowledge organization system]]:
-
-[sdgs-ontology.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdgs-kos.ttl)
-
-<br>
-
-[[Knowledge / ontology browser]]:
-
-http://35.231.89.123:1979/vocbench3
-
-`user: sdg-guest@epistemik.co`
-
-`pswd: provided on request`
-
-<br> 
-
-[[SPARQL endpoint]]:
-
-http://35.231.89.123:7200
-
-`user: sdg-guest`
-
-`pswd: provided on request`
-
-<br>
-
-[[GraphQL endpoint]]:
-
-http://35.231.89.123:8080/graphiql
+* [[SDG ontology]]
+* [[SDG knowledge organization system]]
+* [[Knowledge / ontology browser]]
+* [[SPARQL endpoint]]
+* [[GraphQL endpoint]]
 
 
 
