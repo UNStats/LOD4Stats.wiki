@@ -4,7 +4,7 @@ The following resources are currently exposed and described in detail on the cor
 
 * [[SDG ontology]]
 * [[SDG knowledge organization system]]
-* [[Knowledge / ontology browser]]
+* [[Knowledge browser]]
 * [[SPARQL endpoint]]
 * [[GraphQL endpoint]]
 
