@@ -1,4 +1,4 @@
-An example description of a dataset in `schema.org` to enable indexing by Google Dataset Search engine.
+An example description of a dataset in `schema.org` to enable indexing by [Google Dataset Search](https://toolbox.google.com/datasetsearch) engine.
 
 ```
 {
