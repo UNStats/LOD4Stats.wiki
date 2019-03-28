@@ -1,4 +1,4 @@
-[GraphQL](https://graphql.org/) is a query language and a query execution runtime that can be usefully adapted to act as a JSON-LD API for serving linked data. As an example we have exposed a GraphQL endpoint for querying the [[SDG knowledge organisation system]] at:
+[GraphQL](https://graphql.org/) is a query language and a query execution runtime that can be usefully adapted to act as a JSON-LD API for serving linked data. As an example we have exposed a GraphQL endpoint for querying the [[SDG knowledge organization system]] at:
 
 * UI: http://35.231.89.123:8080/graphiql
 * Server: http://35.231.89.123:8080/graphql
