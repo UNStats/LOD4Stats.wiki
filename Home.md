@@ -2,7 +2,6 @@ This repository contains documentation of a proof-of-concept linked data infrast
 
 The following resources are currently exposed and described in detail on the corresponding Wiki pages.
 
-* [[SDG ontology]]
 * [[SDG knowledge organization system]]
 * [[Knowledge browser]]
 * [[SPARQL endpoint]]
