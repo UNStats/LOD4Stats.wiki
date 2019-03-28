@@ -186,7 +186,8 @@ curl -X POST \
             "label": "recommendation",
             "start": 124,
             "end": 125
-        }
+        },
+        ...
     ]
 }
 ```
