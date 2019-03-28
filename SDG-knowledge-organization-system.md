@@ -7,4 +7,4 @@ The SDG ontology is formalizes the basic schema of the SDG goal-target-indicator
 
 ![SDG ontology.](https://github.com/UNStats/LOD4Stats/raw/master/docs/ontology.png)
 
-The SDG kos data describes all instances of the goal-target-indicator-series hierarchy and (a selection of) their tags from UNBIS and EuroVoc taxonomies (see also: [[Tagging information resources]]
+The SDG kos data describes all instances of the goal-target-indicator-series hierarchy, also including (a selection of) their tags from UNBIS and EuroVoc taxonomies (see also: [[Tagging information resources]]).
