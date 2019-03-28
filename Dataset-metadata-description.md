@@ -1,4 +1,4 @@
-An example description of a dataset in [schema.org](http://schema.org) to enable indexing by [Google Dataset Search](https://toolbox.google.com/datasetsearch) engine.
+An example description of a dataset in [schema.org](http://schema.org) as a JSON-LD object, to be included as a structured data markup in the code of a static HTML website. This example follows the [guidelines](https://developers.google.com/search/docs/data-types/dataset) by Google, aimed to facilitate indexing datasets by [Google Dataset Search](https://toolbox.google.com/datasetsearch) engine. 
 
 ```
 {
@@ -6,6 +6,7 @@ An example description of a dataset in [schema.org](http://schema.org) to enable
   "@type":"Dataset",
   "name":"Series SG_HAZ_CMRMNTRL: Compliance with the Montreal Protocol on hazardous waste and other chemicals.",
   "description":"Series SG_HAZ_CMRMNTRL (Indicator 12.4.1): Compliance with the Montreal Protocol on hazardous waste and other chemicals.",
+  "identifier": "SG_HAZ_CMRMNTRL",
   "version": " 2018.Q2.G.01",
   "url":"http://data.un.org/kos/sdg/SG_HAZ_CMRMNTRL",
   "sameAs":"http://www.sdg.org/datasets/aa7580f18abc4ba39980a815a936040b_0",
