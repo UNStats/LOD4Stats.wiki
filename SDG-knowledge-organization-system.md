@@ -13,5 +13,6 @@ The SDG kos data describes all instances of the goal-target-indicator-series hie
 
 These resources can be accessed and queried in the following ways:
 
-1. via the VocBench knowledge editor, available at http://35.231.89.123:1979/vocbench3 (user & password at request).
-2. via a live SPARQL endpoint 
+1. via the VocBench knowledge editor, available at http://35.231.89.123:1979/vocbench3 (user & password at request);
+2. via the GraphDB (RDF store) dashboard and the corresponding SPARQL endpoint, available at http://35.231.89.123:7200 (user & password at request);
+3. via a GraphQL endpoint (see: [[GraphQL endpoint]]).
