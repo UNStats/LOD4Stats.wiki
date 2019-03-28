@@ -8,3 +8,10 @@ The SDG ontology is formalizes the basic schema of the SDG goal-target-indicator
 ![SDG ontology.](https://github.com/UNStats/LOD4Stats/raw/master/docs/ontology.png)
 
 The SDG kos data describes all instances of the goal-target-indicator-series hierarchy, also including (a selection of) their tags from UNBIS and EuroVoc taxonomies (see also: [[Tagging information resources]]).
+
+## Access and querying
+
+These resources can be accessed and queried in the following ways:
+
+1. via the VocBench knowledge editor, available at http://35.231.89.123:1979/vocbench3 (user & password at request).
+2. via a live SPARQL endpoint 
