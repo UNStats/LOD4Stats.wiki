@@ -1,4 +1,7 @@
-```{
+[GraphQL](https://graphql.org/) is a query language and a query execution runtime that can be usefully adapted to act as a JSON-LD API for serving linked data. As an example
+
+```
+{
   Indicator_GET {
     _id
     label(contains: "waste")
