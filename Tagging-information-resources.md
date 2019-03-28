@@ -8,6 +8,7 @@ Different types of digital information resources (e.g., datasets, documents, SDG
 
 Such annotations facilitate semantic search and content linking (see [[Content linking]]). 
 
+![Tagging information resources.](https://github.com/UNStats/LOD4Stats/raw/master/docs/keyword-inference.png)
 
 
 
