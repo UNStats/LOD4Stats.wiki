@@ -87,7 +87,7 @@ The following [JSON-LD](https://json-ld.org/spec/latest/json-ld/) object present
 }
 ```
 
-## Access and querying
+### Access and querying
 
 The SDG knowledge resources can be accessed and queried using the following tools and services:
 
