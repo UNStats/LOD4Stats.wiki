@@ -31,15 +31,24 @@ The following JSON-LD object presents an example description of an SDG target 01
         "subject": "http://purl.org/dc/terms/subject",
         "notation": "http://www.w3.org/2004/02/skos/core#notation",
         "prefLabel": "http://www.w3.org/2004/02/skos/core#prefLabel",
-        "hasIndicator": "http://data.un.org/ontology/sdg#hasIndicator",
-        "label": "http://www.w3.org/2004/02/skos/core#prefLabel"
+        "inScheme": "http://www.w3.org/2004/02/skos/core#inScheme",
+        "exactMatch": "http://www.w3.org/2004/02/skos/core#exactMatch",
+        "hasIndicator": "http://data.un.org/ontology/sdg#hasIndicator"
     },
     "@id": "http://data.un.org/kos/sdg/01.01",
-    "@type": "http://data.un.org/ontology/sdg#Target",
-    "label": "01.01 By 2030, eradicate extreme poverty for all people everywhere, currently measured as people living on less than $1.25 a day",
+    "@type": [
+        "http://data.un.org/ontology/sdg#Target",
+        "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "prefLabel": "01.01 By 2030, eradicate extreme poverty for all people everywhere, currently measured as people living on less than $1.25 a day",
     "hasIndicator": [
         {
             "@id": "http://data.un.org/kos/sdg/C010101"
+        }
+    ],
+    "exactMatch": [
+        {
+            "@id": "http://purl.unep.org/sdg/SDGIO_00000057"
         }
     ],
     "subject": [
@@ -71,7 +80,10 @@ The following JSON-LD object presents an example description of an SDG target 01
     "notation": [
         "01.01",
         "1.1"
-    ]
+    ],
+    "inScheme": {
+        "@id": "http://data.un.org/kos/sdg"
+    }
 }
 ```
 
