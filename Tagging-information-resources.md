@@ -313,9 +313,6 @@ In the following example, all `subject` values of the indicator `01.03.01` are *
 }
 ```
 
-(try: [GraphQL query](http://35.231.89.123:8080/graphiql?query=%7B%0A%20%20Indicator_GET_BY_ID(uris%3A%5B%22http%3A%2F%2Fdata.un.org%2Fkos%2Fsdg%2FC010301%22%5D)%20%7B%0A%20%20%20%20_id%20%0A%20%20%20%20label%0A%20%20%20%20subject%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20prefLabel(lang%3A%22en%22)%0A%20%20%20%20%7D%0A%20%20%20%20keywords(lang%3A%22en%22)%0A%20%20%20%20hasSeries%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20label%0A%20%20%20%20%20%20subject%20%7B%0A%20%20%20%20%20%20%20%20_id%0A%20%20%20%20%20%20%20%20prefLabel(lang%3A%22en%22)%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20keywords(lang%3A%22en%22)%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A))
-
-
 In a number of cases, (semi-)automated concept extraction and text annotation tools can be usefully involved to simplify discovery of relevant concepts to annotate the content. One such simplistic service is exposed at the URL http://35.231.89.123:5000 add extracts UNBIS and EuroVoc concepts from snippets of text, e.g.:
 
 ```
