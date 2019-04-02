@@ -1,4 +1,4 @@
-This repository contains documentation and implementation guidelines for a proof-of-concept linked data infrastructure for describing, relating, and exposing information about diverse information resources relevant to UN SDGs: SDG entities, data series, documents, reference taxonomies and identifiers. 
+This repository contains documentation and implementation guidelines for a **proof-of-concept linked data infrastructure** for describing, relating, and exposing information about diverse **information resources relevant to UN SDGs**: SDG entities, data series, documents, reference taxonomies and identifiers. 
 
 Building on the principles of linked data, the infrastructure employs a selection of broadly supported, machine-accessible vocabularies, identifiers, and service types for representing and sharing the meaning of the information resources over the Web. 
 
