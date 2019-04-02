@@ -23,7 +23,7 @@ The SDG KOS data describes all _instance data_ of the goal-target-indicator-seri
 * the matching entities in the [SDG Interface Ontology](https://github.com/SDG-InterfaceOntology/sdgio), developed as another SDG-targeted linked data initiative within the UN structures;
 * the matching SDG Goals in [Wikidata](https://www.wikidata.org/wiki/Q7649586).
 
-The following JSON-LD object presents an example description of an SDG target 01.01 in SDG KOS dataset:
+The following [JSON-LD](https://json-ld.org/spec/latest/json-ld/) object presents an example description of an SDG target 01.01 in SDG KOS dataset:
 
 ```
 {
