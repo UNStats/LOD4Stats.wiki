@@ -23,6 +23,58 @@ The SDG KOS data describes all _instance data_ of the goal-target-indicator-seri
 * the matching entities in the [SDG Interface Ontology](https://github.com/SDG-InterfaceOntology/sdgio), developed as another SDG-targeted linked data initiative within the UN structures;
 * the matching SDG Goals in [Wikidata](https://www.wikidata.org/wiki/Q7649586).
 
+The following JSON-LD object presents an example description of an SDG target 01.01 in SDG KOS dataset:
+
+```
+{
+    "@context": {
+        "subject": "http://purl.org/dc/terms/subject",
+        "notation": "http://www.w3.org/2004/02/skos/core#notation",
+        "prefLabel": "http://www.w3.org/2004/02/skos/core#prefLabel",
+        "hasIndicator": "http://data.un.org/ontology/sdg#hasIndicator",
+        "label": "http://www.w3.org/2004/02/skos/core#prefLabel"
+    },
+    "@id": "http://data.un.org/kos/sdg/01.01",
+    "@type": "http://data.un.org/ontology/sdg#Target",
+    "label": "01.01 By 2030, eradicate extreme poverty for all people everywhere, currently measured as people living on less than $1.25 a day",
+    "hasIndicator": [
+        {
+            "@id": "http://data.un.org/kos/sdg/C010101"
+        }
+    ],
+    "subject": [
+        {
+            "@id": "http://metadata.un.org/thesaurus#1005064",
+            "prefLabel": "POVERTY"
+        },
+        {
+            "@id": "http://eurovoc.europa.eu/2281",
+            "prefLabel": "poverty"
+        },
+        {
+            "@id": "http://eurovoc.europa.eu/2062",
+            "prefLabel": "standard of living"
+        },
+        {
+            "@id": "http://metadata.un.org/thesaurus#1000544",
+            "prefLabel": "BASIC NEEDS"
+        },
+        {
+            "@id": "http://eurovoc.europa.eu/6781",
+            "prefLabel": "basic needs"
+        },
+        {
+            "@id": "http://metadata.un.org/thesaurus#1006166",
+            "prefLabel": "STANDARD OF LIVING"
+        }
+    ],
+    "notation": [
+        "01.01",
+        "1.1"
+    ]
+}
+```
+
 ## Access and querying
 
 The SDG knowledge resources can be accessed and queried using the following tools and services:
