@@ -55,7 +55,7 @@ To ease curation of annotations, **automated inference** can be used in order to
 
 ![Tagging information resources.](https://github.com/UNStats/LOD4Stats/raw/master/docs/keyword-inference.png)
 
-In the following example, all `subject` values of the indicator `01.03.01` are **inferred** to also be subjects of all the series associated with that indicator. This is justified as the indicator is semantically subsumed by its subsidiary series. Likewise, all `keywords` values are inferred from the `prefLabel` values of each associated UNBIS/EuroVoc concept.
+In the following example, all `subject` values of the indicator `01.03.01` are **inferred** to be at the same time subjects of all the series associated with that indicator. This is justified as the indicator is semantically subsumed by its subsidiary series. The series can, however, be associated with more specific subject annotations that are not propagated in the opposite direction, to the indicator. Analogically, all `keywords` values are inferred from the `prefLabel` values of each associated subject.
 
 ```
 {
@@ -313,7 +313,7 @@ In the following example, all `subject` values of the indicator `01.03.01` are *
 }
 ```
 
-[GraphQL query](http://35.231.89.123:8080/graphiql?query=%7B%0A%20%20Indicator_GET_BY_ID(uris%3A%5B%22http%3A%2F%2Fdata.un.org%2Fkos%2Fsdg%2FC010301%22%5D)%20%7B%0A%20%20%20%20_id%20%0A%20%20%20%20label%0A%20%20%20%20subject%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20prefLabel(lang%3A%22en%22)%0A%20%20%20%20%7D%0A%20%20%20%20keywords(lang%3A%22en%22)%0A%20%20%20%20hasSeries%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20label%0A%20%20%20%20%20%20subject%20%7B%0A%20%20%20%20%20%20%20%20_id%0A%20%20%20%20%20%20%20%20prefLabel(lang%3A%22en%22)%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20keywords(lang%3A%22en%22)%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A)
+(try: [GraphQL query](http://35.231.89.123:8080/graphiql?query=%7B%0A%20%20Indicator_GET_BY_ID(uris%3A%5B%22http%3A%2F%2Fdata.un.org%2Fkos%2Fsdg%2FC010301%22%5D)%20%7B%0A%20%20%20%20_id%20%0A%20%20%20%20label%0A%20%20%20%20subject%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20prefLabel(lang%3A%22en%22)%0A%20%20%20%20%7D%0A%20%20%20%20keywords(lang%3A%22en%22)%0A%20%20%20%20hasSeries%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20label%0A%20%20%20%20%20%20subject%20%7B%0A%20%20%20%20%20%20%20%20_id%0A%20%20%20%20%20%20%20%20prefLabel(lang%3A%22en%22)%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20keywords(lang%3A%22en%22)%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A))
 
 
 In a number of cases, (semi-)automated concept extraction and text annotation tools can be usefully involved to simplify discovery of relevant concepts to annotate the content. One such simplistic service is exposed at the URL http://35.231.89.123:5000 add extracts UNBIS and EuroVoc concepts from snippets of text, e.g.:
