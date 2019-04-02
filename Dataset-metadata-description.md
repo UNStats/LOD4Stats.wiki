@@ -3,9 +3,12 @@ The metadata of each _dataset_ associated with an SDG indicator should be descri
 * [Data Catalog Vocabulary](https://www.w3.org/TR/vocab-dcat/)
 * [schema.org](http://schema.org)
 
-Such descriptions serve to provide an essential linkage between the SDG KOS instances 
+Such metadata descriptions serve to provide an essential linkage between the abstract SDG entities, as represented in the SDG KOS, and the actual data relevant to their monitoring. This metadata can be then served via:
 
-An example description of a dataset in [schema.org](http://schema.org) as a [JSON-LD](https://json-ld.org/spec/latest/json-ld/) object, to be included as a structured data markup in the code of a static HTML website about that dataset. This example follows the [guidelines](https://developers.google.com/search/docs/data-types/dataset) by Google, aimed to facilitate indexing datasets by [Google Dataset Search](https://toolbox.google.com/datasetsearch) engine. 
+* JSON-LD-enabled APIs for applications;
+* as structured data markup in the code of static HTML websites about those datasets, to facilitate indexing datasets by [Google Dataset Search](https://toolbox.google.com/datasetsearch) engine. 
+
+An example description of a dataset in [schema.org](http://schema.org) as a [JSON-LD](https://json-ld.org/spec/latest/json-ld/) object is presented below. It follows the [guidelines](https://developers.google.com/search/docs/data-types/dataset) by Google Dataset Search. 
 
 
 (_cf._ [dataset-description.json](https://github.com/UNStats/LOD4Stats/blob/master/docs/dataset-description.json))
