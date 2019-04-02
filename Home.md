@@ -2,12 +2,7 @@ This repository contains documentation of a proof-of-concept linked data infrast
 
 Specifically, the following aspects are currently covered and described in detail on the corresponding Wiki pages.
 
-* [[SDG knowledge organization system]]
-* [[Dataset metadata description]]
-* [[Tagging information resources]]
-* [[Content linking]]
+<br>
 
-
-
-
+<img src="docs/overview-figure.png" alt="figure">
 
