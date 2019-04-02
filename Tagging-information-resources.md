@@ -6,7 +6,9 @@ Different types of digital information resources (e.g., datasets, documents, SDG
 * [AGROVOC](http://aims.fao.org/vest-registry/vocabularies/agrovoc)
 * and others
 
-Such annotations facilitate semantic search and content linking (see: [[Content linking]]). The following examples demonstrates mapping from the SDG target 01.01 to UNBIS and EuroVoc taxonomies:
+Such annotations facilitate content cataloging, semantic search, and content linking (see: [[Content linking]]). 
+
+The following example demonstrates a sample of UNBIS and EuroVoc annotations over the SDG target 01.01:
 
 ```
 {
