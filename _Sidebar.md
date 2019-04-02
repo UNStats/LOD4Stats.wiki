@@ -1,6 +1,6 @@
 # Overview 
 
-[[Home]]
+- [[Home]]
 
 # Contents
 
