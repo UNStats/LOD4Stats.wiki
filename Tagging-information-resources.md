@@ -51,6 +51,8 @@ The following example demonstrates a sample of UNBIS and EuroVoc annotations ove
 }
 ```
 
+### Inference
+
 To ease curation of annotations, **automated inference** can be used in order to propagate relevant tags from more generic to more specific content (e.g., from goals, to targets, to indicators, to series). Similarly, textual keywords can be inferred from the labels of annotation concepts. These basic inference patterns are depicted in the following figure:
 
 ![Tagging information resources.](https://github.com/UNStats/LOD4Stats/raw/master/docs/keyword-inference.png)
@@ -312,6 +314,8 @@ In the following example, all `subject` values of the indicator `01.03.01` are *
     ]
 }
 ```
+
+### Concept extraction
 
 In a number of cases, (semi-)automated concept extraction and text annotation tools can be usefully involved to simplify discovery of relevant concepts to annotate the content. One such simplistic service is exposed at the URL http://35.231.89.123:5000 add extracts UNBIS and EuroVoc concepts from snippets of text, e.g.:
 
