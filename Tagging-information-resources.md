@@ -1,5 +1,3 @@
-### Taxonomy subjects 
-
 Different types of digital information resources (e.g., datasets, documents, SDG entities) can be described (annotated/tagged) with concepts of relevant shared taxonomies, such as:
 
 * [UNBIS Thesaurus](http://metadata.un.org)
