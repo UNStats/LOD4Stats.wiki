@@ -2,7 +2,4 @@ This repository contains documentation of a proof-of-concept linked data infrast
 
 Specifically, the following aspects are currently covered and described in detail on the corresponding Wiki pages.
 
-<br>
-
-<img src="docs/overview-figure.png" alt="figure">
-
+![overview.](https://github.com/UNStats/LOD4Stats/raw/master/docs/overview-figure.png)
