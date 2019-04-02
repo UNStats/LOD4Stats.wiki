@@ -319,7 +319,9 @@ In the following example, all `subject` values of the indicator `01.03.01` are *
 
 ### Concept extraction
 
-In a number of cases, (semi-)automated concept extraction and text annotation tools can be usefully involved to simplify discovery of relevant concepts to annotate the content. One such simplistic service is exposed at the URL http://35.231.89.123:5000 add extracts UNBIS and EuroVoc concepts from snippets of text, e.g.:
+In a number of cases, (semi-)automated concept extraction and text annotation tools can be usefully involved to simplify discovery of relevant concepts to annotate the content. 
+
+A basic example of a service of this type is exposed at the URL http://35.231.89.123:5000. It extracts UNBIS and EuroVoc concepts from snippets of text, e.g.:
 
 ```
 curl -X POST \
@@ -509,3 +511,4 @@ curl -X POST \
 }
 ```
 
+As the URIs of the extracted concepts originate in the same vocabularies as those associated with the SDG entities, the approach generates indirect links between different types of content. 
