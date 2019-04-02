@@ -6,7 +6,48 @@ Different types of digital information resources (e.g., datasets, documents, SDG
 * [AGROVOC](http://aims.fao.org/vest-registry/vocabularies/agrovoc)
 * and others
 
-Such annotations facilitate semantic search and content linking (see also [[Content linking]]). 
+Such annotations facilitate semantic search and content linking (see: [[Content linking]]). The following examples demonstrates mapping from the SDG target 01.01 to UNBIS and EuroVoc taxonomies:
+
+```
+{
+    "@context": {
+        "subject": "http://purl.org/dc/terms/subject",
+        "prefLabel": "http://www.w3.org/2004/02/skos/core#prefLabel"
+    },
+    "@id": "http://data.un.org/kos/sdg/01.01",
+    "@type": [
+        "http://data.un.org/ontology/sdg#Target",
+        "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "prefLabel": "01.01 By 2030, eradicate extreme poverty for all people everywhere, currently measured as people living on less than $1.25 a day",
+    "subject": [
+        {
+            "@id": "http://metadata.un.org/thesaurus#1005064",
+            "prefLabel": "POVERTY"
+        },
+        {
+            "@id": "http://eurovoc.europa.eu/2281",
+            "prefLabel": "poverty"
+        },
+        {
+            "@id": "http://eurovoc.europa.eu/2062",
+            "prefLabel": "standard of living"
+        },
+        {
+            "@id": "http://metadata.un.org/thesaurus#1000544",
+            "prefLabel": "BASIC NEEDS"
+        },
+        {
+            "@id": "http://eurovoc.europa.eu/6781",
+            "prefLabel": "basic needs"
+        },
+        {
+            "@id": "http://metadata.un.org/thesaurus#1006166",
+            "prefLabel": "STANDARD OF LIVING"
+        }
+    ]
+}
+```
 
 To ease curation of annotations, automated inference can be used in order to propagate relevant tags from more generic to more specific content (e.g., from goals, to targets, to indicators, to series). Similarly, textual keywords can be inferred from the labels of annotation concepts. These basic inference patterns are depicted in the following figure:
 
