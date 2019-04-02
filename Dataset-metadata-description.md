@@ -1,3 +1,10 @@
+The metadata of each _dataset_ associated with an SDG indicator should be described using either (or both) of the vocabularies:
+
+* [Data Catalog Vocabulary](https://www.w3.org/TR/vocab-dcat/)
+* [schema.org](http://schema.org)
+
+Such descriptions serve to provide an essential linkage between the SDG KOS instances 
+
 An example description of a dataset in [schema.org](http://schema.org) as a [JSON-LD](https://json-ld.org/spec/latest/json-ld/) object, to be included as a structured data markup in the code of a static HTML website about that dataset. This example follows the [guidelines](https://developers.google.com/search/docs/data-types/dataset) by Google, aimed to facilitate indexing datasets by [Google Dataset Search](https://toolbox.google.com/datasetsearch) engine. 
 
 
