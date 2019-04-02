@@ -1,11 +1,10 @@
 # Overview
 
-[[Home]]
+1. [[Home]]
 
 # Contents
 
-1. [[SDG knowledge organization system]]
-
-2. [[Dataset metadata description]]
-
-3. [[Content linking]]
+2. [[SDG knowledge organization system]]
+3. [[Dataset metadata description]]
+4. [[Tagging information resources]]
+5. [[Content linking]]
