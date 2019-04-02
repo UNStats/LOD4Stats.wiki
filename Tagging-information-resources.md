@@ -51,11 +51,269 @@ The following example demonstrates a sample of UNBIS and EuroVoc annotations ove
 }
 ```
 
-To ease curation of annotations, automated inference can be used in order to propagate relevant tags from more generic to more specific content (e.g., from goals, to targets, to indicators, to series). Similarly, textual keywords can be inferred from the labels of annotation concepts. These basic inference patterns are depicted in the following figure:
+To ease curation of annotations, **automated inference** can be used in order to propagate relevant tags from more generic to more specific content (e.g., from goals, to targets, to indicators, to series). Similarly, textual keywords can be inferred from the labels of annotation concepts. These basic inference patterns are depicted in the following figure:
 
 ![Tagging information resources.](https://github.com/UNStats/LOD4Stats/raw/master/docs/keyword-inference.png)
 
+In the following example, all `subject` values of the indicator `01.03.01` are **inferred** to also be subjects of all the series associated with that indicator. This is justified as the indicator is semantically subsumed by its subsidiary series. Likewise, all `keywords` values are inferred from the `prefLabel` values of each associated UNBIS/EuroVoc concept.
 
+```
+{
+    "@context": {
+        "hasSeries": "http://data.un.org/ontology/sdg#hasSeries",
+        "keywords": "http://schema.org/keywords",
+        "subject": "http://purl.org/dc/terms/subject",
+        "prefLabel": "http://www.w3.org/2004/02/skos/core#prefLabel"
+    },
+    "@id": "http://data.un.org/kos/sdg/C010301",
+    "prefLabel": "01.03.01 Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",
+    "subject": [
+        {
+            "@id": "http://metadata.un.org/thesaurus#1005064",
+            "prefLabel": "POVERTY"
+        },
+        {
+            "@id": "http://eurovoc.europa.eu/2281",
+            "prefLabel": "poverty"
+        },
+        {
+            "@id": "http://eurovoc.europa.eu/2062",
+            "prefLabel": "standard of living"
+        },
+        {
+            "@id": "http://metadata.un.org/thesaurus#1000544",
+            "prefLabel": "BASIC NEEDS"
+        },
+        {
+            "@id": "http://eurovoc.europa.eu/6781",
+            "prefLabel": "basic needs"
+        },
+        {
+            "@id": "http://metadata.un.org/thesaurus#1005995",
+            "prefLabel": "SOCIAL WELFARE"
+        },
+        {
+            "@id": "http://metadata.un.org/thesaurus#1006166",
+            "prefLabel": "STANDARD OF LIVING"
+        }
+    ],
+    "keywords": [
+        "standard of living",
+        "basic needs",
+        "STANDARD OF LIVING",
+        "SOCIAL WELFARE",
+        "POVERTY",
+        "BASIC NEEDS",
+        "poverty"
+    ],
+    "hasSeries": [
+        {
+            "@id": "http://data.un.org/kos/sdg/SI_COV_WKINJRY",
+            "prefLabel": "Proportion of employed population covered in the event of work injury (%)",
+            "subject": [
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1003238",
+                    "prefLabel": "INSURANCE"
+                },
+                {
+                    "@id": "http://eurovoc.europa.eu/4039",
+                    "prefLabel": "occupational safety"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#050800",
+                    "prefLabel": "INSURANCE"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1005995",
+                    "prefLabel": "SOCIAL WELFARE"
+                },
+                {
+                    "@id": "http://eurovoc.europa.eu/3151",
+                    "prefLabel": "insurance"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1005064",
+                    "prefLabel": "POVERTY"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1004552",
+                    "prefLabel": "OCCUPATIONAL ACCIDENTS"
+                },
+                {
+                    "@id": "http://eurovoc.europa.eu/2281",
+                    "prefLabel": "poverty"
+                },
+                {
+                    "@id": "http://eurovoc.europa.eu/2062",
+                    "prefLabel": "standard of living"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1004561",
+                    "prefLabel": "OCCUPATIONAL SAFETY"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1000544",
+                    "prefLabel": "BASIC NEEDS"
+                },
+                {
+                    "@id": "http://eurovoc.europa.eu/6781",
+                    "prefLabel": "basic needs"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1006166",
+                    "prefLabel": "STANDARD OF LIVING"
+                }
+            ],
+            "keywords": [
+                "OCCUPATIONAL SAFETY",
+                "standard of living",
+                "basic needs",
+                "INSURANCE",
+                "STANDARD OF LIVING",
+                "occupational safety",
+                "SOCIAL WELFARE",
+                "OCCUPATIONAL ACCIDENTS",
+                "POVERTY",
+                "BASIC NEEDS",
+                "insurance",
+                "poverty"
+            ]
+        },
+        {
+            "@id": "http://data.un.org/kos/sdg/SI_COV_PENSN",
+            "prefLabel": "Proportion of population above statutory pensionable age receiving a pension, by sex (%)",
+            "subject": [
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1005064",
+                    "prefLabel": "POVERTY"
+                },
+                {
+                    "@id": "http://eurovoc.europa.eu/2062",
+                    "prefLabel": "standard of living"
+                },
+                {
+                    "@id": "http://eurovoc.europa.eu/2281",
+                    "prefLabel": "poverty"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1000544",
+                    "prefLabel": "BASIC NEEDS"
+                },
+                {
+                    "@id": "http://eurovoc.europa.eu/6781",
+                    "prefLabel": "basic needs"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1000115",
+                    "prefLabel": "AGEING PERSONS"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1005995",
+                    "prefLabel": "SOCIAL WELFARE"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1004610",
+                    "prefLabel": "OLD AGE BENEFITS"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1006166",
+                    "prefLabel": "STANDARD OF LIVING"
+                }
+            ],
+            "keywords": [
+                "standard of living",
+                "basic needs",
+                "AGEING PERSONS",
+                "STANDARD OF LIVING",
+                "SOCIAL WELFARE",
+                "OLD AGE BENEFITS",
+                "POVERTY",
+                "BASIC NEEDS",
+                "poverty"
+            ]
+        },
+        {
+            "@id": "http://data.un.org/kos/sdg/SI_COV_UEMP",
+            "prefLabel": "Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",
+            "subject": [
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1003238",
+                    "prefLabel": "INSURANCE"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#050800",
+                    "prefLabel": "INSURANCE"
+                },
+                {
+                    "@id": "http://eurovoc.europa.eu/3151",
+                    "prefLabel": "insurance"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1005995",
+                    "prefLabel": "SOCIAL WELFARE"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1005064",
+                    "prefLabel": "POVERTY"
+                },
+                {
+                    "@id": "http://eurovoc.europa.eu/3332",
+                    "prefLabel": "unemployment insurance"
+                },
+                {
+                    "@id": "http://eurovoc.europa.eu/5974",
+                    "prefLabel": "unemployment"
+                },
+                {
+                    "@id": "http://eurovoc.europa.eu/2281",
+                    "prefLabel": "poverty"
+                },
+                {
+                    "@id": "http://eurovoc.europa.eu/2062",
+                    "prefLabel": "standard of living"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1000544",
+                    "prefLabel": "BASIC NEEDS"
+                },
+                {
+                    "@id": "http://eurovoc.europa.eu/6781",
+                    "prefLabel": "basic needs"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1006773",
+                    "prefLabel": "UNEMPLOYMENT"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1006166",
+                    "prefLabel": "STANDARD OF LIVING"
+                },
+                {
+                    "@id": "http://metadata.un.org/thesaurus#1006774",
+                    "prefLabel": "UNEMPLOYMENT INSURANCE"
+                }
+            ],
+            "keywords": [
+                "INSURANCE",
+                "STANDARD OF LIVING",
+                "UNEMPLOYMENT INSURANCE",
+                "POVERTY",
+                "poverty",
+                "standard of living",
+                "basic needs",
+                "SOCIAL WELFARE",
+                "unemployment",
+                "UNEMPLOYMENT",
+                "BASIC NEEDS",
+                "unemployment insurance",
+                "insurance"
+            ]
+        }
+    ]
+}
+```
+
+[GraphQL query](http://35.231.89.123:8080/graphiql?query=%7B%0A%20%20Indicator_GET_BY_ID(uris%3A%5B%22http%3A%2F%2Fdata.un.org%2Fkos%2Fsdg%2FC010301%22%5D)%20%7B%0A%20%20%20%20_id%20%0A%20%20%20%20label%0A%20%20%20%20subject%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20prefLabel(lang%3A%22en%22)%0A%20%20%20%20%7D%0A%20%20%20%20keywords(lang%3A%22en%22)%0A%20%20%20%20hasSeries%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20label%0A%20%20%20%20%20%20subject%20%7B%0A%20%20%20%20%20%20%20%20_id%0A%20%20%20%20%20%20%20%20prefLabel(lang%3A%22en%22)%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20keywords(lang%3A%22en%22)%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A)
 
 
 In a number of cases, (semi-)automated concept extraction and text annotation tools can be usefully involved to simplify discovery of relevant concepts to annotate the content. One such simplistic service is exposed at the URL http://35.231.89.123:5000 add extracts UNBIS and EuroVoc concepts from snippets of text, e.g.:
