@@ -8,3 +8,4 @@
 2. [[Dataset metadata description]]
 3. [[Tagging information resources]]
 4. [[Content linking]]
+5. [[GraphQL endpoint]]
