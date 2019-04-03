@@ -1,4 +1,4 @@
-The metadata of each _dataset_ associated with an SDG indicator should be described using either (or both) of the vocabularies:
+The _metadata of each dataset (series)_should be described using either (or both) of the vocabularies:
 
 * [Data Catalog Vocabulary](https://www.w3.org/TR/vocab-dcat/)
 * [schema.org](http://schema.org)
@@ -10,8 +10,6 @@ Such metadata descriptions serve to provide an essential linkage between the abs
 
 An example description of a dataset in [schema.org](http://schema.org) as a [JSON-LD](https://json-ld.org/spec/latest/json-ld/) object is presented below. It follows the [guidelines](https://developers.google.com/search/docs/data-types/dataset) by Google Dataset Search. 
 
-
-(_cf._ [dataset-description.json](https://github.com/UNStats/LOD4Stats/blob/master/docs/dataset-description.json))
 ```
 {
   "@context":"https://schema.org/",
@@ -65,4 +63,10 @@ An example description of a dataset in [schema.org](http://schema.org) as a [JSO
 }
 ```
 
-[GraphQL query](http://35.231.89.123:8080/graphiql?query=%7B%0A%20%20Dataset_GET(limit%3A%2010)%20%7B%0A%20%20%20%20_id%0A%20%20%20%20_type%0A%20%20%20%20name%0A%20%20%20%20description%0A%20%20%20%20identifier%0A%20%20%20%20url%0A%20%20%20%20sameAs%0A%20%20%20%20keywords(lang%3A%20%22en%22)%0A%20%20%20%20creator%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20url%0A%20%20%20%20%20%20name%0A%20%20%20%20%20%20contactPoint%20%7B%0A%20%20%20%20%20%20%20%20_type%0A%20%20%20%20%20%20%20%20contactType%0A%20%20%20%20%20%20%20%20telephone%0A%20%20%20%20%20%20%20%20email%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%20%20includedInDataCatalog%20%7B%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20name%0A%20%20%20%20%20%20url%0A%20%20%20%20%7D%0A%20%20%20%20distribution%20%7B%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20encodingFormat%0A%20%20%20%20%20%20contentUrl%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A)
+Note, that as JSON-LD can be seen as merely a different serialization of the RDF data model, descriptions as above can be naturally connected to the rest of the [[SDG knowledge organization system]] by shared identifiers of data series (e.g.: `http://data.un.org/kos/sdg/SG_HAZ_CMRMNTRL`) and additional mappings from the SDG ontology to the schema.org vocabulary that have been introduced. 
+
+The currently available set of dataset metadata descriptions is included in the file: 
+[dataset-metadata-descriptions.json](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/dataset-metadata-descriptions.json).
+
+This object has been generated directly from the RDF graph using the following live 
+[GraphQL query](http://35.231.89.123:8080/graphiql?query=%7B%0A%20%20Dataset_GET(limit%3A%2010)%20%7B%0A%20%20%20%20_id%0A%20%20%20%20_type%0A%20%20%20%20name%0A%20%20%20%20description%0A%20%20%20%20identifier%0A%20%20%20%20url%0A%20%20%20%20sameAs%0A%20%20%20%20keywords(lang%3A%20%22en%22)%0A%20%20%20%20creator%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20url%0A%20%20%20%20%20%20name%0A%20%20%20%20%20%20contactPoint%20%7B%0A%20%20%20%20%20%20%20%20_type%0A%20%20%20%20%20%20%20%20contactType%0A%20%20%20%20%20%20%20%20telephone%0A%20%20%20%20%20%20%20%20email%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%20%20includedInDataCatalog%20%7B%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20name%0A%20%20%20%20%20%20url%0A%20%20%20%20%7D%0A%20%20%20%20distribution%20%7B%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20encodingFormat%0A%20%20%20%20%20%20contentUrl%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A).
