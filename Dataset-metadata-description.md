@@ -1,4 +1,4 @@
-The _metadata of each dataset (series)_should be described using either (or both) of the vocabularies:
+The basic _metadata of each dataset (series)_ should be described using either (or both) of the vocabularies:
 
 * [Data Catalog Vocabulary](https://www.w3.org/TR/vocab-dcat/)
 * [schema.org](http://schema.org)
