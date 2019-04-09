@@ -7,11 +7,13 @@ Specifically, the proposed proof-of-concept aims to cover aspects described in [
 ![overview.](https://github.com/UNStats/LOD4Stats/raw/master/docs/overview-figure.png)
 
 
-## Scope note:
+### Scope note:
 
 The three major themes and some specific aspects and use-cases associated with them that have been broadly considered in scoping this PoC have been follows:
 
-### I. DATASET DESCRIPTION
+<br> 
+
+**I. DATASET DESCRIPTION**
 
 This theme is concerned with expressing and utilizing metadata over a dataset in order to enable discoverability of that dataset and facilitating interpretation of its content / provenance / scope, etc, in external or internal search and integration services. 
 
@@ -20,7 +22,9 @@ This theme is concerned with expressing and utilizing metadata over a dataset in
 3. tagging datasets with concepts from relevant taxonomies (UN-BIS + EuroVoc) for describing the general content and context of the dataset
 4. facilitating registration of datasets and their description using interactive tools publishing static websites with structured data embedding for the registered datasets, in ordered to be crawled and indexed by major search engines.
 
-### II. DATA DESCRIPTION
+<br> 
+
+**II. DATA DESCRIPTION**
 
 This theme is concerned with representing and serving/consuming statistical data in a fully-fledged linked data-compliant formats and environments.
 
@@ -29,7 +33,9 @@ This theme is concerned with representing and serving/consuming statistical data
 3. aiming to serve the disaggrergated data as valid JSON-LD objects. 
 4. serving statistical data (as RDF in JSON-LD) using GraphQL.
 
-### III. CONTENT LINKING
+<br>
+
+**III. CONTENT LINKING**
 
 This theme is about effectively linking different types of content in a meaningful and useful manner, based on semantic annotations provided on different levels.
 
