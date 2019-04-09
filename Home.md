@@ -9,7 +9,7 @@ Specifically, the proposed proof-of-concept aims to cover aspects described in [
 
 ## Scope note:
 
-The three major themes and their specific aspects and use-cases that have been broadly considered in scoping this PoC are as follows:
+The three major themes and some specific aspects and use-cases associated with them that have been broadly considered in scoping this PoC have been follows:
 
 ### I. DATASET DESCRIPTION
 
@@ -22,16 +22,16 @@ This theme is concerned with expressing and utilizing metadata over a dataset in
 
 ### II. DATA DESCRIPTION
 
-This theme is concerned with representing and serving/consuming statistical data in a fully-fledged linked data-compliant formats and environments. 
+This theme is concerned with representing and serving/consuming statistical data in a fully-fledged linked data-compliant formats and environments.
 
 1. using RDF Data Cube Vocabulary, SCOVO vocabulary, and general good practice recommendations, building up on current and previous experiences of several National Statistics Offices
-2. determining a set of reference identifiers for representing specific (and shared across different datasets) dimensions of data (e.g., temporal, spatial, conceptual, etc.); setting up a service and relevant vocabularies to serve and reference such identifiers form RDF Cube datasets (and possibly also from CSVW metadata descriptions to describe table columns) 
+2. determining a set of reference identifiers for representing specific (and shared across different datasets) dimensions of data (e.g., temporal, spatial, conceptual, etc.); setting up a service and relevant vocabularies to serve and reference such identifiers form RDF Cube datasets 
 3. aiming to serve the disaggrergated data as valid JSON-LD objects. 
 4. serving statistical data (as RDF in JSON-LD) using GraphQL.
 
 ### III. CONTENT LINKING
 
-This theme is about effectively linking different types of content in a meaningful and useful manner, based on semantic annotations provided on different levels, as described in parts I and II above:
+This theme is about effectively linking different types of content in a meaningful and useful manner, based on semantic annotations provided on different levels.
 
 1. determining similarity/relatedness of different content items based on their semantic annotations, e.g.:
 * finding out which datasets are relevant to which SDG indicators based on the taxonomy tags
