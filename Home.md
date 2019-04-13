@@ -1,15 +1,13 @@
 This repository contains documentation and implementation guidelines for a **proof-of-concept linked data infrastructure** for describing, relating, and exposing information about diverse **information resources relevant to UN SDGs**: SDG entities, data series, documents, reference taxonomies and identifiers. 
 
-Building on the principles of linked data, the infrastructure employs a selection of broadly supported, machine-accessible vocabularies, identifiers, and service types for representing and sharing the meaning of the information resources over the Web. 
-
-Specifically, the proposed proof-of-concept aims to cover aspects described in [this note](https://github.com/UNStats/LOD4Stats/blob/master/docs/Linked%20data%20infrastructure%20for%20UN-SDGs.pdf) and illustrated in the following diagram:
+Building on the principles of linked data, the proposed infrastructure employs a selection of broadly supported, machine-accessible vocabularies, identifiers, and service types for representing and sharing the meaning of the information resources over the Web. It covers aspects described in [an accompanying concept note](https://github.com/UNStats/LOD4Stats/blob/master/docs/Linked%20data%20infrastructure%20for%20UN-SDGs.pdf) and illustrated in the following diagram:
 
 ![overview.](https://github.com/UNStats/LOD4Stats/raw/master/docs/overview-figure.png)
 
 
 ### Scope note:
 
-The three major themes and some specific aspects and use-cases associated with them that have been broadly considered in scoping this PoC have been follows:
+The three major themes and more specific aspects and use-cases associated with them that have been generally considered in scoping this PoC have been as follows:
 
 <br> 
 
