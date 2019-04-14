@@ -1,7 +1,7 @@
 The SDG knowledge organization system (KOS) consists of two parts:
 
 * SDG ontology: [sdgs-ontology.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdgs-ontology.ttl)
-* SDG KOS data [sdgs-kos.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdgs-kos.ttl)
+* SDG taxonomy: [sdgs-kos.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdgs-kos.ttl)
 
 The SDG ontology formalizes the basic _schema_ of the SDG goal-target-indicator-series hierarchy, as depicted in the following diagram:
 
@@ -17,9 +17,9 @@ To further increase the semantic interoperability of the SDG data, the SDG ontol
 * `sdgo:hasIndicator rdfs:subClassOf skos:narrower`
 * `sdgo:hasSeries rdfs:subClassOf skos:narrower`
 
-The SDG KOS data describes all _instance data_ of the goal-target-indicator-series hierarchy. Further, it includes a selection of mappings to external vocabularies: 
+The SDG taxonomy describes all _instance data_ of the goal-target-indicator-series hierarchy (i.e., all individual goals, targets, indicators & series). Further, it includes a selection of mappings to external vocabularies: 
 
-* UNBIS and EuroVoc taxonomies (see also: [[Tagging information resources]]), which capture the keywords associated with specific SDG entities;
+* UNBIS and EuroVoc taxonomies (see also: [[Tagging information resources]]), which capture the subjects/keywords associated with specific SDG entities;
 * the matching entities in the [SDG Interface Ontology](https://github.com/SDG-InterfaceOntology/sdgio), developed as another SDG-targeted linked data initiative within the UN structures;
 * the matching SDG Goals in [Wikidata](https://www.wikidata.org/wiki/Q7649586).
 
