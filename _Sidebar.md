@@ -9,3 +9,4 @@
 3. [[Tagging information resources]]
 4. [[Content linking]]
 5. [[GraphQL endpoint]]
+6. [[Mappings]]
