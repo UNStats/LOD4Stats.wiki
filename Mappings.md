@@ -1,5 +1,3 @@
-# Mappings
-
 Some of the SDG entities are mapped to external resources representing the same concepts in other vocabularies (currently [SDGIO](https://www.ebi.ac.uk/ols/ontologies/sdgio) and [Wikidata](https://www.wikidata.org/). The dedicated property for encoding the mappings is `skos:exactMatch`. For example, the following are the mappings for all SDG goals:
 
 ```
