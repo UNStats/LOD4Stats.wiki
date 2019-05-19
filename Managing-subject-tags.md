@@ -1,4 +1,8 @@
-As mentioned in section [[Tagging information resources]], SDG entities are associated with tags (or keywords) that capture the key subjects that this entity is about, e.g., _hunger_, _poverty_, _pollution_, etc. Currently, these tags are encoded as strings (originating from the UN-BIS taxonomy), and associated only with SDG series. In order to 
+As mentioned in section [[Tagging information resources]], SDG entities are associated with tags (or keywords) that capture the key subjects that this entity is addressing, e.g., _hunger_, _poverty_, _pollution_, etc. Currently, these tags are used as strings (originating from the [UN-BIS taxonomy](http://metadata.un.org/)), and associated only with SDG series. In order to ease and scale the management of SDG entity tagging, as well as increase potential benefits of the resulting annotation layer, we strongly recommend employing linked data principles in this process reflected in the following rules:
+
+1. use the URIs of the subject concepts from dedicated taxonomies, rather than just their labels, when describing SDG entities
+2. link SDG entities' URIs with the subject concepts' URIs via some dedicated predicate from a standard vocabulary (e.g., [`dct:subject`](http://purl.org/dc/terms/subject).
+3. whenever possible, associate subject concepts with most generic entities (e.g., goals and targets) and use inference to propagate them to more specific ones (e.g., indicators and series). 
 
 
 
