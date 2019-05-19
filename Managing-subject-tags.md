@@ -1,7 +1,10 @@
+As mentioned in section [[Tagging information resources]], the SDG entities can be tagged with subject concepts from dedicated taxonomies. 
+
+
 
 ### Inference
 
-To ease curation of annotations, **automated inference** can be used in order to propagate relevant tags from more generic to more specific content (e.g., from goals, to targets, to indicators, to series). Similarly, textual keywords can be inferred from the labels of annotation concepts. These basic inference patterns are depicted in the following figure:
+To ease curation of such annotations, **automated inference** can be used in order to propagate relevant tags from more generic to more specific content (e.g., from goals, to targets, to indicators, to series). Similarly, textual keywords can be inferred from the labels of annotation concepts. These basic inference patterns are depicted in the following figure:
 
 ![Tagging information resources.](https://github.com/UNStats/LOD4Stats/raw/master/docs/keyword-inference.png)
 
