@@ -269,3 +269,6 @@ In the following example, all `subject` values of the indicator `01.03.01` are *
     ]
 }
 ```
+
+### Editing subject concepts using VocBench instance
+
