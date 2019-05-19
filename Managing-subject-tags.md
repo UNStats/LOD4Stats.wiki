@@ -1,4 +1,4 @@
-As mentioned in section [[Tagging information resources]], the SDG entities can be tagged with subject concepts from dedicated taxonomies. 
+As mentioned in section [[Tagging information resources]], SDG entities are associated with tags (or keywords) that capture the key subjects that this entity is about, e.g., _hunger_, _poverty_, _pollution_, etc. Currently, these tags are encoded as strings (originating from the UN-BIS taxonomy), and associated only with SDG series. In order to 
 
 
 
