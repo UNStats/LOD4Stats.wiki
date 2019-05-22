@@ -249,4 +249,4 @@ As the URIs of the extracted concepts originate in the same vocabularies as thos
 
 ### Next
 
-Different resources tagged with URIs from shared vocabularies can be naturally related and discovered, as explained and demonstrated in section [[Content linking]]
+Different resources tagged with URIs from shared vocabularies can be naturally related and discovered, as explained and demonstrated in section [[Content linking]].
