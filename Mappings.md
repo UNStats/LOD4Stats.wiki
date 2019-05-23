@@ -37,7 +37,7 @@ Some of the SDG entities are mapped to external resources representing the same 
 <http://data.un.org/kos/sdg/17> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q53581254> .
 ```
 
-The presence of mappings allows for exploring/fetching additional data from external RDF graphs, following the fundamental concept of the web of data. The following federated SPARQL query, executed over the UN-SDG SPARQL endpoint, associates each goal in the SDG KOS with the corresponding subject descriptions and images for those goals in Wikidata:
+The presence of mappings allows for exploring/fetching additional data from external RDF graphs, following the fundamental concept of the linked open data. The following federated SPARQL query, executed over the UN-SDG SPARQL endpoint, associates each goal in the SDG KOS with the corresponding subject descriptions and images for those goals in Wikidata:
 
 ```
 PREFIX sdgo: <http://data.un.org/ontology/sdg#>
