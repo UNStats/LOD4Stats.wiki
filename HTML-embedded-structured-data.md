@@ -4,8 +4,63 @@ A simple script converting the source JSON file into basic HTML documents, along
 
 ```
   <script type="application/ld+json">
-  {"@id": "http://data.un.org/kos/sdg/SI_COV_VULN", "@type": "Dataset", "name": "Proportion of vulnerable population receiving social assistance cash benefit (%)", "description": "(Indicator: 1.3.1; Series: SI_COV_VULN) Proportion of vulnerable population receiving social assistance cash benefit (%)", "identifier": "SI_COV_VULN", "url": "http://www.sdg.org/datasets/indicator-1-3-1-proportion-of-vulnerable-population-receiving-social-assistance-cash-benefit-percent", "sameAs": ["http://www.sdg.org/datasets/5fc1939dcfa54d678a2c7bb654f558df", "https://opendata.arcgis.com/datasets/5fc1939dcfa54d678a2c7bb654f558df"], "keywords": ["standard of living", "basic needs", "STANDARD OF LIVING", "SOCIAL WELFARE", "POVERTY", "BASIC NEEDS", "poverty"], "creator": {"@id": "http://data.un.org/kos/sdg/unsd", "@type": "Organization", "url": "https://unstats.un.org", "name": "United Nations Statistics Division Statistical Services Branch", "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": "+1 (212) 963 9851", "email": "statistics@un.org"}}, "includedInDataCatalog": {"@type": "DataCatalog", "name": "Open SDG Data Hub", "url": "http://www.sdg.org/#catalog"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "KML", "contentUrl": "https://opendata.arcgis.com/datasets/5fc1939dcfa54d678a2c7bb654f558df_0.kml"}, {"@type": "DataDownload", "encodingFormat": "CSV", "contentUrl": "https://opendata.arcgis.com/datasets/5fc1939dcfa54d678a2c7bb654f558df_0.csv"}, {"@type": "DataDownload", "encodingFormat": "GDB", "contentUrl": "https://opendata.arcgis.com/datasets/5fc1939dcfa54d678a2c7bb654f558df_0.gdb"}], "@context": "http://schema.org/"}
+{
+    "@id": "http://data.un.org/kos/sdg/SI_COV_VULN",
+    "@type": "Dataset",
+    "name": "Proportion of vulnerable population receiving social assistance cash benefit (%)",
+    "description": "(Indicator: 1.3.1; Series: SI_COV_VULN) Proportion of vulnerable population receiving social assistance cash benefit (%)",
+    "identifier": "SI_COV_VULN",
+    "url": "http://www.sdg.org/datasets/indicator-1-3-1-proportion-of-vulnerable-population-receiving-social-assistance-cash-benefit-percent",
+    "sameAs": [
+        "http://www.sdg.org/datasets/5fc1939dcfa54d678a2c7bb654f558df",
+        "https://opendata.arcgis.com/datasets/5fc1939dcfa54d678a2c7bb654f558df"
+    ],
+    "keywords": [
+        "standard of living",
+        "basic needs",
+        "STANDARD OF LIVING",
+        "SOCIAL WELFARE",
+        "POVERTY",
+        "BASIC NEEDS",
+        "poverty"
+    ],
+    "creator": {
+        "@id": "http://data.un.org/kos/sdg/unsd",
+        "@type": "Organization",
+        "url": "https://unstats.un.org",
+        "name": "United Nations Statistics Division Statistical Services Branch",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "telephone": "+1 (212) 963 9851",
+            "email": "statistics@un.org"
+        }
+    },
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "Open SDG Data Hub",
+        "url": "http://www.sdg.org/#catalog"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "encodingFormat": "KML",
+            "contentUrl": "https://opendata.arcgis.com/datasets/5fc1939dcfa54d678a2c7bb654f558df_0.kml"
+        },
+        {
+            "@type": "DataDownload",
+            "encodingFormat": "CSV",
+            "contentUrl": "https://opendata.arcgis.com/datasets/5fc1939dcfa54d678a2c7bb654f558df_0.csv"
+        },
+        {
+            "@type": "DataDownload",
+            "encodingFormat": "GDB",
+            "contentUrl": "https://opendata.arcgis.com/datasets/5fc1939dcfa54d678a2c7bb654f558df_0.gdb"
+        }
+    ],
+    "@context": "http://schema.org/"
+}
   </script>
 ```
 
-Furthermore, you can verify that the structured data is accessible to Google indexing mechanism, by using Googles [Structured data testing tool](https://search.google.com/structured-data/testing-tool/u/0/).
+Furthermore, you can verify that the structured data is accessible to Google indexing mechanism, by using Googles [Structured data testing tool](https://search.google.com/structured-data/testing-tool/u/0/#url=http%3A%2F%2Fklarman.me%2Fun-sdgs-pages%2Fseries_html%2FSI_COV_VULN.html).
