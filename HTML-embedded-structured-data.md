@@ -1,0 +1,4 @@
+The [[dataset metadata description]]s, expressed as JSON-LD objects in terms of [`schema.org`](http://schema.org) vocabulary, can be embedded in the corresponding HTML websites in order to be picked up and index by Google Dataset search service. 
+
+A simple script converting the source JSON file into basic HTML documents, along with all the resulting pages is available on the [`gh-pages`](https://github.com/UNStats/LOD4Stats/tree/gh-pages) branch of this repository. The websites can be automatically published over GitHub by selecting `gh-pages branch` as the source of GitHub pages in the settings of this repository (see [GitHub help](https://help.github.com/en/articles/configuring-a-publishing-source-for-github-pages)). Meanwhile, the same pages are currently published at: `http://klarman.me/un-sdgs-pages/`. 
+
