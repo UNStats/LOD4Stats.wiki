@@ -55,11 +55,11 @@ The following example demonstrates a sample of UNBIS and EuroVoc annotations ove
 
 In a number of cases, (semi-)automated concept extraction and text annotation tools can be usefully involved to simplify discovery of relevant concepts to annotate the content. 
 
-A basic example of a service of this type is exposed at the URL http://35.231.89.123:5000. It extracts UNBIS and EuroVoc concepts from snippets of text, e.g.:
+A basic example of a service of this type is exposed at the URL http://34.66.148.181:5000. It extracts UNBIS and EuroVoc concepts from snippets of text, e.g.:
 
 ```
 curl -X POST \
-  http://35.231.89.123:5000 \
+  http://34.66.148.181:5000 \
   -H 'Content-Type: application/json' \
   -H 'Postman-Token: 4d1ebbfa-49ce-4e5e-a86c-4484e2741138' \
   -H 'cache-control: no-cache' \
