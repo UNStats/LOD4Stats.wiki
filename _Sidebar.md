@@ -11,5 +11,5 @@
 - [[Managing subject tags]]
 - [[Content linking]]
 - [[Demo: Sustainable Development Links]]
-- [[GraphQL endpoint]]
+- [[Query endpoints]]
 - [[Mappings]]
