@@ -10,5 +10,6 @@
 - [[Tagging information resources]]
 - [[Managing subject tags]]
 - [[Content linking]]
+- [[Demo: Sustainable Development Links]]
 - [[GraphQL endpoint]]
 - [[Mappings]]
