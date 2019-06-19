@@ -1,8 +1,13 @@
-[Sustainable Development Links](http://34.66.148.181:3000) is a simple app demonstrating the use of linked data and semantic annotation in linking different types of SDG information resources. 
+[Sustainable Development Links](http://34.66.148.181:3000) (SDL) is a simple web app demonstrating the value of linked data in connecting and discovering diverse types of SDG information resources. The end-to-end information extraction and discovery pipeline implemented and supported in the SDL comprises the following steps:
 
-![welcome](https://github.com/UNStats/LOD4Stats/raw/master/docs/SDL-welcome.png)
+1. Extracting textual content from text documents (PDF, DOC, DOCX, HTML) - uploaded or via a URL. 
+2. Extracting SDG-related concepts from UNBIS & EuroVoc SKOS taxonomies from extracted text.
+3. Querying the live instance of the [[SDG Knowledge Organization System]] to find SDG entities (goals, targets, indicators, series) related directly of indirectly to the extracted concepts. 
+4. Exposing the data about those entities via a JSON-LD api, built on top of the [[GraphQL endpoint]].
 
-![welcome](https://github.com/UNStats/LOD4Stats/raw/master/docs/SDL-analyze.png)
+![welcome](https://github.com/UNStats/LOD4Stats/raw/master/docs/SDL-welcome.png) 
 
+![anylaze](https://github.com/UNStats/LOD4Stats/raw/master/docs/SDL-analyze.png)
 
 ![welcome](https://github.com/UNStats/LOD4Stats/raw/master/docs/SDL-results.png)
+
