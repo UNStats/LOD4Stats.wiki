@@ -93,4 +93,4 @@ The SDG knowledge resources can be accessed and queried using the following tool
 
 1. via the VocBench3 knowledge editor available at http://34.66.148.181:1979/vocbench3 (user & password on request);
 2. via the GraphDB (RDF store) dashboard and the corresponding SPARQL endpoint available at http://34.66.148.181:7200 (user & password on request);
-3. via an open GraphQL service (see: [[GraphQL endpoint]]).
+3. via an open GraphQL and JSON-LD services (see: [[Query endpoints]]).
