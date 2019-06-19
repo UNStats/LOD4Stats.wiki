@@ -1,4 +1,4 @@
-# GraphQL service
+## GraphQL service
 
 [GraphQL](https://graphql.org/) is a query language and a query execution runtime that can be usefully adapted to act as a JSON-LD API for serving linked data. As an example we have exposed a GraphQL endpoint for querying the [[SDG knowledge organization system]] at:
 
@@ -46,7 +46,7 @@ The following are a few example queries:
 
 These also demonstrate the logical inference capabilities of the underlying RDF triple store, inferring the _keywords_ from the labels of the concept tags associated with specific SDG entities (see: [[Tagging information resources]]).
 
-# `Describe` service
+## `Describe` service
 
 ```
 curl -X POST \
