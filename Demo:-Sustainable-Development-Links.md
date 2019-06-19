@@ -5,7 +5,7 @@ The end-to-end information extraction and discovery pipeline implemented and sup
 1. Extracting textual content from text documents (PDF, DOC, DOCX, HTML) - uploaded or via a URL. 
 2. Extracting SDG-related concepts from UNBIS & EuroVoc SKOS taxonomies from extracted text.
 3. Querying the live instance of the [[SDG Knowledge Organization System]] to find SDG entities (goals, targets, indicators, series) related directly of indirectly to the extracted concepts. 
-4. Exposing the data about those entities via a JSON-LD api, built on top of the [[GraphQL endpoint]].
+4. Exposing the data about those entities via a JSON-LD resource description API [[Query endpoints]].
 
 ### Welcome screen 
 ![welcome](https://github.com/UNStats/LOD4Stats/raw/master/docs/SDL-welcome.png) 
