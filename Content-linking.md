@@ -116,18 +116,6 @@ curl -X POST \
             "end": 66
         },
         {
-            "url": "http://metadata.un.org/thesaurus#1001880",
-            "label": "economics",
-            "start": 103,
-            "end": 104
-        },
-        {
-            "url": "http://eurovoc.europa.eu/3933",
-            "label": "economics",
-            "start": 103,
-            "end": 104
-        },
-        {
             "url": "http://metadata.un.org/thesaurus#030400",
             "label": "pollution",
             "start": 106,
@@ -144,18 +132,6 @@ curl -X POST \
             "label": "pollution",
             "start": 106,
             "end": 107
-        },
-        {
-            "url": "http://metadata.un.org/thesaurus#1005576",
-            "label": "risk",
-            "start": 107,
-            "end": 108
-        },
-        {
-            "url": "http://eurovoc.europa.eu/3728",
-            "label": "risk",
-            "start": 107,
-            "end": 108
         }
         ...
     ]
