@@ -65,3 +65,4 @@ curl -X POST \
 }'
 ```
 
+The service can be easily enhanced to automatically discover the type of the requested entity. Also, if run on the domain `http://data.un.org/`, it can be adapted to serve the data simply by resolving the entities' URIs.
