@@ -1,4 +1,4 @@
-[Sustainable Development Links](http://34.66.148.181:3000) (SDL) is a simple web app demonstrating the value of linked data in connecting and discovering diverse types of SDG information resources. 
+[Sustainable Development Links](http://34.66.148.181:3000) (SDL) is a demo web app exploiting linked data techniques and resources for connecting and discovering diverse types of SDG information resources. 
 
 The end-to-end information extraction and discovery pipeline implemented and supported in the SDL app comprises the following steps:
 
@@ -18,4 +18,4 @@ The end-to-end information extraction and discovery pipeline implemented and sup
 
 ### Underlying mechanism 
 
-The key mechanism underpinning SDL is the one described in the section [[Content linking]]. Essentially, as the SDG entities and the uploaded text documents are described using subject tags from the same SKOS taxonomies it is possible to find and analyse existing paths between such concepts using standard graph queries. In the former case, the tags are provided in advance by the SDG KOS curators; in the latter, tags are discovered by means of an automated concept extraction service. 
+The key mechanism underpinning SDL is the one described in the section [[Content linking]]. Essentially, as the SDG entities and the uploaded text documents are described using subject tags from the same SKOS taxonomies (UNBIS & EuroVoc) it is possible to find and analyse existing paths between such concepts using standard graph queries, thus determining the relevance of different connected resources. In the case of SDG entities, the subject tags are provided in advance by the SDG KOS curators; the tags over text documents are discovered by means of an automated concept extraction service. 
