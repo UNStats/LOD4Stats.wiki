@@ -48,6 +48,13 @@ These also demonstrate the logical inference capabilities of the underlying RDF 
 
 ## `Describe` service
 
+The `describe` service, exposed at http://34.66.148.181:8080/describe, is a basic REST API endpoint for serving fragments of linked data about all SDG entities. The service is built on top of the GraphQL endpoint and returns a JSON-LD object with all available properties of a requested SDG entity, depending on its specified type. The endpoint accepts `POST` requests with the body including a JSON object with two properties:
+
+1. `uri`: the URI of the requested SDG entity 
+2. `type`: the URI of the type of that entity (`http://data.un.org/kos/sdg/Goal`, `http://data.un.org/kos/sdg/Target`, `http://data.un.org/kos/sdg/Indicator`, `http://data.un.org/kos/sdg/Series`). 
+
+For instance the following request will return the description of the SDG series `AG_PRD_FIESMSI`:
+
 ```
 curl -X POST \
   http://34.66.148.181:8080/describe \
