@@ -1,3 +1,6 @@
+While SPARQL is a very expressive query language and remains the most powerful tool for accessing RDF data in a triple store, exposing an open SPARQL endpoint as a main entry point to a linked data repository presents a number of challenges, including the steep learning curve of SPARQL and a potential traffic burden on the service itself (see: [Querying DBpedia with GraphQL](https://medium.com/@sklarman/querying-linked-data-with-graphql-959e28aa8013) for more background). In many scenarios, it is recommended to enable such access via more restrictive and easier to manage linked data services. Two such prototypical endpoints - GraphQL and a JSON-LD API - are provided for accessing the [[SDG Knowledge Organization System]].
+
+
 ## GraphQL service
 
 [GraphQL](https://graphql.org/) is a query language and a query execution runtime that can be usefully adapted to act as a JSON-LD API for serving linked data. As an example we have exposed a GraphQL endpoint for querying the [[SDG knowledge organization system]] at:
