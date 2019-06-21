@@ -272,6 +272,6 @@ In the following example, all `subject` values of the indicator `01.03.01` are *
 
 ### Editing subject concepts using VocBench instance
 
-Subject tags can be conveniently added/edited using the VocBench editor instance, described in section [[SDG knowledge organization system]]. The following screenshot video demonstrates the entire process, involving adding a subject tag, exporting the SDG KOS repository from VocBench to the related triple store, which performs inference on the SDG KOS graph (as explained above), and querying & reviewing the resulting data using the GraphQL endpoint, described in section [[GraphQL endpoint]].
+Subject tags can be conveniently added/edited using the VocBench editor instance, described in section [[SDG knowledge organization system]]. The following screenshot video demonstrates the entire process, involving adding a subject tag, exporting the SDG KOS repository from VocBench to the related triple store, which performs inference on the SDG KOS graph (as explained above), and querying & reviewing the resulting data using the GraphQL endpoint, described in section [[Query endpoints]].
 
 https://drive.google.com/file/d/1VYpiPIlsT_ufa0XzYtLLO2uYZHHGFQUK/view
