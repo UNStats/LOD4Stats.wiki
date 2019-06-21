@@ -16,4 +16,6 @@ The end-to-end information extraction and discovery pipeline implemented and sup
 ### Results
 ![welcome](https://github.com/UNStats/LOD4Stats/raw/master/docs/SDL-results.png)
 
-The key mechanism underpinning SDL is the one described in the section [[Content linking]]. Essentially, as the SDG entities and the uploaded text documents are described using subject tags coming from the same SKOS taxonomies (in the former case the tags are provided in advance by the SDG entity curators; in the latter by automated concept extraction service), it is possible to find and analyse existing paths between such concepts using standard graph queries. 
+### Underlying mechanism 
+
+The key mechanism underpinning SDL is the one described in the section [[Content linking]]. Essentially, as the SDG entities and the uploaded text documents are described using subject tags from the same SKOS taxonomies it is possible to find and analyse existing paths between such concepts using standard graph queries. In the former case, the tags are provided in advance by the SDG KOS curators; in the latter, tags are discovered by means of an automated concept extraction service. 
