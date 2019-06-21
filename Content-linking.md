@@ -156,43 +156,7 @@ curl -X POST \
             "label": "risk",
             "start": 107,
             "end": 108
-        },
-        {
-            "url": "http://eurovoc.europa.eu/8458",
-            "label": "challenge",
-            "start": 115,
-            "end": 116
-        },
-        {
-            "url": "http://metadata.un.org/thesaurus#1005498",
-            "label": "research",
-            "start": 123,
-            "end": 124
-        },
-        {
-            "url": "http://eurovoc.europa.eu/2914",
-            "label": "research",
-            "start": 123,
-            "end": 124
-        },
-        {
-            "url": "http://metadata.un.org/thesaurus#180703",
-            "label": "recommendations",
-            "start": 124,
-            "end": 125
-        },
-        {
-            "url": "http://metadata.un.org/thesaurus#1005390",
-            "label": "recommendations",
-            "start": 124,
-            "end": 125
-        },
-        {
-            "url": "http://eurovoc.europa.eu/2926",
-            "label": "recommendation",
-            "start": 124,
-            "end": 125
-        },
+        }
         ...
     ]
 }
