@@ -1,10 +1,10 @@
 [Sustainable Development Links](http://34.66.148.181:3000) (SDL) is a simple web app demonstrating the value of linked data in connecting and discovering diverse types of SDG information resources. 
 
-The end-to-end information extraction and discovery pipeline implemented and supported in the SDL comprises the following steps:
+The end-to-end information extraction and discovery pipeline implemented and supported in the SDL app comprises the following steps:
 
-1. Extracting textual content from text documents (PDF, DOC, DOCX, HTML) - uploaded or via a URL. 
-2. Extracting SDG-related concepts from UNBIS & EuroVoc SKOS taxonomies from extracted text.
-3. Querying the live instance of the [[SDG Knowledge Organization System]] to find SDG entities (goals, targets, indicators, series) related directly of indirectly to the extracted concepts. 
+1. Extracting textual content from text documents (PDF, DOC, DOCX, HTML) - uploaded from the local machine or referenced via a URL. 
+2. Extracting SDG-related concepts from UNBIS & EuroVoc SKOS taxonomies from the text obtained in step 1.
+3. Querying the triple store with the [[SDG Knowledge Organization System]] to find SDG entities (goals, targets, indicators, series) related directly or indirectly to the extracted concepts. 
 4. Exposing the data about those entities via a JSON-LD resource description API [[Query endpoints]].
 
 ### Welcome screen 
@@ -16,3 +16,4 @@ The end-to-end information extraction and discovery pipeline implemented and sup
 ### Results
 ![welcome](https://github.com/UNStats/LOD4Stats/raw/master/docs/SDL-results.png)
 
+The key mechanism underpinning SDL is the one described in the section [[Content linking]]. Essentially, as the SDG entities and the uploaded text documents are described using subject tags coming from the same SKOS taxonomies (in the former case the tags are provided in advance by the SDG entity curators; in the latter by automated concept extraction service), it is possible to find and analyse existing paths between such concepts using standard graph queries. 
