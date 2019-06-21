@@ -5,11 +5,11 @@
 # Contents
 
 - [[SDG knowledge organization system]]
-- [[Dataset metadata description]]
-- [[HTML embedded structured data]]
+- [[Query endpoints]]
+- [[Mappings]]
 - [[Tagging information resources]]
 - [[Managing subject tags]]
 - [[Content linking]]
 - [[Demo: Sustainable Development Links]]
-- [[Query endpoints]]
-- [[Mappings]]
+- [[Dataset metadata description]]
+- [[HTML embedded structured data]]
