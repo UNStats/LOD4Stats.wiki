@@ -96,7 +96,7 @@ An analogical description can be achieved using the [DCAT vocabulary](https://ww
   "landingPage":"http://www.sdg.org/datasets/aa7580f18abc4ba39980a815a936040b_0",
   "publisher":{
      "@type":"foaf:Organization",
-     "rdfs:label":"United Nations Statistics Division Statistical Services Branch",
+     "rdfs:label":"United Nations Statistics Division Statistical Services Branch"
   },
   "contactPoint":{
      "@type":"vcard:Contact",
@@ -130,4 +130,4 @@ An analogical description can be achieved using the [DCAT vocabulary](https://ww
 }
 ```
 
-Note that since schema.org initiative has much more commercial backing at the moment and growing adoption momentum, we strongly recommend following the schema.org representation in the future.
+**Note**: since schema.org initiative has much more commercial backing at the moment and growing adoption momentum, we strongly recommend following the schema.org representation in the future.
