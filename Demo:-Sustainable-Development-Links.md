@@ -22,7 +22,7 @@ The key mechanism underpinning SDL is the one described in the section [[Content
 
 In the case of SDG entities, the subject tags are expected to be part of the existing, curated [[SDG Knowledge Organization System]]. Meanwhile, the tags over text documents are discovered by means of an automated concept extraction service. The use of well-curated SKOS taxonomies (here UNBIS & EruoVoc) as the source of the subject tags, identifiable by URIs, is invaluable in this application, as the concepts are connected in semantically coherent graph structures (with sibling concepts/synonyms, broader concepts/parents) that can be traversed automatically with preservation of the intended meaning. 
 
-### Examples 
+### Example
 
 The combined value of the involved linked data artefacts and the data processing services described above, enable discovery of the following sample path:
 
