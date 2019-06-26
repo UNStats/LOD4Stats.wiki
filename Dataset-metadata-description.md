@@ -69,4 +69,61 @@ The currently available set of dataset metadata descriptions is included in the 
 [dataset-metadata-descriptions.json](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/dataset-metadata-descriptions.json).
 
 This object has been generated directly from the RDF graph using the following live 
-[GraphQL query](http://34.66.148.181:8080/graphiql?query=%7B%0A%20%20Dataset_GET(limit%3A%2010)%20%7B%0A%20%20%20%20_id%0A%20%20%20%20_type%0A%20%20%20%20name%0A%20%20%20%20description%0A%20%20%20%20identifier%0A%20%20%20%20url%0A%20%20%20%20sameAs%0A%20%20%20%20keywords(lang%3A%20%22en%22)%0A%20%20%20%20creator%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20url%0A%20%20%20%20%20%20name%0A%20%20%20%20%20%20contactPoint%20%7B%0A%20%20%20%20%20%20%20%20_type%0A%20%20%20%20%20%20%20%20contactType%0A%20%20%20%20%20%20%20%20telephone%0A%20%20%20%20%20%20%20%20email%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%20%20includedInDataCatalog%20%7B%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20name%0A%20%20%20%20%20%20url%0A%20%20%20%20%7D%0A%20%20%20%20distribution%20%7B%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20encodingFormat%0A%20%20%20%20%20%20contentUrl%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A) (see section: [[Query endpoints]])
+[GraphQL query](http://34.66.148.181:8080/graphiql?query=%7B%0A%20%20Dataset_GET(limit%3A%2010)%20%7B%0A%20%20%20%20_id%0A%20%20%20%20_type%0A%20%20%20%20name%0A%20%20%20%20description%0A%20%20%20%20identifier%0A%20%20%20%20url%0A%20%20%20%20sameAs%0A%20%20%20%20keywords(lang%3A%20%22en%22)%0A%20%20%20%20creator%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20url%0A%20%20%20%20%20%20name%0A%20%20%20%20%20%20contactPoint%20%7B%0A%20%20%20%20%20%20%20%20_type%0A%20%20%20%20%20%20%20%20contactType%0A%20%20%20%20%20%20%20%20telephone%0A%20%20%20%20%20%20%20%20email%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%20%20includedInDataCatalog%20%7B%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20name%0A%20%20%20%20%20%20url%0A%20%20%20%20%7D%0A%20%20%20%20distribution%20%7B%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20encodingFormat%0A%20%20%20%20%20%20contentUrl%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A) (see section: [[Query endpoints]]).
+
+An analogical description can be achieved using the [DCAT vocabulary](https://www.w3.org/TR/vocab-dcat/), which is an alternative vocabulary supported and recommended by the Google Dataset Search service for capturing and publishing metadata about datasets. Below is the corresponding description of the series `http://data.un.org/kos/sdg/SG_HAZ_CMRMNTRL`:
+
+```
+{
+  "@context": {
+    "@vocab": "http://www.w3.org/ns/dcat#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "dct":  "http://purl.org/dc/terms/"
+  },
+  "@id":"http://data.un.org/kos/sdg/SG_HAZ_CMRMNTRL",
+  "@type":"Dataset",
+  "title":"Series SG_HAZ_CMRMNTRL: Compliance with the Montreal Protocol on hazardous waste and other chemicals.",
+  "description":"Series SG_HAZ_CMRMNTRL (Indicator 12.4.1): Compliance with the Montreal Protocol on hazardous waste and other chemicals.",
+  "identifier": "SG_HAZ_CMRMNTRL",
+  "keyword":[
+     "INDUSTRY > WASTE DISPOSAL > HAZARDOUS WASTE",
+     "POLITICAL AND LEGAL QUESTIONS > INTERNATIONAL LAW > INTERNATIONAL INSTRUMENTS"
+  ],
+  "landingPage":"http://www.sdg.org/datasets/aa7580f18abc4ba39980a815a936040b_0",
+  "publisher":{
+     "@type":"foaf:Organization",
+     "rdfs:label":"United Nations Statistics Division Statistical Services Branch",
+  },
+  "contactPoint":{
+     "@type":"vcard:Contact",
+     "vcard:tel":"+1 (212) 963 9851",
+     "vcard:email":"statistics@un.org"
+  },
+  "includedInDataCatalog":{
+     "@type":"DataCatalog",
+     "name":"unstats-undesa.opendata.arcgis.com"
+  },
+  "distribution":[
+     {
+        "@type":"DataDownload",
+        "encodingFormat":"CSV",
+        "contentUrl":"https://opendata.arcgis.com/datasets/aa7580f18abc4ba39980a815a936040b_0.csv"
+     },
+     {
+      "@type":"DataDownload",
+      "encodingFormat":"GDB",
+      "contentUrl":"https://opendata.arcgis.com/datasets/aa7580f18abc4ba39980a815a936040b_0.gdb"
+   }
+  ],
+  "temporal":"2018-04-01/2018-06-30",
+  "spatial":{
+     "@type":"dct:Location",
+     "geo":{
+        "@type":"GeoShape",
+        "box":"-180.0 -85.06 180.0 85.06"
+     }
+  }
+}
+```
