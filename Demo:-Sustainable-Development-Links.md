@@ -35,5 +35,7 @@ The combined value of the employed linked data artefacts and data processing ser
 
 ### Accessing concept extraction results
 
-The results of the concept extraction from the submitted text documents (concept labels + URIs from UNBIS and EuroVoc + relative importance weights) can be downloaded directly from the app and possibly reused in other contexts, for instance to fuel keyword search on different document archive portals, such as [Voluntary National Reviews Database](https://sustainabledevelopment.un.org/vnrs/).
+The results of the concept extraction from the submitted text documents (concept labels + URIs from UNBIS and EuroVoc + relative importance weights) can be downloaded directly from the app and possibly reused in other contexts, for instance, in order to fuel keyword search services on different document archive portals, such as [Voluntary National Reviews Database](https://sustainabledevelopment.un.org/vnrs/). 
+
+The following [JSON file](https://github.com/UNStats/LOD4Stats/raw/master/docs/sample-extracted-concepts.json) contains sample extraction results from the document: [Conserve and sustainably use the oceans, seas and marine resources for sustainable development](http://www.transforming-tourism.org/goal-14-life-below-water.html).
 
