@@ -20,11 +20,11 @@ The end-to-end information extraction and discovery pipeline implemented and sup
 
 The key mechanism underpinning SDL is the one described in the section [[Content linking]]. Essentially, as the SDG entities and the uploaded text documents are described using subject tags (SKOS concepts URIs) from the same taxonomies (UNBIS & EuroVoc) it is possible to find and analyse existing paths between such resources using standard graph queries. Depending on the frequency of extracted concepts and the number of paths linking those concepts to the SDG entities, we are further able to determine the relevance of each entity to the submitted document. 
 
-In the case of SDG entities, the subject tags are expected to be part of the existing, curated [[SDG Knowledge Organization System]]. Meanwhile, the tags over text documents are discovered by means of an automated concept extraction service. The use of well-curated SKOS taxonomies (here UNBIS & EruoVoc) as the source of the subject tags, identifiable by URIs, is invaluable in this application, as the concepts are connected in semantically coherent graph structures (with sibling concepts/synonyms, broader concepts/parents) that can be traversed automatically with preservation of the intended meaning. 
+In the case of SDG entities, the subject tags are expected to be part of the existing, curated [[SDG Knowledge Organization System]]. Meanwhile, the tags over text documents are discovered by means of an automated concept extraction service. The use of well-curated, standard SKOS taxonomies (here UNBIS & EruoVoc) as the source of the subject tags, identifiable by URIs, is invaluable in this application, as the concepts are connected in semantically coherent graph structures (with sibling concepts/synonyms, broader concepts/parents) that can be traversed automatically with preservation of the intended meaning. Moreover, the multilingual labels for taxonomy concepts should enable easy transfer of concepts 
 
 ### Example
 
-The combined value of the involved linked data artefacts and the data processing services described above, enable discovery of the following sample path:
+The combined value of the employed linked data artefacts and data processing services described above, enable discovery of the following sample path:
 
 1. Document: [Conserve and sustainably use the oceans, seas and marine resources for sustainable development](http://www.transforming-tourism.org/goal-14-life-below-water.html)
 2. Identified text passage with a keyword included: "[...] _beaches estuaries dune systems mangroves **marshes** lagoons swamps reefs etc are_ [...]"
@@ -32,4 +32,8 @@ The combined value of the involved linked data artefacts and the data processing
 4. The path from the extracted concept to the subject tag associated with the SDG entity: [WETLANDS](http://metadata.un.org/thesaurus/1007000) -> [SURFACE WATERS](http://metadata.un.org/thesaurus/1006307) -> [WATER](http://metadata.un.org/thesaurus/030500)
 5. The most relevant goal associated with the subject tag [WATER](http://metadata.un.org/thesaurus/030500): [06 Ensure availability and sustainable management of water and sanitation for all](http://34.66.148.181:8080/graphiql?query=%7B%0A%20%20Goal_GET_BY_ID(http://34.66.148.181:8080/graphiql?query=%7B%0A%20%20Goal_GET_BY_ID(uris%3A%5B%22http%3A%2F%2Fdata.un.org%2Fkos%2Fsdg%2F06%22%5D)%20%7B%0A%20%20%20%20_id%0A%20%20%20%20label%0A%20%20%20%20exactMatch%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%7D%0A%20%20%20%20keywords%0A%20%20%20%20subject%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20prefLabel%20(lang%3A%22en%22)%0A%20%20%20%20%20%20%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A)
 6. The Wikidata resource associated with the identified SDG 6 and exposed via the JSON-LD describe API: [http://www.wikidata.org/entity/Q48741129](https://www.wikidata.org/wiki/Q53581209).
+
+### Accessing concept extraction results
+
+All concepts extracted from the submitted text documents, can be downloaded from the app
 
