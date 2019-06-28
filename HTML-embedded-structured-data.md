@@ -65,5 +65,5 @@ Such HTML pages are currently published at: [`http://klarman.me/un-sdgs-pages/`]
 
 Furthermore, you can verify that the structured data is accessible to Google indexing mechanism, by using Googles [Structured data testing tool](https://search.google.com/structured-data/testing-tool/u/0/#url=http%3A%2F%2Fklarman.me%2Fun-sdgs-pages%2Fseries_html%2FSI_COV_VULN.html).
 
-### (*)
+### (*) Footnote 
 Note that from there, the websites can be automatically published over GitHub by selecting `gh-pages branch` as the source of GitHub pages in the settings of this repository (see [GitHub help](https://help.github.com/en/articles/configuring-a-publishing-source-for-github-pages)).
