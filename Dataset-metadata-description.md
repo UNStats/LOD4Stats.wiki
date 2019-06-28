@@ -1,12 +1,14 @@
 The basic _metadata of each dataset (series)_ should be described using either (or both) of the vocabularies:
 
-* [Data Catalog Vocabulary](https://www.w3.org/TR/vocab-dcat/)
+* [Data Catalog Vocabulary](https://www.w3.org/TR/vocab-dcat/) (DCAT)
 * [schema.org](http://schema.org)
 
 Such metadata descriptions serve to provide an essential linkage between the abstract SDG entities, as represented in the SDG KOS, and the actual data relevant to their monitoring. This metadata can be then served via:
 
 * [JSON-LD](https://json-ld.org/spec/latest/json-ld/)-enabled APIs for applications;
 * as structured data markup in the code of static HTML websites about those datasets, to facilitate indexing datasets by [Google Dataset Search](https://toolbox.google.com/datasetsearch) engine. 
+
+### Schema.org example
 
 An example description of a dataset in [schema.org](http://schema.org) as a [JSON-LD](https://json-ld.org/spec/latest/json-ld/) object is presented below. It follows the [guidelines](https://developers.google.com/search/docs/data-types/dataset) by Google Dataset Search. 
 
@@ -70,6 +72,9 @@ The currently available set of dataset metadata descriptions is included in the 
 
 This object has been generated directly from the RDF graph using the following live 
 [GraphQL query](http://34.66.148.181:8080/graphiql?query=%7B%0A%20%20Dataset_GET(limit%3A%2010)%20%7B%0A%20%20%20%20_id%0A%20%20%20%20_type%0A%20%20%20%20name%0A%20%20%20%20description%0A%20%20%20%20identifier%0A%20%20%20%20url%0A%20%20%20%20sameAs%0A%20%20%20%20keywords(lang%3A%20%22en%22)%0A%20%20%20%20creator%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20url%0A%20%20%20%20%20%20name%0A%20%20%20%20%20%20contactPoint%20%7B%0A%20%20%20%20%20%20%20%20_type%0A%20%20%20%20%20%20%20%20contactType%0A%20%20%20%20%20%20%20%20telephone%0A%20%20%20%20%20%20%20%20email%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%20%20includedInDataCatalog%20%7B%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20name%0A%20%20%20%20%20%20url%0A%20%20%20%20%7D%0A%20%20%20%20distribution%20%7B%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20encodingFormat%0A%20%20%20%20%20%20contentUrl%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A) (see section: [[Query endpoints]]).
+
+
+### DCAT example
 
 An analogical description can be achieved using the [DCAT vocabulary](https://www.w3.org/TR/vocab-dcat/), which is an alternative vocabulary claimed to be supported by the Google Dataset Search service for for facilitating discovery of datasets online. Below is the corresponding description of the series `http://data.un.org/kos/sdg/SG_HAZ_CMRMNTRL`:
 
