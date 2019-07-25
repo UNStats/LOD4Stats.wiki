@@ -1,5 +1,7 @@
 In order to represent geographical references used in the SDG data series, we developed a bespoke [RDF vocabulary](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-geo.ttl) derived from the [M49 standard](https://unstats.un.org/unsd/methodology/m49/). Further we mapped all countries to the corresponding ids in GeoNames and Wikidata, and imported some of the relevant information. 
 
+The following JOSN-LD object presents the geographical data about Canada:
+
 ```
 {
   "@context": {
@@ -10,9 +12,7 @@ In order to represent geographical references used in the SDG data series, we de
     "Country",
     "http://www.w3.org/2004/02/skos/core#Concept"
   ],
-  "flag": {
-    "@id": "http://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Canada%20%28Pantone%29.svg"
-  },
+  "http://www.w3.org/2004/02/skos/core#prefLabel": "Canada",
   "iso2code": "CA",
   "iso3code": "CAN",
   "m49code": "124",
@@ -74,6 +74,8 @@ In order to represent geographical references used in the SDG data series, we de
       "@id": "https://www.geonames.org/6251999"
     }
   ],
-  "http://www.w3.org/2004/02/skos/core#prefLabel": "Canada"
+  "flag": {
+    "@id": "http://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Canada%20%28Pantone%29.svg"
+  },
 }
 ```
