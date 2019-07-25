@@ -12,8 +12,9 @@
 - [[Content linking]]
 - [[Demo: Sustainable Development Links]]
 - [[Dataset metadata description]]
+- [[CSV for the Web]]
 - [[SDG series as RDF Data Cubes]]
 - [[Geographical information]]
 - [[HTML embedded structured data]]
-- [[CSV for the Web]]
+
 
