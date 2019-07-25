@@ -42,7 +42,7 @@ PREFIX sdgv: <http://data.un.org/kos/sdg/value/>
 PREFIX sdgu: <http://data.un.org/kos/sdg/unit/>
 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL> a qb:DataSet .
-<http://data.un.org/kos/sdg/SP_DYN_ADKL> skos:prefLabel "SDG series SP_DYN_ADKL"@en .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL> rdfs:label "SDG series SP_DYN_ADKL"@en .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL> rdfs:comment "Adolescent birth rate (per 1,000 women aged 15-19 years)"@en .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL> qb:structure <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> .  
 <http://data.un.org/kos/sdg/SP_DYN_ADKL> sdmx-attribute:unitMeasure sdgu:PER_1000_POP .
