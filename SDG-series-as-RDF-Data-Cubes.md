@@ -54,16 +54,16 @@ PREFIX sdgu: <http://data.un.org/kos/sdg/unit/>
 <http://data.un.org/kos/sdg/SP_DYN_ADKL> qb:slice <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> .
 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> a qb:DataStructureDefinition .
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/1> . 
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/2> . 
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/3> . 
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/4> . 
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/5> . 
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/1> qb:dimension sdgp:age .
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/2> qb:dimension sdgp:sex .
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/3> qb:dimension sdgp:year .
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/4> qb:dimension sdgp:geoArea .
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/5> qb:measure sdgp:SP_DYN_ADKL .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/1> . 
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/2> . 
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/3> . 
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/4> . 
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/5> . 
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/1> qb:dimension sdgp:age .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/2> qb:dimension sdgp:sex .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/3> qb:dimension sdgp:year .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/4> qb:dimension sdgp:geoArea .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/5> qb:measure sdgp:SP_DYN_ADKL .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:sliceKey <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> .
 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> a qb:SliceKey .
