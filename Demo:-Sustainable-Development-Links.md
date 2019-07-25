@@ -8,7 +8,11 @@ The end-to-end information extraction and discovery pipeline implemented and sup
 4. Exposing the data about those entities via a JSON-LD resource description API (see: [[Query endpoints]]).
 
 ### Sustainable Development Links - screenshot
-![welcome](https://github.com/UNStats/LOD4Stats/raw/master/docs/SDL-results.png)
+
+<p align="center">
+  <img src="https://github.com/UNStats/LOD4Stats/raw/master/docs/SDL-results.png">
+</p>
+
 
 ### Underlying mechanism 
 
