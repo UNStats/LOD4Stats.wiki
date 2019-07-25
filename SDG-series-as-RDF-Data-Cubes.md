@@ -49,22 +49,22 @@ PREFIX sdgu: <http://data.un.org/kos/sdg/unit/>
 <http://data.un.org/kos/sdg/SP_DYN_ADKL> a qb:DataSet .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL> rdfs:label "SDG series SP_DYN_ADKL"@en .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL> rdfs:comment "Adolescent birth rate (per 1,000 women aged 15-19 years)"@en .
-<http://data.un.org/kos/sdg/SP_DYN_ADKL> qb:structure <http://data.un.org/kos/sdg/SP_DYN_ADKL/http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> .  
+<http://data.un.org/kos/sdg/SP_DYN_ADKL> qb:structure <http://data.un.org/kos/sdg/SP_DYN_ADKL/http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> .  
 <http://data.un.org/kos/sdg/SP_DYN_ADKL> sdmx-attribute:unitMeasure sdgu:PER_1000_POP .
-<http://data.un.org/kos/sdg/SP_DYN_ADKL> qb:slice <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL> qb:slice <http://data.un.org/kos/sdg/SP_DYN_ADKL/1> .
 
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> a qb:DataStructureDefinition .
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/1> . 
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/2> . 
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/3> . 
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/4> . 
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/5> . 
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> a qb:DataStructureDefinition .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/1> . 
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/2> . 
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/3> . 
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/4> . 
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/5> . 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/1> qb:dimension sdgp:age .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/2> qb:dimension sdgp:sex .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/3> qb:dimension sdgp:year .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/4> qb:dimension sdgp:geoArea .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/comp/5> qb:measure sdgp:SP_DYN_ADKL .
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:sliceKey <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> qb:sliceKey <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> .
 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> a qb:SliceKey .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> rdfs:label "slice by years"@en;
