@@ -1,3 +1,7 @@
+This section we describe the proposed representation of SDG statistical data (series) in the [RDF Data Cube Vocabulary](https://www.w3.org/TR/vocab-data-cube/) - currently, the most popular RDF vocabulary, recommended by W3C, for representing statistical data. The RDF Data Cube representation is compatible with the [SDMX data model](https://sdmx.org/).
+
+As an example we will use the following record from the series [SP_DYN_ADKL](https://unstats-undesa.opendata.arcgis.com/datasets/b647b06cc7974a738d26dc75c9b76f23_0).
+
 ```
 {
     "Age": "15-19",
@@ -32,6 +36,7 @@
 }
 ```
 
+The corresponding representation in RDF Data Cube vocabulary is captured via the following set of RDF triples:
 ```
 PREFIX qb: <http://purl.org/linked-data/cube#>
 PREFIX sdmx-attribute: <http://purl.org/linked-data/sdmx/2009/attribute#>
