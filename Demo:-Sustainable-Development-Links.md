@@ -7,13 +7,7 @@ The end-to-end information extraction and discovery pipeline implemented and sup
 3. Querying the triple store with the [[SDG Knowledge Organization System]] to find SDG entities (goals, targets, indicators, series) related directly or indirectly to the extracted concepts. 
 4. Exposing the data about those entities via a JSON-LD resource description API (see: [[Query endpoints]]).
 
-### Welcome screen 
-![welcome](https://github.com/UNStats/LOD4Stats/raw/master/docs/SDL-welcome.png) 
-
-### Document selection 
-![anylaze](https://github.com/UNStats/LOD4Stats/raw/master/docs/SDL-analyze.png)
-
-### Results
+### Sustainable Development Links - screenshot
 ![welcome](https://github.com/UNStats/LOD4Stats/raw/master/docs/SDL-results.png)
 
 ### Underlying mechanism 
