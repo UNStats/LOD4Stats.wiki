@@ -124,45 +124,50 @@ PREFIX sdgu: <http://data.un.org/kos/sdg/unit/>
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2013> sdgp:year "2013" .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2013> sdgp:SP_DYN_ADKL "87" .
 
-<http://data.un.org/kos/sdg/unit> a skos:ConceptScheme .
-<http://data.un.org/kos/sdg/unit> skos:prefLabel "SDG Series Units"@en .
-
 <http://data.un.org/kos/sdg/dv> a skos:ConceptScheme .
 <http://data.un.org/kos/sdg/dv> skos:prefLabel "SDG Series dimensions and values"@en .
 
 sdgp:age a qb:DimensionProperty .
 sdgp:age a skos:Concept .
 sdgp:age skos:prefLabel "Age"@en .
+sdgp:age skos:inScheme <http://data.un.org/kos/sdg/dv> .
 
 sdgp:sex a qb:DimensionProperty .
 sdgp:sex a skos:Concept .
 sdgp:sex skos:prefLabel "Sex"@en .
+sdgp:sex skos:inScheme <http://data.un.org/kos/sdg/dv> .
 
 sdgp:year a qb:DimensionProperty .
 sdgp:year a skos:Concept .
 sdgp:year skos:prefLabel "Year"@en .
+sdgp:year skos:inScheme <http://data.un.org/kos/sdg/dv> .
 
 sdgp:geoArea a qb:DimensionProperty .
 sdgp:geoArea a skos:Concept .
 sdgp:geoArea skos:prefLabel "Geographic area"@en .
+sdgp:geoArea skos:inScheme <http://data.un.org/kos/sdg/dv> .
+
+sdgv:15_19 a skos:Concept .
+sdgv:15_19 skos:prefLabel "15 to 19 years old"@en .
+sdgv:15_19 skos:broader sdgp:age .
+sdgv:15_19 skos:inScheme <http://data.un.org/kos/sdg/dv> .
+
+sdgv:FEMALE a skos:Concept .
+sdgv:FEMALE skos:prefLabel "Female"@en .
+sdgv:FEMALE skos:broader sdgp:sex .
+sdgv:FEMALE skos:inScheme <http://data.un.org/kos/sdg/dv> .
+
+<http://data.un.org/kos/geo/4> a skos:Concept .
+<http://data.un.org/kos/geo/4> skos:prefLabel "Afganistan" .
+<http://data.un.org/kos/geo/4> skos:broader sdgp:geoArea .
+<http://data.un.org/kos/geo/4> skos:inScheme <http://data.un.org/kos/sdg/dv> .
 
 sdgp:SP_DYN_ADKL a qb:MeasureProperty .
 sdgp:SP_DYN_ADKL a skos:Concept .
 sdgp:SP_DYN_ADKL skos:prefLabel "Adolescent birth rate (per 1,000 women aged 15-19 years)"@en .
 
-sdgv:15_19 a skos:Concept .
-sdgv:15_19 skos:prefLabel "15 to 19 years old"@en .
-sdgv:15_19 skos:broader sdgp:age .
-
-sdgv:FEMALE a skos:Concept .
-sdgv:FEMALE skos:prefLabel "Female"@en .
-sdgv:FEMALE skos:broader sdgp:sex .
-
-<http://data.un.org/kos/geo/4> a skos:Concept .
-<http://data.un.org/kos/geo/4> skos:prefLabel "Afganistan" .
-<http://data.un.org/kos/geo/4> skos:broader sdgp:geoArea .
-
-
+<http://data.un.org/kos/sdg/unit> a skos:ConceptScheme .
+<http://data.un.org/kos/sdg/unit> skos:prefLabel "SDG Series Units"@en .
 
 sdgu:PER_1000_POP a skos:Concept .
 sdgu:PER_1000_POP skos:prefLabel "Per 1,000 population"@en .
