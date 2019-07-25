@@ -74,7 +74,7 @@ PREFIX sdgu: <http://data.un.org/kos/sdg/unit/>
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> qb:componentProperty sdgp:geoArea .
 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1> a qb:Slice .
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/1> qb:dataSet <http://data.un.org/kos/sdg/SP_DYN_ADKL> .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/1> qb:sliceStructure <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1> sdgp:age sdgv:15_19 .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1> sdgp:sex sdgv:FEMALE .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1> sdgp:geoArea <http://data.un.org/kos/geo/4> .
