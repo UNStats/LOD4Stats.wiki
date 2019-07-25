@@ -73,9 +73,6 @@ The following JOSN-LD object presents the geographical data about Canada:
     {
       "@id": "https://www.geonames.org/6251999"
     }
-  ],
-  "flag": {
-    "@id": "http://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Canada%20%28Pantone%29.svg"
-  },
+  ]
 }
 ```
