@@ -157,7 +157,7 @@ sdgdim:geoArea skos:inScheme <http://data.un.org/kos/sdg/dim> .
 <http://data.un.org/kos/sdg/dim/sex/FEMALE> skos:inScheme <http://data.un.org/kos/sdg/dim> .
 
 <http://data.un.org/kos/geo/4> a skos:Concept .
-<http://data.un.org/kos/geo/4> skos:prefLabel "Afganistan" .
+<http://data.un.org/kos/geo/4> skos:prefLabel "Afganistan"@en .
 <http://data.un.org/kos/geo/4> skos:broader sdgdim:geoArea .
 <http://data.un.org/kos/geo/4> skos:inScheme <http://data.un.org/kos/sdg/dim> .
 
