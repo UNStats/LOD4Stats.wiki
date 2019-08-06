@@ -12,25 +12,13 @@ The following JOSN-LD object presents the geographical data about Canada:
     "Country",
     "http://www.w3.org/2004/02/skos/core#Concept"
   ],
-  "http://www.w3.org/2004/02/skos/core#prefLabel": "Canada",
-  "iso2code": "CA",
-  "iso3code": "CAN",
-  "m49code": "124",
-  "http://www.w3.org/2004/02/skos/core#altLabel": [
+  "http://www.w3.org/2004/02/skos/core#prefLabel": [
     {
       "@language": "ar",
       "@value": "كندا"
     },
     {
       "@language": "en",
-      "@value": "Canada"
-    },
-    {
-      "@language": "en-ca",
-      "@value": "Canada"
-    },
-    {
-      "@language": "en-gb",
       "@value": "Canada"
     },
     {
@@ -42,20 +30,21 @@ The following JOSN-LD object presents the geographical data about Canada:
       "@value": "Canada"
     },
     {
-      "@language": "fr",
-      "@value": "Canada (le)"
-    },
-    {
       "@language": "ru",
       "@value": "Канада"
     },
     {
       "@language": "zh",
       "@value": "加拿大"
-    },
+    }
+  ]
+  "iso2code": "CA",
+  "iso3code": "CAN",
+  "m49code": "124",
+  "http://www.w3.org/2004/02/skos/core#altLabel": [
     {
-      "@language": "zh-cn",
-      "@value": "加拿大"
+      "@language": "fr",
+      "@value": "Canada (le)"
     }
   ],
   "http://www.w3.org/2004/02/skos/core#broader": [
