@@ -51,7 +51,7 @@ sdgs:year skos:prefLabel "year"@en .
 
 In order to represent geographical references used in the SDG data series, we developed a bespoke [RDF vocabulary](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-geo.ttl) derived from the [M49 standard](https://unstats.un.org/unsd/methodology/m49/). Further we mapped all countries to the corresponding ids in [GeoNames](https://www.geonames.org/) and [Wikidata](https://www.wikidata.org), and imported some of the relevant information. 
 
-The following JOSN-LD object presents the geographical data about Canada:
+The following RDF snippet presents the geographical data about Canada:
 
 ```
 @prefix geoArea: <http://data.un.org/codes/sdg/geoArea/> .
