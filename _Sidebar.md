@@ -14,7 +14,7 @@
 - [[Dataset metadata description]]
 - [[CSV for the Web]]
 - [[SDG series as RDF Data Cubes]]
-- [[Geographic information]]
+- [[SDG series attributes and attribute codes schemes]]
 - [[HTML embedded structured data]]
 
 
