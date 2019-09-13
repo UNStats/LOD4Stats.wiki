@@ -54,80 +54,18 @@ In order to represent geographical references used in the SDG data series, we de
 The following JOSN-LD object presents the geographical data about Canada:
 
 ```
-{
-  "@context": {
-    "geoArea": "http://data.un.org/codes/sdg/geoArea/",
-    "skos": "http://www.w3.org/2004/02/skos/core#"
-  },
-  "@id": "geoArea:004",
-  "@type": [
-    "skos:Concept",
-    "http://data.un.org/codes/sdg/geoArea",
-    "geoArea:co",
-    "geoArea:dc",
-    "geoArea:ldc"
-  ],
-  "geoArea:iso2code": "AF",
-  "geoArea:iso3code": "AFG",
-  "geoArea:m49code": "4",
-  "skos:altLabel": [
-    {
-      "@language": "en",
-      "@value": "Afghanistan"
-    },
-    {
-      "@language": "fr",
-      "@value": "Afghanistan (l')"
-    }
-  ],
-  "skos:broader": [
-    {
-      "@id": "geoArea:dc"
-    },
-    {
-      "@id": "geoArea:ldc"
-    },
-    {
-      "@id": "geoArea:034"
-    }
-  ],
-  "skos:exactMatch": [
-    {
-      "@id": "http://www.wikidata.org/entity/Q889"
-    },
-    {
-      "@id": "https://www.geonames.org/1149361"
-    }
-  ],
-  "skos:inScheme": {
-    "@id": "http://data.un.org/codes/sdg/geoAreaCodes"
-  },
-  "skos:notation": "004",
-  "skos:prefLabel": [
-    {
-      "@language": "es",
-      "@value": "Afganistán"
-    },
-    {
-      "@language": "en",
-      "@value": "Afghanistan"
-    },
-    {
-      "@language": "fr",
-      "@value": "Afghanistan"
-    },
-    {
-      "@language": "ru",
-      "@value": "Афганистан"
-    },
-    {
-      "@language": "ar",
-      "@value": "أفغانستان"
-    },
-    {
-      "@language": "zh",
-      "@value": "阿富汗"
-    }
-  ]
-}
+@prefix geoArea: <http://data.un.org/codes/sdg/geoArea/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://data.un.org/codes/sdg/geoArea/004>
+  geoArea:iso2code "AF" ;
+  geoArea:iso3code "AFG" ;
+  geoArea:m49code "4" ;
+  a geoArea:co, geoArea:dc, geoArea:ldc, <http://data.un.org/codes/sdg/geoArea>, skos:Concept ;
+  skos:altLabel "Afghanistan (l')"@fr, "Afghanistan"@en ;
+  skos:broader geoArea:034, geoArea:dc, geoArea:ldc ;
+  skos:exactMatch <http://www.wikidata.org/entity/Q889>, <https://www.geonames.org/1149361> ;
+  skos:inScheme <http://data.un.org/codes/sdg/geoAreaCodes> ;
+  skos:notation "004" ;
+  skos:prefLabel "Afganistán"@es, "Afghanistan"@en, "Afghanistan"@fr, "Афганистан"@ru, "أفغانستان"@ar, "阿富汗"@zh .
 ```
