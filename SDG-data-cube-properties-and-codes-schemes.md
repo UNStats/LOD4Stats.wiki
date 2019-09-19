@@ -9,9 +9,10 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX sdmx-dimension:  <http://purl.org/linked-data/sdmx/2009/dimension#> 
 ```
 
+The main "UN SDG Data Series Property Scheme" describes all properties used as dimensions in data cubes and one designated property `sdgc:units` for associating units with observed values. Every such property is both an instance of `skos:Concept` and `rdf:Property`. Moreover, every property except for `sdgc:year`, is also an instance of `rdfs:Class`. Each property except for `sdgc:year` is accompanied with a dedicated concept scheme containing all codes for 
 ```
 <http://data.un.org/codes/sdg> a skos:ConceptScheme .
-<http://data.un.org/codes/sdg> skos:prefLabel "UN SDG Data Series Attributes Scheme"@en .
+<http://data.un.org/codes/sdg> skos:prefLabel "UN SDG Data Series Property Scheme"@en .
 
 sdgc:age a skos:Concept, rdf:Property, rdfs:Class .
 sdgc:age skos:inScheme <http://data.un.org/codes/sdg> .
