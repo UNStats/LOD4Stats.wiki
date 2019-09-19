@@ -4,7 +4,7 @@ TODO
 <http://data.un.org/codes/sdg> a skos:ConceptScheme .
 <http://data.un.org/codes/sdg> skos:prefLabel "UN SDG Data Series Attributes Scheme"@en .
 
-sdgc:age a skos:Concept, rdfs:Class .
+sdgc:age a skos:Concept, rdf:Property, rdfs:Class .
 sdgc:age skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:age skos:prefLabel "age"@en .
 sdgc:ageCodes a skos:ConceptScheme .
@@ -14,7 +14,7 @@ sdgs:ageCodes skos:prefLabel "Coding scheme for attribute: age"@en .
 <http://data.un.org/codes/sdg/age/Y15T19> skos:prefLabel "15 to 19 years old"@en .
 <http://data.un.org/codes/sdg/age/Y15T19> skos:notation "Y15T19" .
 
-sdgc:sex a skos:Concept, rdfs:Class .
+sdgc:sex a skos:Concept, rdf:Property, rdfs:Class .
 sdgc:sex skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:sex skos:prefLabel "sex"@en .
 sdgc:sexCodes a skos:ConceptScheme .
@@ -24,7 +24,7 @@ sdgs:sexCodes skos:prefLabel "Coding scheme for attribute: sex"@en .
 <http://data.un.org/codes/sdg/sex/F> skos:prefLabel "Female"@en .
 <http://data.un.org/codes/sdg/sex/F> skos:notation "F" .
 
-sdgc:geoArea a skos:Concept, rdfs:Class  .
+sdgc:geoArea a skos:Concept, rdfs:Class, rdf:Property  .
 sdgc:geoArea skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:geoArea skos:prefLabel "geographic area"@en .
 sdgc:geoAreaCodes a skos:ConceptScheme .
@@ -34,7 +34,7 @@ sdgs:geoAreaCodes skos:prefLabel "Coding scheme for attribute: geographic area (
 <http://data.un.org/codes/sdg/geoArea/004> skos:prefLabel "Afghanistan"@en .
 <http://data.un.org/codes/sdg/geoArea/004> skos:notation "004" .
 
-sdgc:units a skos:Concept, rdfs:Class  .
+sdgc:units a skos:Concept, rdf:Property, rdfs:Class  .
 sdgc:units skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:units skos:prefLabel "unit of measurement"@en .
 sdgc:unitsCodes a skos:ConceptScheme .
@@ -44,7 +44,7 @@ sdgc:unitsCodes skos:prefLabel "Units of measurement coding scheme"@en .
 <http://data.un.org/codes/sdg/units/PER_1000_POP> skos:prefLabel "Per 1,000 population"@en .
 <http://data.un.org/codes/sdg/units/PER_1000_POP> skos:notation "PER_1000_POP" .
 
-sdgc:year a skos:Concept .
+sdgc:year a skos:Concept, rdf:Property .
 sdgc:year skos:inScheme <http://data.un.org/codes/sdg> .
 sdgs:year skos:prefLabel "year"@en .
 ```
