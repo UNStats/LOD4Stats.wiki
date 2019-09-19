@@ -1,6 +1,6 @@
-In this section we describe the proposed representation of SDG statistical data (series) in the [RDF Data Cube Vocabulary](https://www.w3.org/TR/vocab-data-cube/) - currently, the most popular RDF vocabulary, and a W3C recommendation for representing statistical data. The RDF Data Cube representation is compatible with the [SDMX data model](https://sdmx.org/).
+In this section we describe the representation of SDG statistical data (series) in the [RDF Data Cube Vocabulary](https://www.w3.org/TR/vocab-data-cube/) - currently, the most popular RDF vocabulary, and a W3C recommendation for representing statistical data. The RDF Data Cube representation is compatible with the [SDMX data model](https://sdmx.org/). 
 
-As an example we will use the following slice from the series [SP_DYN_ADKL](https://unstats-undesa.opendata.arcgis.com/datasets/b647b06cc7974a738d26dc75c9b76f23_0).
+As an example we use the following slice from the series [SP_DYN_ADKL](https://unstats-undesa.opendata.arcgis.com/datasets/b647b06cc7974a738d26dc75c9b76f23_0):
 
 ```
 {
@@ -28,6 +28,7 @@ As an example we will use the following slice from the series [SP_DYN_ADKL](http
 }
 ```
 
+In the following we assume the following prefix declarations:
 
 ```
 PREFIX qb: <http://purl.org/linked-data/cube#>
@@ -37,6 +38,8 @@ PREFIX sdgc: <http://data.un.org/codes/sdg/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 PREFIX schema: <http://schema.org> 
 ```
+
+Firstly we define the metadata for all properties serving to express dimensions, measures and units of the data cubes:
 
 ```
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> a qb:MeasureProperty .
@@ -61,6 +64,10 @@ sdgc:units rdfs:subPropertyOf <http://purl.org/linked-data/sdmx/2009/attribute#u
 sdgc:units qb:codeList sdgc:unitsCodes .
 sdgc:units rdfs:range skos:Concept .
 ```
+
+The complete cube properties' metadata for series release `2019.Q2.G.01` is included in the file: [sdg-series-data-cubes-metadata.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-series-data-cubes-metadata.ttl).
+
+Further, we define RDF data cubes using the multi-layer representation involving `qb:DataSet`, `qb:DataStructureDefinition`, `qb:SliceKey`, `qb:Slice`, and `qb:Observation`.
 
 ```
 <http://data.un.org/kos/sdg/SP_DYN_ADKL> a qb:DataSet .
@@ -155,3 +162,5 @@ sdgc:units rdfs:range skos:Concept .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2014> <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> "77.2" .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2014> sdmx-attribute:unitMeasure <http://data.un.org/codes/sdg/units/PER_1000_POP> .
 ```
+
+The complete RDF Data Cube representation of series release `2019.Q2.G.01` is provided in the file: [sdg-series-data-cubes.zip](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-series-data-cubes.zip).
