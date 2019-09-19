@@ -8,7 +8,7 @@ Such metadata descriptions serve to provide an essential linkage between the abs
 * [JSON-LD](https://json-ld.org/spec/latest/json-ld/)-enabled APIs for applications;
 * as structured data markup in the code of static HTML websites about those datasets, to facilitate indexing datasets by [Google Dataset Search](https://toolbox.google.com/datasetsearch) engine. 
 
-### Schema.org example
+## Schema.org example
 
 An example description of a dataset in [schema.org](http://schema.org) as a [JSON-LD](https://json-ld.org/spec/latest/json-ld/) object is presented below. It follows the [guidelines](https://developers.google.com/search/docs/data-types/dataset) by Google Dataset Search. 
 
@@ -74,7 +74,7 @@ This object has been generated directly from the RDF graph using the following l
 [GraphQL query](http://sdg-links.org:8080/graphiql?query=%7B%0A%20%20Dataset_GET(limit%3A%2010)%20%7B%0A%20%20%20%20_id%0A%20%20%20%20_type%0A%20%20%20%20name%0A%20%20%20%20description%0A%20%20%20%20identifier%0A%20%20%20%20url%0A%20%20%20%20sameAs%0A%20%20%20%20keywords(lang%3A%20%22en%22)%0A%20%20%20%20creator%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20url%0A%20%20%20%20%20%20name%0A%20%20%20%20%20%20contactPoint%20%7B%0A%20%20%20%20%20%20%20%20_type%0A%20%20%20%20%20%20%20%20contactType%0A%20%20%20%20%20%20%20%20telephone%0A%20%20%20%20%20%20%20%20email%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%20%20includedInDataCatalog%20%7B%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20name%0A%20%20%20%20%20%20url%0A%20%20%20%20%7D%0A%20%20%20%20distribution%20%7B%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20encodingFormat%0A%20%20%20%20%20%20contentUrl%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A) (see section: [[Query endpoints]]).
 
 
-### DCAT example
+## DCAT example
 
 An analogical description can be achieved using the [DCAT vocabulary](https://www.w3.org/TR/vocab-dcat/), which is an alternative vocabulary claimed to be supported by the Google Dataset Search service for for facilitating discovery of datasets online. Below is the corresponding description of the series `http://data.un.org/kos/sdg/SG_HAZ_CMRMNTRL`:
 
@@ -136,3 +136,114 @@ An analogical description can be achieved using the [DCAT vocabulary](https://ww
 ```
 
 **Note**: since schema.org initiative has much more commercial backing at the moment and growing adoption momentum, we strongly recommend following the schema.org representation in the future.
+
+## CSV for the Web 
+
+Apart from describing the provenance- and subject-related metadata of datasets, covered above, W3C recommends also using additional vocabularies for describing the actual data structures and schemas of the datasets published online, in order to facilitate their automated processing. One such recommendation, [CSV for the Web](https://www.w3.org/TR/tabular-data-primer/), supports descriptions of columns in CSV files on different levels of granularity. As an example, the following JSON-LD file, which should accompany the publication of the CSV dataset https://opendata.arcgis.com/datasets/328c14863e3147c0a57ffcdc1e2e47a0_0.csv, provides basic, machine-accessible list of titles of all the columns included in the CSV file:
+
+```
+{
+    "@context": "http://www.w3.org/ns/csvw",
+    "url": "https://opendata.arcgis.com/datasets/328c14863e3147c0a57ffcdc1e2e47a0_0.csv",
+    "tableSchema": {
+        "columns": [
+            {
+                "titles": "series_release"
+            },
+            {
+                "titles": "series_code"
+            },
+            {
+                "titles": "series_description"
+            },
+            {
+                "titles": "geoAreaCode"
+            },
+            {
+                "titles": "X"
+            },
+            {
+                "titles": "Y"
+            },
+            {
+                "titles": "ISO3CD"
+            },
+            {
+                "titles": "geoAreaName"
+            },
+            {
+                "titles": "sliceId"
+            },
+            {
+                "titles": "Age"
+            },
+            {
+                "titles": "Units"
+            },
+            {
+                "titles": "Age_description"
+            },
+            {
+                "titles": "Units_description"
+            },
+            {
+                "titles": "F2004"
+            },
+            {
+                "titles": "F2005"
+            },
+            {
+                "titles": "F2006"
+            },
+            {
+                "titles": "F2007"
+            },
+            {
+                "titles": "F2008"
+            },
+            {
+                "titles": "F2009"
+            },
+            {
+                "titles": "F2010"
+            },
+            {
+                "titles": "F2011"
+            },
+            {
+                "titles": "F2012"
+            },
+            {
+                "titles": "F2013"
+            },
+            {
+                "titles": "F2014"
+            },
+            {
+                "titles": "F2015"
+            },
+            {
+                "titles": "F2016"
+            },
+            {
+                "titles": "last_5_years_mean"
+            },
+            {
+                "titles": "latest_year"
+            },
+            {
+                "titles": "latest_value"
+            },
+            {
+                "titles": "latest_source"
+            },
+            {
+                "titles": "latest_nature"
+            },
+            {
+                "titles": "FID"
+            }
+        ]
+    }
+}
+```
