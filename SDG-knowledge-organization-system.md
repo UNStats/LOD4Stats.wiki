@@ -23,7 +23,7 @@ The SDG taxonomy describes all _instance data_ of the goal-target-indicator-seri
 * the matching entities in the [SDG Interface Ontology](https://github.com/SDG-InterfaceOntology/sdgio), developed as another SDG-targeted linked data initiative within the UN structures;
 * the matching SDG Goals in [Wikidata](https://www.wikidata.org/wiki/Q7649586).
 
-The following [JSON-LD](https://json-ld.org/spec/latest/json-ld/) object presents an example description of an SDG target 01.01 in SDG KOS dataset:
+The following [JSON-LD](https://json-ld.org/spec/latest/json-ld/) object presents an example description of an SDG target 1.1 in SDG KOS dataset:
 
 ```
 {
@@ -118,7 +118,7 @@ The SDG knowledge resources can be accessed and queried using the following tool
 2. via the GraphDB (RDF store) dashboard and the corresponding SPARQL endpoint available at http://sdg-links.org:7200 (user & password on request);
 3. via an open GraphQL and JSON-LD services (see: [[Query endpoints]]).
 
-## Mappings
+## skos:exactMatch mappings
 
 Some of the SDG entities are mapped to external resources representing the same concepts in other vocabularies (currently [SDGIO](https://www.ebi.ac.uk/ols/ontologies/sdgio) and [Wikidata](https://www.wikidata.org/)). The designated property for representing such mappings is `skos:exactMatch`. For example, the following are the mappings for all SDG goals:
 
