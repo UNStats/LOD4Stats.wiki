@@ -10,7 +10,7 @@
 - [[Tagging information resources]]
 - [[Managing subject tags]]
 - [[Content linking]]
-- [[Demo: Sustainable Development Links]]
+- [[Sustainable Development Links]]
 - [[Dataset metadata description]]
 - [[CSV for the Web]]
 - [[SDG series as RDF Data Cubes]]
