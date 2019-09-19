@@ -1,7 +1,9 @@
-The SDG knowledge organization system (KOS) consists of two parts:
+The SDG knowledge organization system consists of two parts:
 
 * SDG ontology: [sdgs-ontology.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdgs-ontology.ttl)
-* SDG taxonomy: [sdgs-kos.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdgs-kos.ttl)
+* SDG taxonomy: 
+1) [sdg-kos-goals-targets-indicators.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-kos-goals-targets-indicators.ttl); 
+2) [sdg-kos-series-2019-Q2-G-01.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-kos-series-2019-Q2-G-01.ttl); 
 
 The SDG ontology formalizes the basic _schema_ of the SDG goal-target-indicator-series hierarchy, as depicted in the following diagram:
 
