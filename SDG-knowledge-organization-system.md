@@ -19,9 +19,9 @@ To further increase the semantic interoperability of the SDG data, the SDG ontol
 
 The SDG taxonomy describes all _instance data_ of the goal-target-indicator-series hierarchy (i.e., all individual goals, targets, indicators & series). Further, it includes a selection of mappings to external vocabularies: 
 
-* UNBIS and EuroVoc taxonomies (see also: [[Tagging information resources]]), which capture the subjects/keywords associated with specific SDG entities [sdg-kos-subject-mappings.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-kos-subject-mappings.ttl);
-* the matching entities in the [SDG Interface Ontology](https://github.com/SDG-InterfaceOntology/sdgio), developed as another SDG-targeted linked data initiative within the UN structures;
-* the matching SDG Goals in [Wikidata](https://www.wikidata.org/wiki/Q7649586).
+* UNBIS and EuroVoc taxonomies, which capture the subjects/keywords associated with specific SDG entities [sdg-kos-subject-mappings.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-kos-subject-mappings.ttl) (see also: [[Tagging information resources]]);
+* the matching entities in the [SDG Interface Ontology](https://github.com/SDG-InterfaceOntology/sdgio), developed as another SDG-targeted linked data initiative within the UN structures (see [below](https://github.com/UNStats/LOD4Stats/wiki/SDG-knowledge-organization-system#skosexactmatch-mappings));
+* the matching SDG Goals in [Wikidata](https://www.wikidata.org/wiki/Q7649586) (see [below](https://github.com/UNStats/LOD4Stats/wiki/SDG-knowledge-organization-system#skosexactmatch-mappings)).
 
 The following [JSON-LD](https://json-ld.org/spec/latest/json-ld/) object presents an example description of an SDG target 1.1 in SDG KOS dataset:
 
