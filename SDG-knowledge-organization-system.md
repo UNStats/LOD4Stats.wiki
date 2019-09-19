@@ -1,9 +1,7 @@
 The SDG knowledge organization system consists of two parts:
 
 * SDG ontology: [sdgs-ontology.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdgs-ontology.ttl)
-* SDG taxonomy: 
-1) [sdg-kos-goals-targets-indicators.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-kos-goals-targets-indicators.ttl); 
-2) [sdg-kos-series-2019-Q2-G-01.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-kos-series-2019-Q2-G-01.ttl); 
+* SDG taxonomy:  (i) [sdg-kos-goals-targets-indicators.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-kos-goals-targets-indicators.ttl); (ii) [sdg-kos-series-2019-Q2-G-01.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-kos-series-2019-Q2-G-01.ttl); 
 
 The SDG ontology formalizes the basic _schema_ of the SDG goal-target-indicator-series hierarchy, as depicted in the following diagram:
 
@@ -21,7 +19,7 @@ To further increase the semantic interoperability of the SDG data, the SDG ontol
 
 The SDG taxonomy describes all _instance data_ of the goal-target-indicator-series hierarchy (i.e., all individual goals, targets, indicators & series). Further, it includes a selection of mappings to external vocabularies: 
 
-* UNBIS and EuroVoc taxonomies (see also: [[Tagging information resources]]), which capture the subjects/keywords associated with specific SDG entities;
+* UNBIS and EuroVoc taxonomies (see also: [[Tagging information resources]]), which capture the subjects/keywords associated with specific SDG entities [sdg-kos-subject-mappings.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-kos-subject-mappings.ttl);
 * the matching entities in the [SDG Interface Ontology](https://github.com/SDG-InterfaceOntology/sdgio), developed as another SDG-targeted linked data initiative within the UN structures;
 * the matching SDG Goals in [Wikidata](https://www.wikidata.org/wiki/Q7649586).
 
@@ -37,12 +35,25 @@ The following [JSON-LD](https://json-ld.org/spec/latest/json-ld/) object present
         "exactMatch": "http://www.w3.org/2004/02/skos/core#exactMatch",
         "hasIndicator": "http://data.un.org/ontology/sdg#hasIndicator"
     },
-    "@id": "http://data.un.org/kos/sdg/01.01",
+    "@id": "http://data.un.org/kos/sdg/1.1",
     "@type": [
         "http://data.un.org/ontology/sdg#Target",
         "http://www.w3.org/2004/02/skos/core#Concept"
     ],
-    "prefLabel": "01.01 By 2030, eradicate extreme poverty for all people everywhere, currently measured as people living on less than $1.25 a day",
+    "prefLabel": [
+        {
+            "@value": "By 2030, eradicate extreme poverty for all people everywhere, currently measured as people living on less than $1.25 a day",
+            "@language": "en"
+        },
+        {
+            "@value": "De aquí a 2030, erradicar para todas las personas y en todo el mundo la pobreza extrema (actualmente se considera que sufren pobreza extrema las personas que viven con menos de 1,25 dólares de los Estados Unidos al día)",
+            "@language": "es"
+        },
+        {
+            "@value": "D’ici à 2030, éliminer complètement l’extrême pauvreté dans le monde entier (s’entend actuellement du fait de vivre avec moins de 1,25 dollar des États‑Unis par jour)",
+            "@language": "fr"
+        },
+    ],
     "hasIndicator": [
         {
             "@id": "http://data.un.org/kos/sdg/C010101"
