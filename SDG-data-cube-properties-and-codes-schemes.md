@@ -1,5 +1,14 @@
 Following a W3C recommended practice, all properties and their possible codes that are used for representing SDG series as RDF Data Cubes are defined as [SKOS](https://www.w3.org/2009/08/skos-reference/skos.html) concepts and concept schemes. This representation is included in the file: [sdg-codes.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-codes.ttl).
 
+We assume the following prefix declarations:
+
+```
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#> 
+PREFIX sdmx-dimension:  <http://purl.org/linked-data/sdmx/2009/dimension#> 
+```
+
 ```
 <http://data.un.org/codes/sdg> a skos:ConceptScheme .
 <http://data.un.org/codes/sdg> skos:prefLabel "UN SDG Data Series Attributes Scheme"@en .
