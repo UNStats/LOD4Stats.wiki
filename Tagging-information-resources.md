@@ -8,7 +8,7 @@ Different types of digital information resources (e.g., datasets, documents, SDG
 
 Such annotations facilitate content cataloging, semantic search, and content linking (see: [[Content linking]]). 
 
-The following example demonstrates a sample of UNBIS and EuroVoc annotations over the SDG target 01.01:
+The following example demonstrates a sample of UNBIS and EuroVoc annotations over the SDG target 1.1:
 
 ```
 {
