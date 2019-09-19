@@ -28,19 +28,16 @@ The following [JSON-LD](https://json-ld.org/spec/latest/json-ld/) object present
 ```
 {
     "@context": {
-        "subject": "http://purl.org/dc/terms/subject",
-        "notation": "http://www.w3.org/2004/02/skos/core#notation",
-        "prefLabel": "http://www.w3.org/2004/02/skos/core#prefLabel",
-        "inScheme": "http://www.w3.org/2004/02/skos/core#inScheme",
-        "exactMatch": "http://www.w3.org/2004/02/skos/core#exactMatch",
-        "hasIndicator": "http://data.un.org/ontology/sdg#hasIndicator"
+        "dct": "http://purl.org/dc/terms/",
+        "skos": "http://www.w3.org/2004/02/skos/core#",
+        "sdgo": "http://data.un.org/ontology/sdg#"
     },
     "@id": "http://data.un.org/kos/sdg/1.1",
     "@type": [
-        "http://data.un.org/ontology/sdg#Target",
-        "http://www.w3.org/2004/02/skos/core#Concept"
+        "sdgo:Target",
+        "skos:Concept"
     ],
-    "prefLabel": [
+    "skos:prefLabel": [
         {
             "@value": "By 2030, eradicate extreme poverty for all people everywhere, currently measured as people living on less than $1.25 a day",
             "@language": "en"
@@ -54,47 +51,60 @@ The following [JSON-LD](https://json-ld.org/spec/latest/json-ld/) object present
             "@language": "fr"
         },
     ],
-    "hasIndicator": [
+    "skos:altLabel": [
+        {
+            "@value": "Target 1.1",
+            "@language": "en"
+        },
+        {
+            "@value": "Meta 1.1",
+            "@language": "es"
+        },
+        {
+            "@value": "Cible 1.1",
+            "@language": "fr"
+        },
+    ],
+    "sdgo:hasIndicator": [
         {
             "@id": "http://data.un.org/kos/sdg/C010101"
         }
     ],
-    "exactMatch": [
+    "skos:broader": [
+        {
+            "@id": "http://data.un.org/kos/sdg/1"
+        }
+    ],
+    "skos:exactMatch": [
         {
             "@id": "http://purl.unep.org/sdg/SDGIO_00000057"
         }
     ],
-    "subject": [
+    "dct:subject": [
         {
-            "@id": "http://metadata.un.org/thesaurus#1005064",
-            "prefLabel": "POVERTY"
+            "@id": "http://metadata.un.org/thesaurus/1005064"
         },
         {
-            "@id": "http://eurovoc.europa.eu/2281",
-            "prefLabel": "poverty"
+            "@id": "http://eurovoc.europa.eu/2281"
         },
         {
-            "@id": "http://eurovoc.europa.eu/2062",
-            "prefLabel": "standard of living"
+            "@id": "http://eurovoc.europa.eu/2062"
         },
         {
-            "@id": "http://metadata.un.org/thesaurus#1000544",
-            "prefLabel": "BASIC NEEDS"
+            "@id": "http://metadata.un.org/thesaurus/1000544"
         },
         {
-            "@id": "http://eurovoc.europa.eu/6781",
-            "prefLabel": "basic needs"
+            "@id": "http://eurovoc.europa.eu/6781"
         },
         {
-            "@id": "http://metadata.un.org/thesaurus#1006166",
-            "prefLabel": "STANDARD OF LIVING"
+            "@id": "http://metadata.un.org/thesaurus/1006166"
         }
     ],
-    "notation": [
+    "skos:notation": [
         "01.01",
         "1.1"
     ],
-    "inScheme": {
+    "skos:inScheme": {
         "@id": "http://data.un.org/kos/sdg"
     }
 }
