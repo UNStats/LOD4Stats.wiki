@@ -50,3 +50,5 @@ The following example demonstrates a sample of UNBIS and EuroVoc annotations ove
     ]
 }
 ```
+
+All such annotations are included in [sdg-kos-subject-mappings.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-kos-subject-mappings.ttl).
