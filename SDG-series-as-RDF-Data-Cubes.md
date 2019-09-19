@@ -30,7 +30,7 @@ As an example we use the following slice from the series [SP_DYN_ADKL](https://u
 }
 ```
 
-In the following we assume the following prefix declarations:
+We assume the following prefix declarations:
 
 ```
 PREFIX qb: <http://purl.org/linked-data/cube#>
