@@ -5,7 +5,6 @@
 # Contents
 
 - [[SDG knowledge organization system]]
-- [[Mappings]]
 - [[Query endpoints]]
 - [[Tagging information resources]]
 - [[Content linking]]
