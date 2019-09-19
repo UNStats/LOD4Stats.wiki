@@ -10,8 +10,9 @@
 - [[Content linking]]
 - [[Demo: Sustainable Development Links]]
 - [[Dataset metadata description]]
+- [[HTML embedded structured data]]
 - [[SDG series as RDF Data Cubes]]
 - [[SDG series attributes and attribute codes schemes]]
-- [[HTML embedded structured data]]
+
 
 
