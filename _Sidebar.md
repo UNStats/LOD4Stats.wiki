@@ -8,7 +8,7 @@
 - [[Query endpoints]]
 - [[Tagging information resources]]
 - [[Content linking]]
-- [[Sustainable Development Links]]
+- [[Demo: Sustainable Development Links]]
 - [[Dataset metadata description]]
 - [[CSV for the Web]]
 - [[SDG series as RDF Data Cubes]]
