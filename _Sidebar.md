@@ -12,7 +12,7 @@
 - [[Dataset metadata description]]
 - [[HTML embedded structured data]]
 - [[SDG series as RDF Data Cubes]]
-- [[SDG series attributes and attribute codes schemes]]
+- [[SDG data cube properties and codes schemes]]
 
 
 
