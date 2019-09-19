@@ -67,7 +67,7 @@ sdgc:units rdfs:range skos:Concept .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL> schema:version "2019.Q2.G.01" .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL> qb:structure <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> .  
 <http://data.un.org/kos/sdg/SP_DYN_ADKL> <http://data.un.org/codes/sdg/units> <http://data.un.org/codes/sdg/units/PER_1000_POP> .
-<http://data.un.org/kos/sdg/SP_DYN_ADKL> qb:slice <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL> qb:slice <http://data.un.org/kos/sdg/SP_DYN_ADKL/1> .
 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> a qb:DataStructureDefinition .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/1> . 
