@@ -8,7 +8,6 @@
 - [[Mappings]]
 - [[Query endpoints]]
 - [[Tagging information resources]]
-- [[Managing subject tags]]
 - [[Content linking]]
 - [[Sustainable Development Links]]
 - [[Dataset metadata description]]
