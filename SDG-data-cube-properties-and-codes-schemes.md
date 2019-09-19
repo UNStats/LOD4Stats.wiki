@@ -1,4 +1,4 @@
-TODO
+Following a W3C recommended practice, all properties and their possible codes that are used for representing SDG series as RDF Data Cubes are defined as [SKOS](https://www.w3.org/2009/08/skos-reference/skos.html) concepts and concept schemes. This representation is included in the file: [sdg-codes.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-codes.ttl).
 
 ```
 <http://data.un.org/codes/sdg> a skos:ConceptScheme .
@@ -8,7 +8,8 @@ sdgc:age a skos:Concept, rdf:Property, rdfs:Class .
 sdgc:age skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:age skos:prefLabel "age"@en .
 sdgc:ageCodes a skos:ConceptScheme .
-sdgs:ageCodes skos:prefLabel "Coding scheme for attribute: age"@en .
+sdgc:ageCodes skos:prefLabel "Coding scheme for attribute: age"@en .
+sdgc:age rdfs:subPropertyOf sdmx-dimension:age .
 <http://data.un.org/codes/sdg/age/Y15T19> skos:inScheme sdgc:ageCodes .
 <http://data.un.org/codes/sdg/age/Y15T19> a skos:Concept, sdgc:age .
 <http://data.un.org/codes/sdg/age/Y15T19> skos:prefLabel "15 to 19 years old"@en .
@@ -18,7 +19,7 @@ sdgc:sex a skos:Concept, rdf:Property, rdfs:Class .
 sdgc:sex skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:sex skos:prefLabel "sex"@en .
 sdgc:sexCodes a skos:ConceptScheme .
-sdgs:sexCodes skos:prefLabel "Coding scheme for attribute: sex"@en .
+sdgc:sexCodes skos:prefLabel "Coding scheme for attribute: sex"@en .
 <http://data.un.org/codes/sdg/sex/F> skos:inScheme sdgc:sexCodes .
 <http://data.un.org/codes/sdg/sex/F> a skos:Concept, sdgc:sex .
 <http://data.un.org/codes/sdg/sex/F> skos:prefLabel "Female"@en .
@@ -28,7 +29,8 @@ sdgc:geoArea a skos:Concept, rdfs:Class, rdf:Property  .
 sdgc:geoArea skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:geoArea skos:prefLabel "geographic area"@en .
 sdgc:geoAreaCodes a skos:ConceptScheme .
-sdgs:geoAreaCodes skos:prefLabel "Coding scheme for attribute: geographic area (UN M49 standard)"@en .
+sdgc:geoAreaCodes skos:prefLabel "Coding scheme for attribute: geographic area (UN M49 standard)"@en .
+sdgc:geoAreaCodes rdfs:subPropertyOf sdmx-dimension:refArea .
 <http://data.un.org/codes/sdg/geoArea/004> skos:inScheme sdgc:geoAreaCodes .
 <http://data.un.org/codes/sdg/geoArea/004> a skos:Concept, sdgc:geoArea .
 <http://data.un.org/codes/sdg/geoArea/004> skos:prefLabel "Afghanistan"@en .
@@ -46,7 +48,8 @@ sdgc:unitsCodes skos:prefLabel "Units of measurement coding scheme"@en .
 
 sdgc:year a skos:Concept, rdf:Property .
 sdgc:year skos:inScheme <http://data.un.org/codes/sdg> .
-sdgs:year skos:prefLabel "year"@en .
+sdgc:year skos:prefLabel "year"@en .
+sdgc:year rdfs:subPropertyOf sdmx-dimension:refPeriod .
 ```
 
 In order to represent geographical references used in the SDG data series, we developed a bespoke [RDF vocabulary](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-geo.ttl) derived from the [M49 standard](https://unstats.un.org/unsd/methodology/m49/). Further we mapped all countries to the corresponding ids in [GeoNames](https://www.geonames.org/) and [Wikidata](https://www.wikidata.org), and imported some of the relevant information. 
