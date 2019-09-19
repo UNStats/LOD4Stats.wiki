@@ -4,8 +4,10 @@ The end-to-end information extraction and discovery pipeline implemented and sup
 
 1. Extracting textual content from text documents (PDF, DOC, DOCX, HTML) - uploaded from the local machine or referenced via a URL. 
 2. Extracting SDG-related concepts from UNBIS & EuroVoc SKOS taxonomies from the text obtained in step 1.
-3. Querying the triple store with the [[SDG Knowledge Organization System]] to find SDG entities (goals, targets, indicators, series) related directly or indirectly to the extracted concepts. 
-4. Exposing the data about those entities via a JSON-LD resource description API (see: [[Query endpoints]]).
+3. Extracting geographic areas from text obtained in step 1.
+4. Querying the triple store with the [[SDG Knowledge Organization System]] to find SDG entities (goals, targets, indicators, series) related directly or indirectly to the extracted concepts. 
+5. Exposing the data about those entities via a JSON-LD resource description API (see: [[Query endpoints]]).
+6. Exposing the snippets of statistical data corresponding to selected data series and the extracted geographic areas.
 
 ### Sustainable Development Links - screenshot
 
