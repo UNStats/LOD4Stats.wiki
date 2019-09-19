@@ -16,15 +16,15 @@ The following example demonstrates a sample of UNBIS and EuroVoc annotations ove
         "subject": "http://purl.org/dc/terms/subject",
         "prefLabel": "http://www.w3.org/2004/02/skos/core#prefLabel"
     },
-    "@id": "http://data.un.org/kos/sdg/01.01",
+    "@id": "http://data.un.org/kos/sdg/1.1",
     "@type": [
         "http://data.un.org/ontology/sdg#Target",
         "http://www.w3.org/2004/02/skos/core#Concept"
     ],
-    "prefLabel": "01.01 By 2030, eradicate extreme poverty for all people everywhere, currently measured as people living on less than $1.25 a day",
+    "prefLabel": "By 2030, eradicate extreme poverty for all people everywhere, currently measured as people living on less than $1.25 a day",
     "subject": [
         {
-            "@id": "http://metadata.un.org/thesaurus#1005064",
+            "@id": "http://metadata.un.org/thesaurus/1005064",
             "prefLabel": "POVERTY"
         },
         {
@@ -36,7 +36,7 @@ The following example demonstrates a sample of UNBIS and EuroVoc annotations ove
             "prefLabel": "standard of living"
         },
         {
-            "@id": "http://metadata.un.org/thesaurus#1000544",
+            "@id": "http://metadata.un.org/thesaurus/1000544",
             "prefLabel": "BASIC NEEDS"
         },
         {
@@ -44,7 +44,7 @@ The following example demonstrates a sample of UNBIS and EuroVoc annotations ove
             "prefLabel": "basic needs"
         },
         {
-            "@id": "http://metadata.un.org/thesaurus#1006166",
+            "@id": "http://metadata.un.org/thesaurus/1006166",
             "prefLabel": "STANDARD OF LIVING"
         }
     ]
