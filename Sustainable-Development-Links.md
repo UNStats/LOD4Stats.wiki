@@ -1,4 +1,4 @@
-[Sustainable Development Links](http://34.66.148.181:3000) (SDL) is a demo web app utilising linked data techniques and resources for connecting and discovering diverse types of SDG information resources. 
+[Sustainable Development Links](http://sdg-links.org:3000) (SDL) is a demo web app utilising linked data techniques and resources for connecting and discovering diverse types of SDG information resources. 
 
 The end-to-end information extraction and discovery pipeline implemented and supported in the SDL app comprises the following steps:
 
@@ -28,7 +28,7 @@ The combined value of the employed linked data artefacts and data processing ser
 2. Identified text passage with a keyword included: "[...] _beaches estuaries dune systems mangroves **marshes** lagoons swamps reefs etc are_ [...]"
 3. The UNBIS concept extracted from the keyword via its synonym: [WETLANDS](http://metadata.un.org/thesaurus/1007000)
 4. The path from the extracted concept to the subject tag associated with the SDG entity: [WETLANDS](http://metadata.un.org/thesaurus/1007000) -> [SURFACE WATERS](http://metadata.un.org/thesaurus/1006307) -> [WATER](http://metadata.un.org/thesaurus/030500)
-5. The most relevant goal associated with the subject tag [WATER](http://metadata.un.org/thesaurus/030500): [06 Ensure availability and sustainable management of water and sanitation for all](http://34.66.148.181:8080/graphiql?query=%7B%0A%20%20Goal_GET_BY_ID(uris%3A%5B%22http%3A%2F%2Fdata.un.org%2Fkos%2Fsdg%2F06%22%5D)%20%7B%0A%20%20%20%20_id%0A%20%20%20%20label%0A%20%20%20%20exactMatch%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%7D%0A%20%20%20%20keywords%0A%20%20%20%20subject%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20prefLabel%20(lang%3A%22en%22)%0A%20%20%20%20%20%20%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A)
+5. The most relevant goal associated with the subject tag [WATER](http://metadata.un.org/thesaurus/030500): [06 Ensure availability and sustainable management of water and sanitation for all](http://sdg-links.org:8080/graphiql?query=%7B%0A%20%20Goal_GET_BY_ID(uris%3A%5B%22http%3A%2F%2Fdata.un.org%2Fkos%2Fsdg%2F06%22%5D)%20%7B%0A%20%20%20%20_id%0A%20%20%20%20label%0A%20%20%20%20exactMatch%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%7D%0A%20%20%20%20keywords%0A%20%20%20%20subject%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20prefLabel%20(lang%3A%22en%22)%0A%20%20%20%20%20%20%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A)
 6. The Wikidata resource associated with the identified SDG 6 and exposed via the JSON-LD describe API: [http://www.wikidata.org/entity/Q48741129](https://www.wikidata.org/wiki/Q48741129).
 
 ### Accessing concept extraction results

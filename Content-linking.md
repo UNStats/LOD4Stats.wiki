@@ -1,4 +1,4 @@
-Different types of content described via shared taxonomy subjects can be linked together to facilitate content discovery and semantic search. One such content linking mechanism is implemented in the live demo application [Sustainable Development Links](http://34.66.148.181:3000). 
+Different types of content described via shared taxonomy subjects can be linked together to facilitate content discovery and semantic search. One such content linking mechanism is implemented in the live demo application [Sustainable Development Links](http://sdg-links.org:3000). 
 
 The adopted approach involves measuring (and ranking) semantic similarity between two resources, by evaluating the path distances between their annotations within the same taxonomy. For instance, in the following example, a document and a series are semantically similar, as they share one annotation, while also being associated with other two annotations that are closely related to each other within their original taxonomy (one `skos:broader` "hop away").
 
@@ -8,11 +8,11 @@ The adopted approach involves measuring (and ranking) semantic similarity betwee
 
 In a number of cases, (semi-)automated concept extraction and text annotation tools can be usefully involved to simplify discovery of relevant concepts to annotate the content. 
 
-A basic example of a service of this type is exposed at the URL http://34.66.148.181:5000. It extracts UNBIS and EuroVoc concepts from snippets of text, e.g.:
+A basic example of a service of this type is exposed at the URL http://sdg-links.org:5000. It extracts UNBIS and EuroVoc concepts from snippets of text, e.g.:
 
 ```
 curl -X POST \
-  http://34.66.148.181:5000 \
+  http://sdg-links.org:5000 \
   -H 'Content-Type: application/json' \
   -H 'Postman-Token: 4d1ebbfa-49ce-4e5e-a86c-4484e2741138' \
   -H 'cache-control: no-cache' \

@@ -5,8 +5,8 @@ While SPARQL is a very expressive query language and remains the most powerful t
 
 [GraphQL](https://graphql.org/) is a query language and a query execution runtime that can be usefully adapted to act as a JSON-LD API for serving linked data. As an example we have exposed a GraphQL endpoint for querying the [[SDG knowledge organization system]] at:
 
-* UI: http://34.66.148.181:8080/graphiql
-* Server: http://34.66.148.181:8080/graphql
+* UI: http://sdg-links.org:8080/graphiql
+* Server: http://sdg-links.org:8080/graphql
 
 
 The following are a few example queries:
@@ -33,7 +33,7 @@ The following are a few example queries:
 }
 ```
 
-[[shortcut](http://34.66.148.181:8080/graphiql?query=%7B%0A%20%20Indicator_GET%20%7B%0A%20%20%20%20_id%0A%20%20%20%20label(contains%3A%20%22waste%22)%0A%20%20%20%20subject%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%7D%0A%20%20%20%20keywords(lang%3A%20%22en%22)%0A%20%20%20%20hasSeries%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20label%0A%20%20%20%20%20%20notation%0A%20%20%20%20%20%20subject%20%7B%0A%20%20%20%20%20%20%20%20_id%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20keywords(lang%3A%20%22en%22)%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A)]
+[[shortcut](http://sdg-links.org:8080/graphiql?query=%7B%0A%20%20Indicator_GET%20%7B%0A%20%20%20%20_id%0A%20%20%20%20label(contains%3A%20%22waste%22)%0A%20%20%20%20subject%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%7D%0A%20%20%20%20keywords(lang%3A%20%22en%22)%0A%20%20%20%20hasSeries%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20label%0A%20%20%20%20%20%20notation%0A%20%20%20%20%20%20subject%20%7B%0A%20%20%20%20%20%20%20%20_id%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20keywords(lang%3A%20%22en%22)%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A)]
 
 ```
 {
@@ -45,13 +45,13 @@ The following are a few example queries:
 }
 ```
 
-[[shortcut](http://34.66.148.181:8080/graphiql?query=%7B%0A%20%20Series_GET%20%7B%0A%20%20%20%20_id%0A%20%20%20%20label%0A%20%20%20%20keywords(lang%3A%20%22en%22)%0A%20%20%7D%0A%7D%0A)]
+[[shortcut](http://sdg-links.org:8080/graphiql?query=%7B%0A%20%20Series_GET%20%7B%0A%20%20%20%20_id%0A%20%20%20%20label%0A%20%20%20%20keywords(lang%3A%20%22en%22)%0A%20%20%7D%0A%7D%0A)]
 
 These also demonstrate the logical inference capabilities of the underlying RDF triple store, inferring the _keywords_ from the labels of the concept tags associated with specific SDG entities (see: [[Tagging information resources]]).
 
 ## `Describe` service
 
-The `describe` service, exposed at http://34.66.148.181:8080/describe, is a basic REST API endpoint serving descriptions of SDG entities as linked data. The service is built on top of the GraphQL server (see above) and returns a JSON-LD object with all relevant data about a requested SDG entity, whose shape is configurable via a predefined GraphQL query, and depends on the entity's type. The endpoint accepts `POST` requests with the body including a JSON object with two properties:
+The `describe` service, exposed at http://sdg-links.org:8080/describe, is a basic REST API endpoint serving descriptions of SDG entities as linked data. The service is built on top of the GraphQL server (see above) and returns a JSON-LD object with all relevant data about a requested SDG entity, whose shape is configurable via a predefined GraphQL query, and depends on the entity's type. The endpoint accepts `POST` requests with the body including a JSON object with two properties:
 
 1. `uri`: the URI of the requested SDG entity 
 2. `type`: the URI of the type of that entity (`http://data.un.org/kos/sdg/Goal`, `http://data.un.org/kos/sdg/Target`, `http://data.un.org/kos/sdg/Indicator`, `http://data.un.org/kos/sdg/Series`). 
@@ -60,7 +60,7 @@ For instance, the following request will return the description of the SDG serie
 
 ```
 curl -X POST \
-  http://34.66.148.181:8080/describe \
+  http://sdg-links.org:8080/describe \
   -H 'Content-Type: application/json' \
   -d '{
 	"uri": "http://data.un.org/kos/sdg/AG_PRD_FIESMSI",
