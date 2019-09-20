@@ -19,9 +19,10 @@ sdgc:age a skos:Concept, rdf:Property, rdfs:Class .
 sdgc:age skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:age skos:prefLabel "age"@en .
 sdgc:age rdfs:range skos:Concept .
+sdgc:age rdfs:subPropertyOf sdmx-dimension:age .
+
 sdgc:ageCodes a skos:ConceptScheme .
 sdgc:ageCodes skos:prefLabel "Coding scheme for attribute: age"@en .
-sdgc:age rdfs:subPropertyOf sdmx-dimension:age .
 <http://data.un.org/codes/sdg/age/Y15T19> skos:inScheme sdgc:ageCodes .
 <http://data.un.org/codes/sdg/age/Y15T19> a skos:Concept, sdgc:age .
 <http://data.un.org/codes/sdg/age/Y15T19> skos:prefLabel "15 to 19 years old"@en .
@@ -31,6 +32,8 @@ sdgc:sex a skos:Concept, rdf:Property, rdfs:Class .
 sdgc:sex skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:sex skos:prefLabel "sex"@en .
 sdgc:sex rdfs:range skos:Concept .
+sdgc:sex rdfs:subPropertyOf sdmx-dimension:sex .
+
 sdgc:sexCodes a skos:ConceptScheme .
 sdgc:sexCodes skos:prefLabel "Coding scheme for attribute: sex"@en .
 <http://data.un.org/codes/sdg/sex/F> skos:inScheme sdgc:sexCodes .
@@ -42,9 +45,10 @@ sdgc:geoArea a skos:Concept, rdfs:Class, rdf:Property  .
 sdgc:geoArea skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:geoArea skos:prefLabel "geographic area"@en .
 sdgc:geoArea rdfs:range skos:Concept .
+sdgc:geoArea rdfs:subPropertyOf sdmx-dimension:refArea .
+
 sdgc:geoAreaCodes a skos:ConceptScheme .
 sdgc:geoAreaCodes skos:prefLabel "Coding scheme for attribute: geographic area (UN M49 standard)"@en .
-sdgc:geoAreaCodes rdfs:subPropertyOf sdmx-dimension:refArea .
 <http://data.un.org/codes/sdg/geoArea/004> skos:inScheme sdgc:geoAreaCodes .
 <http://data.un.org/codes/sdg/geoArea/004> a skos:Concept, sdgc:geoArea .
 <http://data.un.org/codes/sdg/geoArea/004> skos:prefLabel "Afghanistan"@en .
@@ -54,6 +58,7 @@ sdgc:units a skos:Concept, rdf:Property, rdfs:Class  .
 sdgc:units skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:units skos:prefLabel "unit of measurement"@en .
 sdgc:units rdfs:range skos:Concept .
+
 sdgc:unitsCodes a skos:ConceptScheme .
 sdgc:unitsCodes skos:prefLabel "Units of measurement coding scheme"@en .
 <http://data.un.org/codes/sdg/units/PER_1000_POP> skos:inScheme sdgc:unitsCodes .
