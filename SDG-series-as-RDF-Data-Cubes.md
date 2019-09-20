@@ -49,22 +49,17 @@ Firstly, we define the metadata for all data cube dimension properties, measure 
 
 sdgc:age a qb:DimensionProperty .
 sdgc:age qb:codeList sdgc:ageCodes .
-sdgc:age rdfs:range skos:Concept .
 
 sdgc:sex a qb:DimensionProperty .
 sdgc:sex qb:codeList sdgc:ageCodes .
-sdgc:sex rdfs:range skos:Concept .
 
 sdgc:geoArea a qb:DimensionProperty .
 sdgc:geoArea qb:codeList sdgc:geoAreaCodes .
-sdgc:geoArea rdfs:range skos:Concept .
 
 sdgc:year a qb:DimensionProperty .
-sdgc:year rdfs:range xsd:gYear .
 
 sdgc:units rdfs:subPropertyOf <http://purl.org/linked-data/sdmx/2009/attribute#unitMeasure> .
 sdgc:units qb:codeList sdgc:unitsCodes .
-sdgc:units rdfs:range skos:Concept .
 ```
 
 The complete cube properties' metadata for series release `2019.Q2.G.01` is included in the file: [sdg-series-data-cubes-metadata.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-series-data-cubes-metadata.ttl).
