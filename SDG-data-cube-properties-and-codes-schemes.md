@@ -19,6 +19,7 @@ sdgc:age a skos:Concept, rdf:Property, rdfs:Class .
 sdgc:age skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:age skos:prefLabel "age"@en .
 sdgc:age rdfs:range skos:Concept .
+sdgc:age <http://data.un.org/codes/sdg#sdmxDSDcode> "AGE" .
 sdgc:age rdfs:subPropertyOf sdmx-dimension:age .
 
 sdgc:ageCodes a skos:ConceptScheme .
@@ -32,6 +33,7 @@ sdgc:sex a skos:Concept, rdf:Property, rdfs:Class .
 sdgc:sex skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:sex skos:prefLabel "sex"@en .
 sdgc:sex rdfs:range skos:Concept .
+sdgc:sex <http://data.un.org/codes/sdg#sdmxDSDcode> "SEX" .
 sdgc:sex rdfs:subPropertyOf sdmx-dimension:sex .
 
 sdgc:sexCodes a skos:ConceptScheme .
@@ -45,6 +47,7 @@ sdgc:geoArea a skos:Concept, rdfs:Class, rdf:Property  .
 sdgc:geoArea skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:geoArea skos:prefLabel "geographic area"@en .
 sdgc:geoArea rdfs:range skos:Concept .
+sdgc:geoArea <http://data.un.org/codes/sdg#sdmxDSDcode> "REF_AREA" .
 sdgc:geoArea rdfs:subPropertyOf sdmx-dimension:refArea .
 
 sdgc:geoAreaCodes a skos:ConceptScheme .
@@ -58,6 +61,7 @@ sdgc:units a skos:Concept, rdf:Property, rdfs:Class  .
 sdgc:units skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:units skos:prefLabel "unit of measurement"@en .
 sdgc:units rdfs:range skos:Concept .
+sdgc:units <http://data.un.org/codes/sdg#sdmxDSDcode> "UNIT_MEASURE" .
 
 sdgc:unitsCodes a skos:ConceptScheme .
 sdgc:unitsCodes skos:prefLabel "Units of measurement coding scheme"@en .
@@ -70,6 +74,7 @@ sdgc:year a skos:Concept, rdf:Property .
 sdgc:year skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:year skos:prefLabel "year"@en .
 sdgc:year rdfs:range xsd:gYear .
+sdgc:year <http://data.un.org/codes/sdg#sdmxDSDcode> "TIME_PERIOD" .
 sdgc:year rdfs:subPropertyOf sdmx-dimension:refPeriod .
 ```
 
