@@ -41,7 +41,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 PREFIX schema: <http://schema.org> 
 ```
 
-Firstly we define the metadata for all properties serving to express dimensions, measures and units of the data cubes:
+Firstly, we define the metadata for all data cube dimension properties, measure properties and the dedicated property for associating units with observed values:
 
 ```
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> a qb:MeasureProperty .
