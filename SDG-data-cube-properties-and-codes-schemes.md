@@ -29,6 +29,7 @@ sdgc:ageCodes skos:prefLabel "Coding scheme for attribute: age"@en .
 <http://data.un.org/codes/sdg/age/Y15T19> a skos:Concept, sdgc:age .
 <http://data.un.org/codes/sdg/age/Y15T19> skos:prefLabel "15 to 19 years old"@en .
 <http://data.un.org/codes/sdg/age/Y15T19> skos:notation "Y15T19" .
+<http://data.un.org/codes/sdg/age/Y15T19> <http://data.un.org/codes/sdg#sdmxDSDcode> "Y15T19" .
 
 sdgc:sex a skos:Concept, rdf:Property, rdfs:Class .
 sdgc:sex skos:inScheme <http://data.un.org/codes/sdg> .
@@ -43,6 +44,7 @@ sdgc:sexCodes skos:prefLabel "Coding scheme for attribute: sex"@en .
 <http://data.un.org/codes/sdg/sex/F> a skos:Concept, sdgc:sex .
 <http://data.un.org/codes/sdg/sex/F> skos:prefLabel "Female"@en .
 <http://data.un.org/codes/sdg/sex/F> skos:notation "F" .
+<http://data.un.org/codes/sdg/sex/F> <http://data.un.org/codes/sdg#sdmxDSDcode> "F" .
 
 sdgc:geoArea a skos:Concept, rdfs:Class, rdf:Property  .
 sdgc:geoArea skos:inScheme <http://data.un.org/codes/sdg> .
@@ -70,6 +72,7 @@ sdgc:unitsCodes skos:prefLabel "Units of measurement coding scheme"@en .
 <http://data.un.org/codes/sdg/units/PER_1000_POP> a skos:Concept, sdgc:units .
 <http://data.un.org/codes/sdg/units/PER_1000_POP> skos:prefLabel "Per 1,000 population"@en .
 <http://data.un.org/codes/sdg/units/PER_1000_POP> skos:notation "PER_1000_POP" .
+<http://data.un.org/codes/sdg/units/PER_1000_POP> <http://data.un.org/codes/sdg#sdmxDSDcode> "PER_1000_POP" .
 
 sdgc:year a skos:Concept, rdf:Property .
 sdgc:year skos:inScheme <http://data.un.org/codes/sdg> .
