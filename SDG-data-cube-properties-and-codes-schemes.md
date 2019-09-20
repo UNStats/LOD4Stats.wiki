@@ -87,9 +87,9 @@ The following RDF snippet presents the geographical data about Canada:
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
 <http://data.un.org/codes/sdg/geoArea/004>
-  geoArea:iso2code "AF" ;
-  geoArea:iso3code "AFG" ;
-  geoArea:m49code "4" ;
+  <http://data.un.org/codes/sdg/geoArea#iso2code> "AF" ;
+  <http://data.un.org/codes/sdg/geoArea#iso3code> "AFG" ;
+  <http://data.un.org/codes/sdg/geoArea#m49code> "4" ;
   a geoArea:co, geoArea:dc, geoArea:ldc, <http://data.un.org/codes/sdg/geoArea>, skos:Concept ;
   skos:altLabel "Afghanistan (l')"@fr, "Afghanistan"@en ;
   skos:broader geoArea:034, geoArea:dc, geoArea:ldc ;
