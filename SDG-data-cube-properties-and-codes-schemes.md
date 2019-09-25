@@ -22,7 +22,7 @@ As values of `sdgc:year` range over `xsd:gYear` datatype, this property is not c
 
 The code values for each property (again, except for `sdgc:year`) are further represented in dedicated concept schemes - one per each dimension property. 
 
-The following RDF snippet contains a fragment of the property and code schemes relevant for modelling the example from section [[SDG data cube properties and codes schemes]].
+The following RDF snippet contains a fragment of the property and code schemes relevant for modelling the example from section [[SDG data cube properties and codes schemes]]:
 
 ```
 <http://data.un.org/codes/sdg> a skos:ConceptScheme .
@@ -93,6 +93,8 @@ sdgc:year rdfs:range xsd:gYear .
 sdgc:year <http://data.un.org/codes/sdg#sdmxDSDcode> "TIME_PERIOD" .
 sdgc:year rdfs:subPropertyOf sdmx-dimension:refPeriod .
 ```
+
+Whenever possible, the cube properties are further mapped to their corresponding `sdmx-dimension` properties via the `rdfs:subPropertyOf` relation. Further, we included mappings of properties and codes to their corresponding encoding in the [SDMX SDG Data Structure Definition](https://unstats.un.org/sdgs/iaeg-sdgs/sdmx-working-group/).
 
 In order to represent geographical references used in the SDG data series, we developed a bespoke [RDF vocabulary](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-geo.ttl) derived from the [M49 standard](https://unstats.un.org/unsd/methodology/m49/). Further we mapped all countries to the corresponding ids in [GeoNames](https://www.geonames.org/) and [Wikidata](https://www.wikidata.org), and imported some of the relevant information. 
 
