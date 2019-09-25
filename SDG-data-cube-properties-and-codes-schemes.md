@@ -19,7 +19,7 @@ The main "UN SDG Data Series Property Scheme" describes all properties used as d
 sdgc:age a skos:Concept, rdf:Property, rdfs:Class .
 sdgc:age skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:age skos:prefLabel "age"@en .
-sdgc:age rdfs:range skos:Concept .
+sdgc:age rdfs:range sdgc:age .
 sdgc:age <http://data.un.org/codes/sdg#sdmxDSDcode> "AGE" .
 sdgc:age rdfs:subPropertyOf sdmx-dimension:age .
 
@@ -34,7 +34,7 @@ sdgc:ageCodes skos:prefLabel "Coding scheme for attribute: age"@en .
 sdgc:sex a skos:Concept, rdf:Property, rdfs:Class .
 sdgc:sex skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:sex skos:prefLabel "sex"@en .
-sdgc:sex rdfs:range skos:Concept .
+sdgc:sex rdfs:range sdgc:sex .
 sdgc:sex <http://data.un.org/codes/sdg#sdmxDSDcode> "SEX" .
 sdgc:sex rdfs:subPropertyOf sdmx-dimension:sex .
 
@@ -49,7 +49,7 @@ sdgc:sexCodes skos:prefLabel "Coding scheme for attribute: sex"@en .
 sdgc:geoArea a skos:Concept, rdfs:Class, rdf:Property  .
 sdgc:geoArea skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:geoArea skos:prefLabel "geographic area"@en .
-sdgc:geoArea rdfs:range skos:Concept .
+sdgc:geoArea rdfs:range sdgc:geoArea .
 sdgc:geoArea <http://data.un.org/codes/sdg#sdmxDSDcode> "REF_AREA" .
 sdgc:geoArea rdfs:subPropertyOf sdmx-dimension:refArea .
 
@@ -63,7 +63,7 @@ sdgc:geoAreaCodes skos:prefLabel "Coding scheme for attribute: geographic area (
 sdgc:units a skos:Concept, rdf:Property, rdfs:Class  .
 sdgc:units skos:inScheme <http://data.un.org/codes/sdg> .
 sdgc:units skos:prefLabel "unit of measurement"@en .
-sdgc:units rdfs:range skos:Concept .
+sdgc:units rdfs:range sdgc:units .
 sdgc:units <http://data.un.org/codes/sdg#sdmxDSDcode> "UNIT_MEASURE" .
 
 sdgc:unitsCodes a skos:ConceptScheme .
