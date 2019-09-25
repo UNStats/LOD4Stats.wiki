@@ -94,9 +94,9 @@ sdgc:year <http://data.un.org/codes/sdg#sdmxDSDcode> "TIME_PERIOD" .
 sdgc:year rdfs:subPropertyOf sdmx-dimension:refPeriod .
 ```
 
-Whenever possible, the cube properties are further mapped to their corresponding `sdmx-dimension` properties via the `rdfs:subPropertyOf` relation. Further, we included mappings of properties and codes to their corresponding encoding in the [SDG Data Structure Definition](https://unstats.un.org/sdgs/iaeg-sdgs/sdmx-working-group/), being currently developed by the [IAEG-SDG Working Group on SDMX](https://unstats.un.org/sdgs/files/Working-Group-ToR--SDMX.pdf).
+Whenever possible, the cube properties are further mapped to their corresponding `sdmx-dimension` properties via the `rdfs:subPropertyOf` relation. Further, we included mappings of properties and codes to their corresponding identifiers from the [SDG Data Structure Definition](https://unstats.un.org/sdgs/iaeg-sdgs/sdmx-working-group/), being currently developed by the [IAEG-SDG Working Group on SDMX](https://unstats.un.org/sdgs/files/Working-Group-ToR--SDMX.pdf). These identifiers, whenever available, are associated via the property `http://data.un.org/codes/sdg#sdmxDSDcode`. 
 
-In the special case of geographic concepts, we have substantially extended their descriptions, including: 
+In the special case of geographic concepts, we have further extended their descriptions including: 
 1. corresponding codes and hierarchical structures of the [M49](https://unstats.un.org/unsd/methodology/m49/) and [ISO](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes) standards;
 2. matching URIs from [GeoNames](https://www.geonames.org/) and [Wikidata](https://www.wikidata.org)
 3. multilingual labels imported from Wikidata. 
