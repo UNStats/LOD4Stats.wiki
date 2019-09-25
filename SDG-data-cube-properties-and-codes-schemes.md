@@ -96,18 +96,21 @@ sdgc:year rdfs:subPropertyOf sdmx-dimension:refPeriod .
 
 Whenever possible, the cube properties are further mapped to their corresponding `sdmx-dimension` properties via the `rdfs:subPropertyOf` relation. Further, we included mappings of properties and codes to their corresponding encoding in the [SDG Data Structure Definition](https://unstats.un.org/sdgs/iaeg-sdgs/sdmx-working-group/), being currently developed by the [IAEG-SDG Working Group on SDMX](https://unstats.un.org/sdgs/files/Working-Group-ToR--SDMX.pdf).
 
-In order to represent geographical references used in the SDG data series, we developed a bespoke [RDF vocabulary](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-geo.ttl) derived from the [M49 standard](https://unstats.un.org/unsd/methodology/m49/). Further we mapped all countries to the corresponding ids in [GeoNames](https://www.geonames.org/) and [Wikidata](https://www.wikidata.org), and imported some of the relevant information. 
+In the special case of geographic concepts, we have substantially extended their descriptions, including: 
+1. corresponding codes and hierarchical structures of the [M49](https://unstats.un.org/unsd/methodology/m49/) and [ISO](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes) standards;
+2. matching URIs from [GeoNames](https://www.geonames.org/) and [Wikidata](https://www.wikidata.org)
+3. multilingual labels imported from Wikidata. 
 
-The following RDF snippet presents the geographical data about Canada:
+The following RDF snippet presents the geographic data about Afghanistan:
 
 ```
-@prefix geoArea: <http://data.un.org/codes/sdg/geoArea/> .
+@prefix geo: <http://data.un.org/codes/sdg/geoArea#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
 <http://data.un.org/codes/sdg/geoArea/004>
-  <http://data.un.org/codes/sdg/geoArea#iso2code> "AF" ;
-  <http://data.un.org/codes/sdg/geoArea#iso3code> "AFG" ;
-  <http://data.un.org/codes/sdg/geoArea#m49code> "4" ;
+  geo:iso2code "AF" ;
+  geo:iso3code "AFG" ;
+  geo:m49code "4" ;
   a geoArea:co, geoArea:dc, geoArea:ldc, <http://data.un.org/codes/sdg/geoArea>, skos:Concept ;
   skos:altLabel "Afghanistan (l')"@fr, "Afghanistan"@en ;
   skos:broader geoArea:034, geoArea:dc, geoArea:ldc ;
