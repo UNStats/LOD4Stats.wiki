@@ -11,7 +11,17 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 PREFIX sdmx-dimension:  <http://purl.org/linked-data/sdmx/2009/dimension#> 
 ```
 
-The main "UN SDG Data Series Property Scheme" describes all properties used as dimensions in data cubes and one designated property `sdgc:units` for associating units with observed values. Every such property is both an instance of `skos:Concept` and `rdf:Property`. Moreover, every property except for `sdgc:year`, is also an instance of `rdfs:Class`. Each property except for `sdgc:year` is accompanied with a dedicated concept scheme containing all codes for 
+The main "UN SDG Data Series Property Scheme" describes all properties/attributes used as dimensions in data cubes. If further includes a designated property `sdgc:units` for associating units with observed values. Every such property is an instance of three classes: 
+
+1. `skos:Concept` 
+2. `rdf:Property`
+3. `rdfs:Class` (except for `sdgc:year`). 
+
+This extensive use of punning reflects multiple perspectives on data cube properties: a common semantic concept, a property of an observation with a specific code value, a class of all code values that belong to it.
+As values of `sdgc:year` range over `xsd:gYear` datatype, this property is not considered an `rdfs:Class`.
+
+The code values for each property (again, except for `sdgc:year`) are further represented in dedicated concept schemes - one per each dimension property. 
+
 ```
 <http://data.un.org/codes/sdg> a skos:ConceptScheme .
 <http://data.un.org/codes/sdg> skos:prefLabel "UN SDG Data Series Property Scheme"@en .
