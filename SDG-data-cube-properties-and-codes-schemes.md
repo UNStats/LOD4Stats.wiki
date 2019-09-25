@@ -94,7 +94,7 @@ sdgc:year <http://data.un.org/codes/sdg#sdmxDSDcode> "TIME_PERIOD" .
 sdgc:year rdfs:subPropertyOf sdmx-dimension:refPeriod .
 ```
 
-Whenever possible, the cube properties are further mapped to their corresponding `sdmx-dimension` properties via the `rdfs:subPropertyOf` relation. Further, we included mappings of properties and codes to their corresponding encoding in the [SDMX SDG Data Structure Definition](https://unstats.un.org/sdgs/iaeg-sdgs/sdmx-working-group/).
+Whenever possible, the cube properties are further mapped to their corresponding `sdmx-dimension` properties via the `rdfs:subPropertyOf` relation. Further, we included mappings of properties and codes to their corresponding encoding in the [SDG Data Structure Definition](https://unstats.un.org/sdgs/iaeg-sdgs/sdmx-working-group/), being currently developed by the [IAEG-SDG Working Group on SDMX](https://unstats.un.org/sdgs/files/Working-Group-ToR--SDMX.pdf).
 
 In order to represent geographical references used in the SDG data series, we developed a bespoke [RDF vocabulary](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-geo.ttl) derived from the [M49 standard](https://unstats.un.org/unsd/methodology/m49/). Further we mapped all countries to the corresponding ids in [GeoNames](https://www.geonames.org/) and [Wikidata](https://www.wikidata.org), and imported some of the relevant information. 
 
