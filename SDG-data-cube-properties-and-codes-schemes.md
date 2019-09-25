@@ -22,6 +22,8 @@ As values of `sdgc:year` range over `xsd:gYear` datatype, this property is not c
 
 The code values for each property (again, except for `sdgc:year`) are further represented in dedicated concept schemes - one per each dimension property. 
 
+The following RDF snippet contains a fragment of the property and code schemes relevant for modelling the example from section [[SDG data cube properties and codes schemes]].
+
 ```
 <http://data.un.org/codes/sdg> a skos:ConceptScheme .
 <http://data.un.org/codes/sdg> skos:prefLabel "UN SDG Data Series Property Scheme"@en .
