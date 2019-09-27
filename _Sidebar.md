@@ -6,7 +6,7 @@
 
 - [[SDG knowledge organization system]]
 - [[Query endpoints]]
-- [[Tagging information resources]]
+- [[Tagging information resources and content linking]]
 - [[Content linking]]
 - [[Demo: Sustainable Development Links]]
 - [[Dataset metadata description]]
