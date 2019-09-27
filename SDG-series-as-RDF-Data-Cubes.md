@@ -115,7 +115,7 @@ As SDG series are organized in slices along the temporal dimension, we follow th
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1> qb:observation <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2014> .
 ```
 
-Finally, each observation contains the specific year and the value of the measured property. The units are included both on the dataset-level as well as in each observation. 
+Finally, each observation grouped within a specific slice contains the year of the observation and the value of the observed, measured property. To ease interpretation, the units already included on the dataset-level, are attached again to each observation. 
 
 ```
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2000> a qb:Observation .
