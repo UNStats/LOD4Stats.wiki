@@ -88,7 +88,7 @@ Further, we define RDF data cubes using the multi-layer representation involving
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> qb:sliceKey <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> .
 ```
 
-As SDG series are organized in slices along the temporal dimension, we follow the same approach by associating each dataset with a unique (temporal) slice key (`http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears`). Its role is to define the data structure for slices that group together all observations from different years while fixing the specific selection of code values for every other dimension but the year. 
+As SDG series are organized in slices along the temporal dimension, we follow the same convention and associate each dataset with a unique (temporal) slice key (`http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears`). Its role is to define the data structure for slices that group together all observations from different years while fixing the specific selection of code values for every other dimension but the year on the slice-level. 
 
 ```
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> a qb:SliceKey .
