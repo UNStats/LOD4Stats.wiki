@@ -63,9 +63,9 @@ sdgc:units qb:codeList sdgc:unitsCodes .
 ```
 Note that all properties with dedicated set of coded values are linked to those corresponding code lists via `qb:codeList` predicate. A detailed description of the representation of all coded properties and their code values as SKOS concept schemes is provided in section [[SDG data cube properties and codes schemes]].
 
-The complete cube properties' metadata for series release `2019.Q2.G.01` is included in the file: [sdg-series-data-cubes-metadata.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-series-data-cubes-metadata.ttl).
+The complete metadata for cube properties for series release `2019.Q2.G.01` is included in the file: [sdg-series-data-cubes-metadata.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-series-data-cubes-metadata.ttl).
 
-Further, we define RDF data cubes using the multi-layer representation involving `qb:DataSet`, `qb:DataStructureDefinition`, `qb:SliceKey`, `qb:Slice`, and `qb:Observation`.
+Further, we define RDF data cubes using the multi-layer representation involving `qb:DataSet`, `qb:DataStructureDefinition`, `qb:SliceKey`, `qb:Slice`, and `qb:Observation`. Every data series corresponds in this model to a unique data cube dataset (`http://data.un.org/kos/sdg/SP_DYN_ADKL`, which in fact is the URI of the series itself - see [[SDG knowledge organization system]]) and to a unique measure property that the series captures (`http://data.un.org/kos/sdg/SP_DYN_ADKL/measure`). As SDG series are organized in slices along the temporal dimension, we follow the same approach by associating each dataset with a unique slice key (`http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears`). 
 
 ```
 <http://data.un.org/kos/sdg/SP_DYN_ADKL> a qb:DataSet .
@@ -74,18 +74,18 @@ Further, we define RDF data cubes using the multi-layer representation involving
 <http://data.un.org/kos/sdg/SP_DYN_ADKL> <http://data.un.org/codes/sdg/units> <http://data.un.org/codes/sdg/units/PER_1000_POP> .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL> qb:slice <http://data.un.org/kos/sdg/SP_DYN_ADKL/1> .
 
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> a qb:DataStructureDefinition .
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/1> . 
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/2> . 
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/3> . 
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/4> . 
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/5> . 
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> a qb:DataStructureDefinition .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/1> . 
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/2> . 
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/3> . 
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/4> . 
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> qb:component <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/5> . 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/1> qb:dimension sdgc:age .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/2> qb:dimension sdgc:sex .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/3> qb:dimension sdgc:year .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/4> qb:dimension sdgc:geoArea .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/5> qb:measure <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> .
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears/dsd> qb:sliceKey <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> qb:sliceKey <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> .
 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> a qb:SliceKey .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> rdfs:label "slice by years"@en;
