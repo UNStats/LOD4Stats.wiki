@@ -51,7 +51,7 @@ sdgc:age a qb:DimensionProperty .
 sdgc:age qb:codeList sdgc:ageCodes .
 
 sdgc:sex a qb:DimensionProperty .
-sdgc:sex qb:codeList sdgc:ageCodes .
+sdgc:sex qb:codeList sdgc:sexCodes .
 
 sdgc:geoArea a qb:DimensionProperty .
 sdgc:geoArea qb:codeList sdgc:geoAreaCodes .
