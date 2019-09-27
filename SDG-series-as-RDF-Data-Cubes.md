@@ -65,7 +65,7 @@ Note that all properties with dedicated set of coded values are linked to those 
 
 The complete metadata for cube properties for series release `2019.Q2.G.01` is included in the file: [sdg-series-data-cubes-metadata.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-series-data-cubes-metadata.ttl).
 
-Further, we define RDF data cubes using the multi-layer representation involving `qb:DataSet`, `qb:DataStructureDefinition`, `qb:SliceKey`, `qb:Slice`, and `qb:Observation`. Every data series corresponds in this model to a unique data cube dataset (`http://data.un.org/kos/sdg/SP_DYN_ADKL`, which in fact is the URI of the series itself - see [[SDG knowledge organization system]]) and to a unique measure property that the series captures (`http://data.un.org/kos/sdg/SP_DYN_ADKL/measure`). As SDG series are organized in slices along the temporal dimension, we follow the same approach by associating each dataset with a unique slice key (`http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears`). 
+Further, we define RDF data cubes using the multi-layer representation involving `qb:DataSet`, `qb:DataStructureDefinition`, `qb:SliceKey`, `qb:Slice`, and `qb:Observation`. Every data series corresponds in this model to a unique data cube dataset (`http://data.un.org/kos/sdg/SP_DYN_ADKL`, which in fact is the URI of the series itself - see [[SDG knowledge organization system]]) and to a unique measure property that the series captures (`http://data.un.org/kos/sdg/SP_DYN_ADKL/measure`). 
 
 ```
 <http://data.un.org/kos/sdg/SP_DYN_ADKL> a qb:DataSet .
@@ -86,7 +86,11 @@ Further, we define RDF data cubes using the multi-layer representation involving
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/4> qb:dimension sdgc:geoArea .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd/5> qb:measure <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> qb:sliceKey <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> .
+```
 
+As SDG series are organized in slices along the temporal dimension, we follow the same approach by associating each dataset with a unique slice key (`http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears`). The role of the slice key is to allow for grouping all observations from different years for a given set of code values fixed for every other dimension but the year. 
+
+```
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> a qb:SliceKey .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> rdfs:label "slice by years"@en;
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> rdfs:comment "Temporal slice of SP_DYN_ADKL (all years grouped together, while other dimensions fixed at specific values.)"@en;
