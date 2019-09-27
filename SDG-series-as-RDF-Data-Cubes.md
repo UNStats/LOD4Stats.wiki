@@ -88,7 +88,7 @@ Further, we define RDF data cubes using the multi-layer representation involving
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/dsd> qb:sliceKey <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> .
 ```
 
-As SDG series are organized in slices along the temporal dimension, we follow the same approach by associating each dataset with a unique slice key (`http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears`). The role of the slice key is to allow for grouping all observations from different years for a given set of code values fixed for every other dimension but the year. 
+As SDG series are organized in slices along the temporal dimension, we follow the same approach by associating each dataset with a unique (temporal) slice key (`http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears`). Its role is to define the data structure for slices that group together all observations from different years while fixing the specific selection of code values for every other dimension but the year. 
 
 ```
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> a qb:SliceKey .
@@ -113,7 +113,11 @@ As SDG series are organized in slices along the temporal dimension, we follow th
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1> qb:observation <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2011> .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1> qb:observation <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2013> .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1> qb:observation <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2014> .
+```
 
+Finally, each observation contains the specific year and the value of the measured property. The units are included both on the dataset-level as well as in each observation. 
+
+```
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2000> a qb:Observation .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2000> sdgc:year "2000"^^xsd:gYear .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2000> <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> "193.8" .
