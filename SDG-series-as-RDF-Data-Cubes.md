@@ -61,6 +61,7 @@ sdgc:year a qb:DimensionProperty .
 sdgc:units rdfs:subPropertyOf <http://purl.org/linked-data/sdmx/2009/attribute#unitMeasure> .
 sdgc:units qb:codeList sdgc:unitsCodes .
 ```
+Note that all properties with dedicated set of coded values are linked to the corresponding code taxonomies (`qb:codeList`). A detailed description of the representation of all coded properties and their code values as SKOS concept schemes is provided in section [[SDG data cube properties and codes schemes]].
 
 The complete cube properties' metadata for series release `2019.Q2.G.01` is included in the file: [sdg-series-data-cubes-metadata.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-series-data-cubes-metadata.ttl).
 
