@@ -41,7 +41,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 PREFIX schema: <http://schema.org> 
 ```
 
-Firstly, we define the metadata for all data cube dimension properties, measure properties and the dedicated property for associating units with observed values:
+Firstly, we define the metadata for all data cube dimension properties (`qb:DimensionProperty`), measure properties (`qb:MeasureProperty`) and the dedicated property for associating units with observed values (`sdgc:units`):
 
 ```
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> a qb:MeasureProperty .
@@ -159,3 +159,4 @@ Further, we define RDF data cubes using the multi-layer representation involving
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2014> <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> "77.2" .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2014> sdmx-attribute:unitMeasure <http://data.un.org/codes/sdg/units/PER_1000_POP> .
 ```
+The complete representation of statistical data for the series release `2019.Q2.G.01` is included in the file [sdg-series-data-cubes.zip](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-series-data-cubes.zip).
