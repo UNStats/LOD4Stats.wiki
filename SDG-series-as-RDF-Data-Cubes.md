@@ -1,6 +1,6 @@
 In this section we describe the representation of SDG statistical data (series) in the [RDF Data Cube Vocabulary](https://www.w3.org/TR/vocab-data-cube/) - currently, the most popular RDF vocabulary, and a W3C recommendation for representing statistical data. The RDF Data Cube representation is compatible with the [SDMX data model](https://sdmx.org/). A number of modeling choices adopted here have been based on the recommendations established in the research survey "[On modeling linked open statistical data](https://www.sciencedirect.com/science/article/pii/S1570826818300544)", by Kalampokis, Et Al.
 
-The complete representation of the SDG data series release "2019.Q2.G.01" is included in the files: [sdg-series-data-cubes-metadata.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-series-data-cubes-metadata.ttl) and [sdg-series-data-cubes.zip](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-series-data-cubes.zip).
+The complete representation of the SDG data series release `2019.Q2.G.01` is included in the files: [sdg-series-data-cubes-metadata.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-series-data-cubes-metadata.ttl) and [sdg-series-data-cubes.zip](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-series-data-cubes.zip).
 
 As an example we use the following slice from the series [SP_DYN_ADKL](https://unstats-undesa.opendata.arcgis.com/datasets/b647b06cc7974a738d26dc75c9b76f23_0):
 
@@ -159,5 +159,3 @@ Further, we define RDF data cubes using the multi-layer representation involving
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2014> <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> "77.2" .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2014> sdmx-attribute:unitMeasure <http://data.un.org/codes/sdg/units/PER_1000_POP> .
 ```
-
-The complete RDF Data Cube representation of series release `2019.Q2.G.01` is provided in the file: [sdg-series-data-cubes.zip](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-series-data-cubes.zip).
