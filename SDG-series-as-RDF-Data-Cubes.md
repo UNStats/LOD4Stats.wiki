@@ -99,7 +99,7 @@ As SDG series are organized in slices along the temporal dimension, we follow th
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> qb:componentProperty sdgc:geoArea .
 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1> a qb:Slice .
-<http://data.un.org/kos/sdg/SP_DYN_ADKL/1> qb:dataSet <http://data.un.org/kos/sdg/SP_DYN_ADKL> .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/1> qb:sliceStructure <http://data.un.org/kos/sdg/SP_DYN_ADKL/sliceByYears> .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1> sdgc:age <http://data.un.org/codes/sdg/age/Y15T19> .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1> sdgc:sex <http://data.un.org/codes/sdg/sex/F> .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1> sdgc:geoArea <http://data.un.org/codes/sdg/geoArea/004> .
@@ -119,51 +119,61 @@ Finally, each observation grouped within a specific slice contains the year of t
 
 ```
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2000> a qb:Observation .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2000> qb:dataSet <http://data.un.org/kos/sdg/SP_DYN_ADKL> .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2000> sdgc:year "2000"^^xsd:gYear .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2000> <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> "193.8" .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2000> sdmx-attribute:unitMeasure <http://data.un.org/codes/sdg/units/PER_1000_POP> .
 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2003> a qb:Observation .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2003> qb:dataSet <http://data.un.org/kos/sdg/SP_DYN_ADKL> .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2003> sdgc:year "2003"^^xsd:gYear .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2003> <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> "151.8" .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2003> sdmx-attribute:unitMeasure <http://data.un.org/codes/sdg/units/PER_1000_POP> .
 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2005> a qb:Observation .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2005> qb:dataSet <http://data.un.org/kos/sdg/SP_DYN_ADKL> .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2005> sdgc:year "2005"^^xsd:gYear .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2005> <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> "117.4" .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2005> sdmx-attribute:unitMeasure <http://data.un.org/codes/sdg/units/PER_1000_POP> .
 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2006> a qb:Observation .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2006> qb:dataSet <http://data.un.org/kos/sdg/SP_DYN_ADKL> .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2006> sdgc:year "2006"^^xsd:gYear .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2006> <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> "126.2" .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2006> sdmx-attribute:unitMeasure <http://data.un.org/codes/sdg/units/PER_1000_POP> .
 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2007> a qb:Observation .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2007> qb:dataSet <http://data.un.org/kos/sdg/SP_DYN_ADKL> .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2007> sdgc:year "2007"^^xsd:gYear .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2007> <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> "103.0" .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2007> sdmx-attribute:unitMeasure <http://data.un.org/codes/sdg/units/PER_1000_POP> .
 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2008> a qb:Observation .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2008> qb:dataSet <http://data.un.org/kos/sdg/SP_DYN_ADKL> .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2008> sdgc:year "2008"^^xsd:gYear .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2008> <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> "90.0" .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2008> sdmx-attribute:unitMeasure <http://data.un.org/codes/sdg/units/PER_1000_POP> .
 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2009> a qb:Observation .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2009> qb:dataSet <http://data.un.org/kos/sdg/SP_DYN_ADKL> .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2009> sdgc:year "2009"^^xsd:gYear .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2009> <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> "80.0" .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2009> sdmx-attribute:unitMeasure <http://data.un.org/codes/sdg/units/PER_1000_POP> .
 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2011> a qb:Observation .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2011> qb:dataSet <http://data.un.org/kos/sdg/SP_DYN_ADKL> .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2011> sdgc:year "2011"^^xsd:gYear .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2011> <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> "125.7" .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2011> sdmx-attribute:unitMeasure <http://data.un.org/codes/sdg/units/PER_1000_POP> .
 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2013> a qb:Observation .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2013> qb:dataSet <http://data.un.org/kos/sdg/SP_DYN_ADKL> .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2013> sdgc:year "2013"^^xsd:gYear .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2013> <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> "87.0" .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2013> sdmx-attribute:unitMeasure <http://data.un.org/codes/sdg/units/PER_1000_POP> .
 
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2014> a qb:Observation .
+<http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2014> qb:dataSet <http://data.un.org/kos/sdg/SP_DYN_ADKL> .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2014> sdgc:year "2013"^^xsd:gYear .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2014> <http://data.un.org/kos/sdg/SP_DYN_ADKL/measure> "77.2" .
 <http://data.un.org/kos/sdg/SP_DYN_ADKL/1/2014> sdmx-attribute:unitMeasure <http://data.un.org/codes/sdg/units/PER_1000_POP> .
