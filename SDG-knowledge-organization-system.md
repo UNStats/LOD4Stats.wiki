@@ -123,24 +123,24 @@ The SDG knowledge resources can be accessed and queried using the following tool
 Some of the SDG entities are mapped to external resources representing the same concepts in other vocabularies (currently [SDGIO](https://www.ebi.ac.uk/ols/ontologies/sdgio) and [Wikidata](https://www.wikidata.org/)). The designated property for representing such mappings is `skos:exactMatch`. For example, the following are the mappings for all SDG goals:
 
 ```
-<http://metadata.un.org/sdg/01> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000035> .
-<http://metadata.un.org/sdg/01> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q50214636> .
-<http://metadata.un.org/sdg/02> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000036> .
-<http://metadata.un.org/sdg/02> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q50215926> .
-<http://metadata.un.org/sdg/03> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000037> .
-<http://metadata.un.org/sdg/03> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q50216838> .
-<http://metadata.un.org/sdg/04> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000038> .
-<http://metadata.un.org/sdg/04> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q53581209> .
-<http://metadata.un.org/sdg/05> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000039> .
-<http://metadata.un.org/sdg/05> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q53581210> .
-<http://metadata.un.org/sdg/06> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000040> .
-<http://metadata.un.org/sdg/06> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q48741129> .
-<http://metadata.un.org/sdg/07> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000041> .
-<http://metadata.un.org/sdg/07> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q53581213> .
-<http://metadata.un.org/sdg/08> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000042> .
-<http://metadata.un.org/sdg/08> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q53581217> .
-<http://metadata.un.org/sdg/09> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000043> .
-<http://metadata.un.org/sdg/09> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q53581219> .
+<http://metadata.un.org/sdg/1> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000035> .
+<http://metadata.un.org/sdg/1> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q50214636> .
+<http://metadata.un.org/sdg/2> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000036> .
+<http://metadata.un.org/sdg/2> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q50215926> .
+<http://metadata.un.org/sdg/3> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000037> .
+<http://metadata.un.org/sdg/3> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q50216838> .
+<http://metadata.un.org/sdg/4> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000038> .
+<http://metadata.un.org/sdg/4> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q53581209> .
+<http://metadata.un.org/sdg/5> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000039> .
+<http://metadata.un.org/sdg/5> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q53581210> .
+<http://metadata.un.org/sdg/6> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000040> .
+<http://metadata.un.org/sdg/6> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q48741129> .
+<http://metadata.un.org/sdg/7> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000041> .
+<http://metadata.un.org/sdg/7> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q53581213> .
+<http://metadata.un.org/sdg/8> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000042> .
+<http://metadata.un.org/sdg/8> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q53581217> .
+<http://metadata.un.org/sdg/9> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000043> .
+<http://metadata.un.org/sdg/9> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q53581219> .
 <http://metadata.un.org/sdg/10> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000044> .
 <http://metadata.un.org/sdg/10> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://www.wikidata.org/entity/Q53581222> .
 <http://metadata.un.org/sdg/11> <http://www.w3.org/2004/02/skos/core#exactMatch> <http://purl.unep.org/sdg/SDGIO_00000045> .
@@ -190,23 +190,23 @@ SELECT * WHERE {
 ```
 |x                            |y                                       |wikiSubject                             |lab                    |image                                                                                       |
 |-----------------------------|----------------------------------------|----------------------------------------|-----------------------|--------------------------------------------------------------------------------------------|
-|http://metadata.un.org/sdg/01|http://www.wikidata.org/entity/Q50214636|http://www.wikidata.org/entity/Q10294   |poverty                |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%201.png |
-|http://metadata.un.org/sdg/01|http://www.wikidata.org/entity/Q50214636|http://www.wikidata.org/entity/Q131201  |sustainable development|http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%201.png |
-|http://metadata.un.org/sdg/02|http://www.wikidata.org/entity/Q50215926|http://www.wikidata.org/entity/Q165947  |hunger                 |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%202.png |
-|http://metadata.un.org/sdg/02|http://www.wikidata.org/entity/Q50215926|http://www.wikidata.org/entity/Q131201  |sustainable development|http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%202.png |
-|http://metadata.un.org/sdg/03|http://www.wikidata.org/entity/Q50216838|http://www.wikidata.org/entity/Q15854939|welfare                |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%203.png |
-|http://metadata.un.org/sdg/03|http://www.wikidata.org/entity/Q50216838|http://www.wikidata.org/entity/Q31207   |health care            |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%203.png |
-|http://metadata.un.org/sdg/03|http://www.wikidata.org/entity/Q50216838|http://www.wikidata.org/entity/Q131201  |sustainable development|http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%203.png |
-|http://metadata.un.org/sdg/04|http://www.wikidata.org/entity/Q53581209|http://www.wikidata.org/entity/Q131201  |sustainable development|http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%204.png |
-|http://metadata.un.org/sdg/04|http://www.wikidata.org/entity/Q53581209|http://www.wikidata.org/entity/Q8434    |education              |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%204.png |
-|http://metadata.un.org/sdg/05|http://www.wikidata.org/entity/Q53581210|http://www.wikidata.org/entity/Q113453  |gender equality        |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%205.png |
-|http://metadata.un.org/sdg/06|http://www.wikidata.org/entity/Q48741129|http://www.wikidata.org/entity/Q283     |water                  |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%206.png |
-|http://metadata.un.org/sdg/06|http://www.wikidata.org/entity/Q48741129|http://www.wikidata.org/entity/Q949149  |sanitation             |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%206.png |
-|http://metadata.un.org/sdg/07|http://www.wikidata.org/entity/Q53581213|http://www.wikidata.org/entity/Q3406659 |energy production      |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%207.png |
-|http://metadata.un.org/sdg/08|http://www.wikidata.org/entity/Q53581217|http://www.wikidata.org/entity/Q189833  |economic growth        |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%208.png |
-|http://metadata.un.org/sdg/09|http://www.wikidata.org/entity/Q53581219|http://www.wikidata.org/entity/Q8148    |industry               |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%209.png |
-|http://metadata.un.org/sdg/09|http://www.wikidata.org/entity/Q53581219|http://www.wikidata.org/entity/Q121359  |infrastructure         |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%209.png |
-|http://metadata.un.org/sdg/09|http://www.wikidata.org/entity/Q53581219|http://www.wikidata.org/entity/Q174165  |innovation             |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%209.png |
+|http://metadata.un.org/sdg/1 |http://www.wikidata.org/entity/Q50214636|http://www.wikidata.org/entity/Q10294   |poverty                |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%201.png |
+|http://metadata.un.org/sdg/1 |http://www.wikidata.org/entity/Q50214636|http://www.wikidata.org/entity/Q131201  |sustainable development|http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%201.png |
+|http://metadata.un.org/sdg/2 |http://www.wikidata.org/entity/Q50215926|http://www.wikidata.org/entity/Q165947  |hunger                 |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%202.png |
+|http://metadata.un.org/sdg/2 |http://www.wikidata.org/entity/Q50215926|http://www.wikidata.org/entity/Q131201  |sustainable development|http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%202.png |
+|http://metadata.un.org/sdg/3 |http://www.wikidata.org/entity/Q50216838|http://www.wikidata.org/entity/Q15854939|welfare                |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%203.png |
+|http://metadata.un.org/sdg/3 |http://www.wikidata.org/entity/Q50216838|http://www.wikidata.org/entity/Q31207   |health care            |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%203.png |
+|http://metadata.un.org/sdg/3 |http://www.wikidata.org/entity/Q50216838|http://www.wikidata.org/entity/Q131201  |sustainable development|http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%203.png |
+|http://metadata.un.org/sdg/4 |http://www.wikidata.org/entity/Q53581209|http://www.wikidata.org/entity/Q131201  |sustainable development|http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%204.png |
+|http://metadata.un.org/sdg/4 |http://www.wikidata.org/entity/Q53581209|http://www.wikidata.org/entity/Q8434    |education              |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%204.png |
+|http://metadata.un.org/sdg/5 |http://www.wikidata.org/entity/Q53581210|http://www.wikidata.org/entity/Q113453  |gender equality        |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%205.png |
+|http://metadata.un.org/sdg/6 |http://www.wikidata.org/entity/Q48741129|http://www.wikidata.org/entity/Q283     |water                  |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%206.png |
+|http://metadata.un.org/sdg/6 |http://www.wikidata.org/entity/Q48741129|http://www.wikidata.org/entity/Q949149  |sanitation             |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%206.png |
+|http://metadata.un.org/sdg/7 |http://www.wikidata.org/entity/Q53581213|http://www.wikidata.org/entity/Q3406659 |energy production      |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%207.png |
+|http://metadata.un.org/sdg/8 |http://www.wikidata.org/entity/Q53581217|http://www.wikidata.org/entity/Q189833  |economic growth        |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%208.png |
+|http://metadata.un.org/sdg/9 |http://www.wikidata.org/entity/Q53581219|http://www.wikidata.org/entity/Q8148    |industry               |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%209.png |
+|http://metadata.un.org/sdg/9 |http://www.wikidata.org/entity/Q53581219|http://www.wikidata.org/entity/Q121359  |infrastructure         |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%209.png |
+|http://metadata.un.org/sdg/9 |http://www.wikidata.org/entity/Q53581219|http://www.wikidata.org/entity/Q174165  |innovation             |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%209.png |
 |http://metadata.un.org/sdg/10|http://www.wikidata.org/entity/Q53581222|http://www.wikidata.org/entity/Q13416790|social equality        |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%2010.png|
 |http://metadata.un.org/sdg/11|http://www.wikidata.org/entity/Q53581228|http://www.wikidata.org/entity/Q515     |city                   |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%2011.png|
 |http://metadata.un.org/sdg/11|http://www.wikidata.org/entity/Q53581228|http://www.wikidata.org/entity/Q486972  |human settlement       |http://commons.wikimedia.org/wiki/Special:FilePath/Sustainable%20Development%20Goal%2011.png|
