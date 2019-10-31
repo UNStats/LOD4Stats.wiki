@@ -54,7 +54,7 @@ These also demonstrate the logical inference capabilities of the underlying RDF 
 The `describe` service, exposed at http://sdg-links.org:8080/describe, is a basic REST API endpoint serving descriptions of SDG entities as linked data. The service is built on top of the GraphQL server (see above) and returns a JSON-LD object with all relevant data about a requested SDG entity, whose shape is configurable via a predefined GraphQL query, and depends on the entity's type. The endpoint accepts `POST` requests with the body including a JSON object with two properties:
 
 1. `uri`: the URI of the requested SDG entity 
-2. `type`: the URI of the type of that entity (`http://data.un.org/kos/sdg/Goal`, `http://data.un.org/kos/sdg/Target`, `http://data.un.org/kos/sdg/Indicator`, `http://data.un.org/kos/sdg/Series`). 
+2. `type`: the URI of the type of that entity (`http://metadata.un.org/sdg/Goal`, `http://metadata.un.org/sdg/Target`, `http://metadata.un.org/sdg/Indicator`, `http://metadata.un.org/sdg/Series`). 
 
 For instance, the following request will return the description of the SDG series `AG_PRD_FIESMSI`:
 
@@ -63,9 +63,9 @@ curl -X POST \
   http://sdg-links.org:8080/describe \
   -H 'Content-Type: application/json' \
   -d '{
-	"uri": "http://data.un.org/kos/sdg/AG_PRD_FIESMSI",
-	"type": "http://data.un.org/kos/sdg/Series"
+	"uri": "http://metadata.un.org/sdg/AG_PRD_FIESMSI",
+	"type": "http://metadata.un.org/sdg/Series"
 }'
 ```
 
-The service can be easily enhanced to automatically discover the type of the requested entity. Also, if run on the domain `http://data.un.org/`, it can be adapted to serve the data simply by resolving the entities' URIs.
+The service can be easily enhanced to automatically discover the type of the requested entity. Also, if run on the domain `http://metadata.un.org/`, it can be adapted to serve the data simply by resolving the entities' URIs.

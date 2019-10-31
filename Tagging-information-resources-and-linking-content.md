@@ -18,9 +18,9 @@ The following example demonstrates a sample of UNBIS and EuroVoc annotations ove
         "subject": "http://purl.org/dc/terms/subject",
         "prefLabel": "http://www.w3.org/2004/02/skos/core#prefLabel"
     },
-    "@id": "http://data.un.org/kos/sdg/1.1",
+    "@id": "http://metadata.un.org/sdg/1.1",
     "@type": [
-        "http://data.un.org/ontology/sdg#Target",
+        "http://metadata.un.org/sdg/ontology#Target",
         "http://www.w3.org/2004/02/skos/core#Concept"
     ],
     "prefLabel": "By 2030, eradicate extreme poverty for all people everywhere, currently measured as people living on less than $1.25 a day",
@@ -76,12 +76,12 @@ In the following example, all `subject` values of the indicator `01.03.01` are *
 ```
 {
     "@context": {
-        "hasSeries": "http://data.un.org/ontology/sdg#hasSeries",
+        "hasSeries": "http://metadata.un.org/sdg/ontology#hasSeries",
         "keywords": "http://schema.org/keywords",
         "subject": "http://purl.org/dc/terms/subject",
         "prefLabel": "http://www.w3.org/2004/02/skos/core#prefLabel"
     },
-    "@id": "http://data.un.org/kos/sdg/C010301",
+    "@id": "http://metadata.un.org/sdg/C010301",
     "prefLabel": "01.03.01 Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",
     "subject": [
         {
@@ -124,7 +124,7 @@ In the following example, all `subject` values of the indicator `01.03.01` are *
     ],
     "hasSeries": [
         {
-            "@id": "http://data.un.org/kos/sdg/SI_COV_WKINJRY",
+            "@id": "http://metadata.un.org/sdg/SI_COV_WKINJRY",
             "prefLabel": "Proportion of employed population covered in the event of work injury (%)",
             "subject": [
                 {
@@ -196,7 +196,7 @@ In the following example, all `subject` values of the indicator `01.03.01` are *
             ]
         },
         {
-            "@id": "http://data.un.org/kos/sdg/SI_COV_PENSN",
+            "@id": "http://metadata.un.org/sdg/SI_COV_PENSN",
             "prefLabel": "Proportion of population above statutory pensionable age receiving a pension, by sex (%)",
             "subject": [
                 {
@@ -249,7 +249,7 @@ In the following example, all `subject` values of the indicator `01.03.01` are *
             ]
         },
         {
-            "@id": "http://data.un.org/kos/sdg/SI_COV_UEMP",
+            "@id": "http://metadata.un.org/sdg/SI_COV_UEMP",
             "prefLabel": "Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",
             "subject": [
                 {

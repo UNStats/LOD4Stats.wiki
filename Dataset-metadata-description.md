@@ -15,13 +15,13 @@ An example description of a dataset in [schema.org](http://schema.org) as a [JSO
 ```
 {
   "@context":"https://schema.org/",
-  "@id":"http://data.un.org/kos/sdg/SG_HAZ_CMRMNTRL",
+  "@id":"http://metadata.un.org/sdg/SG_HAZ_CMRMNTRL",
   "@type":"Dataset",
   "name":"Series SG_HAZ_CMRMNTRL: Compliance with the Montreal Protocol on hazardous waste and other chemicals.",
   "description":"Series SG_HAZ_CMRMNTRL (Indicator 12.4.1): Compliance with the Montreal Protocol on hazardous waste and other chemicals.",
   "identifier": "SG_HAZ_CMRMNTRL",
   "version": "2018.Q2.G.01",
-  "url":"http://data.un.org/kos/sdg/SG_HAZ_CMRMNTRL",
+  "url":"http://metadata.un.org/sdg/SG_HAZ_CMRMNTRL",
   "sameAs":"http://www.sdg.org/datasets/aa7580f18abc4ba39980a815a936040b_0",
   "keywords":[
      "INDUSTRY > WASTE DISPOSAL > HAZARDOUS WASTE",
@@ -65,7 +65,7 @@ An example description of a dataset in [schema.org](http://schema.org) as a [JSO
 }
 ```
 
-Note, that as JSON-LD can be seen as merely a different serialization of the RDF data model, descriptions as above can be naturally connected to the rest of the [[SDG knowledge organization system]] by shared identifiers of data series (e.g.: `http://data.un.org/kos/sdg/SG_HAZ_CMRMNTRL`) and additional mappings from the SDG ontology to the schema.org vocabulary that have been introduced. 
+Note, that as JSON-LD can be seen as merely a different serialization of the RDF data model, descriptions as above can be naturally connected to the rest of the [[SDG knowledge organization system]] by shared identifiers of data series (e.g.: `http://metadata.un.org/sdg/SG_HAZ_CMRMNTRL`) and additional mappings from the SDG ontology to the schema.org vocabulary that have been introduced. 
 
 The currently available set of dataset metadata descriptions is included in the file: 
 [sdg-dataset-metadata.jsonld](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-dataset-metadata.jsonld) (or in TTL [sdg-dataset-metadata.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-dataset-metadata.ttl)). Note that the version of series described in that way is older than the one used in SDG KOS. 
@@ -76,7 +76,7 @@ This object has been generated directly from the RDF graph using the following l
 
 ## DCAT example
 
-An analogical description can be achieved using the [DCAT vocabulary](https://www.w3.org/TR/vocab-dcat/), which is an alternative vocabulary claimed to be supported by the Google Dataset Search service for for facilitating discovery of datasets online. Below is the corresponding description of the series `http://data.un.org/kos/sdg/SG_HAZ_CMRMNTRL`:
+An analogical description can be achieved using the [DCAT vocabulary](https://www.w3.org/TR/vocab-dcat/), which is an alternative vocabulary claimed to be supported by the Google Dataset Search service for for facilitating discovery of datasets online. Below is the corresponding description of the series `http://metadata.un.org/sdg/SG_HAZ_CMRMNTRL`:
 
 ```
 {
@@ -89,7 +89,7 @@ An analogical description can be achieved using the [DCAT vocabulary](https://ww
     "locn":  "http://www.w3.org/ns/locn#",
     "geo":  "http://www.opengis.net/ont/geosparql#"
   },
-  "@id":"http://data.un.org/kos/sdg/SG_HAZ_CMRMNTRL",
+  "@id":"http://metadata.un.org/sdg/SG_HAZ_CMRMNTRL",
   "@type":"Dataset",
   "title":"Series SG_HAZ_CMRMNTRL: Compliance with the Montreal Protocol on hazardous waste and other chemicals.",
   "description":"Series SG_HAZ_CMRMNTRL (Indicator 12.4.1): Compliance with the Montreal Protocol on hazardous waste and other chemicals.",
@@ -257,7 +257,7 @@ Such HTML pages are currently published at: [`http://klarman.me/un-sdgs-pages/`]
 ```
   <script type="application/ld+json">
 {
-    "@id": "http://data.un.org/kos/sdg/SI_COV_VULN",
+    "@id": "http://metadata.un.org/sdg/SI_COV_VULN",
     "@type": "Dataset",
     "name": "Proportion of vulnerable population receiving social assistance cash benefit (%)",
     "description": "(Indicator: 1.3.1; Series: SI_COV_VULN) Proportion of vulnerable population receiving social assistance cash benefit (%)",
@@ -277,7 +277,7 @@ Such HTML pages are currently published at: [`http://klarman.me/un-sdgs-pages/`]
         "poverty"
     ],
     "creator": {
-        "@id": "http://data.un.org/kos/sdg/unsd",
+        "@id": "http://metadata.un.org/sdg/unsd",
         "@type": "Organization",
         "url": "https://unstats.un.org",
         "name": "United Nations Statistics Division Statistical Services Branch",
