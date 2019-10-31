@@ -1,4 +1,4 @@
-[Sustainable Development Links](http://sdg-links.org) (SDL) is a demo web app utilising linked data techniques and resources for connecting and discovering diverse types of SDG information resources. 
+[Sustainable Development Links](http://linkedsdg.org) (SDL) is a demo web app utilising linked data techniques and resources for connecting and discovering diverse types of SDG information resources. 
 
 The end-to-end information extraction and discovery pipeline implemented and supported in the SDL app comprises the following steps:
 
