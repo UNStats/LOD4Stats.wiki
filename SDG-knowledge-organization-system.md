@@ -14,11 +14,11 @@ To further increase the semantic interoperability of the SDG data, the SDG ontol
 * `sdgo:Indicator rdfs:subClassOf skos:Concept`
 * `sdgo:Series rdfs:subClassOf skos:Concept`
 * `sdgo:hasTarget rdfs:subPropertyOf skos:narrower`
-* `sdgo:hasIndicator rdfs:subClassOf skos:narrower`
-* `sdgo:hasSeries rdfs:subClassOf skos:narrower`
+* `sdgo:hasIndicator rdfs:subPropertyOf skos:narrower`
+* `sdgo:hasSeries rdfs:subPropertyOf skos:narrower`
 * `sdgo:isTargetOf rdfs:subPropertyOf skos:broader`
-* `sdgo:isIndicatorOf rdfs:subClassOf skos:broader`
-* `sdgo:isSeriesOf rdfs:subClassOf skos:broader`
+* `sdgo:isIndicatorOf rdfs:subPropertyOf skos:broader`
+* `sdgo:isSeriesOf rdfs:subPropertyOf skos:broader`
 
 The SDG taxonomy describes all _instance data_ of the goal-target-indicator-series hierarchy (i.e., all individual goals, targets, indicators & series). Further, it includes a selection of mappings to external vocabularies: 
 
