@@ -10,6 +10,6 @@
 - [[Dataset metadata description]]
 - [[SDG series as RDF Data Cubes]]
 - [[SDG data cube properties and codes schemes]]
-
+- [[Query endpoints]]
 
 
