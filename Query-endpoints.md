@@ -1,4 +1,4 @@
-Programmatic access to SDG resources is currently supported in the following locations and forms:
+Programmatic access to the SDG resources is currently supported in the following locations and forms:
 
 * via the [Dag Hammarskjöld Library](http://metadata.un.org/sdg/?lang=en) platform using resolvable SDG URIs
 * via [LinkedSDGs](http://linkedsddg.org) APIs. These include:
