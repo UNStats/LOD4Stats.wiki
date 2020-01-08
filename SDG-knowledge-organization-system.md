@@ -73,7 +73,17 @@ The following [JSON-LD](https://json-ld.org/spec/latest/json-ld/) object present
             "@id": "http://metadata.un.org/sdg/C010101"
         }
     ],
-    "skos:broader": [
+    "sdgo:isTargetOf": [
+        {
+            "@id": "http://metadata.un.org/sdg/1"
+        }
+    ],
+    "skos:narrower": [
+        {
+            "@id": "http://metadata.un.org/sdg/C010101"
+        }
+    ],
+    "skos:braoder": [
         {
             "@id": "http://metadata.un.org/sdg/1"
         }
