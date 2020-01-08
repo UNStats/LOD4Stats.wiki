@@ -123,14 +123,6 @@ The following [JSON-LD](https://json-ld.org/spec/latest/json-ld/) object present
 }
 ```
 
-## Access and querying
-
-The SDG knowledge resources can be accessed and queried using the following tools and services:
-
-1. via the VocBench3 knowledge editor available at http://sdg-links.org:1979/vocbench3 (user & password on request);
-2. via the GraphDB (RDF store) dashboard and the corresponding SPARQL endpoint available at http://sdg-links.org:7200 (user & password on request);
-3. via an open GraphQL and JSON-LD services (see: [[Query endpoints]]).
-
 ## skos:exactMatch mappings
 
 Some of the SDG entities are mapped to external resources representing the same concepts in other vocabularies (currently [SDGIO](https://www.ebi.ac.uk/ols/ontologies/sdgio) and [Wikidata](https://www.wikidata.org/)). The designated property for representing such mappings is `skos:exactMatch`. For example, the following are the mappings for all SDG goals:
@@ -174,7 +166,7 @@ Some of the SDG entities are mapped to external resources representing the same 
 
 The mappings are part of the KOS file: [sdg-kos-goals-targets-indicators.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-kos-goals-targets-indicators.ttl). 
 
-The presence of mappings allows for exploring/fetching additional data from external RDF graphs, following the fundamental concept of the linked open data. The following federated SPARQL query, executed over the UN-SDG SPARQL endpoint, associates each goal in the SDG KOS with the corresponding subject descriptions and images for those goals in Wikidata:
+The presence of mappings allows for exploring/fetching additional data from external RDF graphs, following the fundamental concept of the linked open data. The following federated SPARQL query associates each goal in the SDG KOS with the corresponding subject descriptions and images for those goals in Wikidata:
 
 ```
 PREFIX sdgo: <http://metadata.un.org/sdg/ontology#>
@@ -196,7 +188,6 @@ SELECT * WHERE {
     }
 }
 ```
-[Query shortcut](http://sdg-links.org:7200/sparql?name=&infer=false&sameAs=true&query=PREFIX+sdgo%3A+%3Chttp%3A%2F%2Fdata.un.org%2Fontology%2Fsdg%23%3E%0APREFIX+skos%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2004%2F02%2Fskos%2Fcore%23%3E%0APREFIX+dct%3A+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0APREFIX+rdfs%3A+%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0ASELECT+*+WHERE+%7B%0A%09++GRAPH+%3Chttp%3A%2F%2Fdata.un.org%2Fkos%2Fsdg%3E+%7B++%0A++++++++%3Fx+a+sdgo%3AGoal+.%0A++++++++%3Fx+skos%3AexactMatch+%3Fy+.%0A++++++++FILTER(CONTAINS(str(%3Fy)%2C+%22wikidata%22))%0A++++%7D%0A++++%0A++++SERVICE+%3Chttps%3A%2F%2Fquery.wikidata.org%2Fbigdata%2Fnamespace%2Fwdq%2Fsparql%3E+%7B%0A++++++++%3Fy+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fdirect%2FP921%3E+%3FwikiSubject+.%0A++++++++%3FwikiSubject+rdfs%3Alabel+%3Flab+.%0A++++++++FILTER+(lang(%3Flab)%3D%22en%22)%0A++++++++%3Fy+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fdirect%2FP18%3E+%3Fimage+.%0A++++%7D%0A%7D%0A)
 
 **Results**:
 
