@@ -52,7 +52,7 @@ The following [JSON-LD](https://json-ld.org/spec/latest/json-ld/) object present
         {
             "@value": "D’ici à 2030, éliminer complètement l’extrême pauvreté dans le monde entier (s’entend actuellement du fait de vivre avec moins de 1,25 dollar des États‑Unis par jour)",
             "@language": "fr"
-        },
+        }
     ],
     "skos:altLabel": [
         {
@@ -66,7 +66,7 @@ The following [JSON-LD](https://json-ld.org/spec/latest/json-ld/) object present
         {
             "@value": "Cible 1.1",
             "@language": "fr"
-        },
+        }
     ],
     "sdgo:hasIndicator": [
         {
