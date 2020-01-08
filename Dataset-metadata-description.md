@@ -70,8 +70,6 @@ Note, that as JSON-LD can be seen as merely a different serialization of the RDF
 The currently available set of dataset metadata descriptions is included in the file: 
 [sdg-dataset-metadata.jsonld](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-dataset-metadata.jsonld) (or in TTL [sdg-dataset-metadata.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-dataset-metadata.ttl)). Note that the version of series described in that way is older than the one used in SDG KOS. 
 
-This object has been generated directly from the RDF graph using the following live 
-[GraphQL query](http://sdg-links.org:8080/graphiql?query=%7B%0A%20%20Dataset_GET(limit%3A%2010)%20%7B%0A%20%20%20%20_id%0A%20%20%20%20_type%0A%20%20%20%20name%0A%20%20%20%20description%0A%20%20%20%20identifier%0A%20%20%20%20url%0A%20%20%20%20sameAs%0A%20%20%20%20keywords(lang%3A%20%22en%22)%0A%20%20%20%20creator%20%7B%0A%20%20%20%20%20%20_id%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20url%0A%20%20%20%20%20%20name%0A%20%20%20%20%20%20contactPoint%20%7B%0A%20%20%20%20%20%20%20%20_type%0A%20%20%20%20%20%20%20%20contactType%0A%20%20%20%20%20%20%20%20telephone%0A%20%20%20%20%20%20%20%20email%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%20%20includedInDataCatalog%20%7B%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20name%0A%20%20%20%20%20%20url%0A%20%20%20%20%7D%0A%20%20%20%20distribution%20%7B%0A%20%20%20%20%20%20_type%0A%20%20%20%20%20%20encodingFormat%0A%20%20%20%20%20%20contentUrl%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A) (see section: [[Query endpoints]]).
 
 
 ## DCAT example
