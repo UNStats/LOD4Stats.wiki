@@ -4,7 +4,7 @@
 
 # Contents
 
-- [[SDG knowledge organization system]]
+- [[SDG Knowledge Organization System]]
 - [[Query endpoints]]
 - [[Tagging information resources and linking content]]
 - [[LinkedSDGs demo application]]
