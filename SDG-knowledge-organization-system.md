@@ -1,4 +1,4 @@
-The SDG knowledge organization system consists of two parts:
+The SDG knowledge organization system is a linked data-based vocabulary describing Sustainable Development Goals hierarchy. It is published on [Dag Hammarskjöld Library metadata platform](http://metadata.un.org/sdg/about?lang=en) and consists of two parts:
 
 * SDG ontology: [sdgs-ontology.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdgs-ontology.ttl)
 * SDG taxonomy:  (i) [sdg-kos-goals-targets-indicators.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-kos-goals-targets-indicators.ttl); (ii) [sdg-kos-series-2019-Q2-G-01.ttl](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-kos-series-2019-Q2-G-01.ttl); 
@@ -7,7 +7,7 @@ The SDG ontology formalizes the basic _schema_ of the SDG goal-target-indicator-
 
 ![SDG ontology.](https://github.com/UNStats/LOD4Stats/raw/master/docs/ontology.png)
 
-To further increase the semantic interoperability of the SDG data, the SDG ontology is aligned with the [SKOS Core Vocabulary](http://www.w3.org/2004/02/skos/core) -- one of most broadly adopted, lightweight W3C standards, intended for representing taxonomies and thesauri. This alignment rests on the following set of sub-class and sub-property axioms:
+To further increase semantic interoperability, the SDG ontology is aligned with the [SKOS Core Vocabulary](http://www.w3.org/2004/02/skos/core) -- one of most broadly adopted, lightweight W3C standards, intended for representing taxonomies and thesauri. This alignment rests on the following set of sub-class and sub-property axioms:
 
 * `sdgo:Goal rdfs:subClassOf skos:Concept`
 * `sdgo:Target rdfs:subClassOf skos:Concept`
