@@ -179,3 +179,258 @@ Finally, each observation grouped within a specific slice contains the year of t
 <http://metadata.un.org/sdg/SP_DYN_ADKL/1/2014> sdmx-attribute:unitMeasure <http://metadata.un.org/sdg/codes/units/PER_1000_POP> .
 ```
 The complete representation of statistical data for the series release `2019.Q2.G.01` is included in the file [sdg-series-data-cubes.zip](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-series-data-cubes.zip).
+
+## Querying SDG statistical series data via GraphQL
+
+In order to ease access to the RDF representation of the SDG statistical series data, it has been also exposed via a GraphQL API, available via the following playground: http://linkedsdg.org:4000/graphql.
+
+Example query
+```
+{
+  JSON_LD_CONTEXT
+  DataSet(series: SL_DOM_TSPDCW) {
+    _id
+    _type
+    label
+    structure {
+      measure {
+        _id
+        _type
+        label
+      }
+      dimension {
+        _id
+        _type
+        label
+        notation
+        sdmxDSDcode
+      }
+    }
+    notation
+    slice(geoArea: _246, sex: [F, M], location: U) {
+      _id
+      _type
+      geoArea {
+        _id
+        notation
+        prefLabel
+        sdmxDSDcode
+      }
+      sex {
+        _id
+        notation
+        prefLabel
+        sdmxDSDcode
+      }
+      age {
+        _id
+        notation
+        prefLabel
+        sdmxDSDcode
+      }
+      location {
+        _id
+        notation
+        prefLabel
+        sdmxDSDcode
+      }
+      observation(year: [2000, 2010]) {
+        _id
+        _type
+        year
+        observedValue
+      }
+    }
+  }
+}
+```
+
+The API responds with usual JSON objects, which can be mapped back to RDF using a supplied JSON-LD context. For instance consider the following query:
+
+```
+{
+  JSON_LD_CONTEXT
+  DataSet(series: SL_DOM_TSPDCW) {
+    _id
+    _type
+    label
+    structure {
+      _id
+      _type
+      measure {
+        _id
+        _type
+        label
+      }
+      dimension {
+        _id
+        _type
+        label
+        notation
+        sdmxDSDcode
+      }
+    }
+  }
+}
+```
+
+The response is the JSON object:
+
+```
+{
+  "data": {
+    "JSON_LD_CONTEXT": "https://raw.githubusercontent.com/UNStats/LOD4Stats/master/sdg-data/sdg-series-data-cubes-context.jsonld",
+    "DataSet": {
+      "_id": "http://metadata.un.org/sdg/SL_DOM_TSPDCW",
+      "_type": "DataSet",
+      "label": "Proportion of time spent on unpaid care work, by sex, age and location (%)",
+      "structure": {
+        "_id": "http://metadata.un.org/sdg/SL_DOM_TSPDCW/dsd",
+        "_type": "DataStructureDefinition",
+        "measure": {
+          "_id": "http://purl.org/linked-data/sdmx/2009/measure#obsValue",
+          "_type": "MeasureProperty",
+          "label": "The value of the measured property at a particular period"
+        },
+        "dimension": [
+          {
+            "_id": "http://metadata.un.org/sdg/codes/geoArea",
+            "_type": "Code",
+            "label": "geographical area",
+            "notation": "geoArea",
+            "sdmxDSDcode": "REF_AREA"
+          },
+          {
+            "_id": "http://metadata.un.org/sdg/codes/location",
+            "_type": "Code",
+            "label": "location",
+            "notation": "location",
+            "sdmxDSDcode": "URBANISATION"
+          },
+          {
+            "_id": "http://metadata.un.org/sdg/codes/sex",
+            "_type": "Code",
+            "label": "sex",
+            "notation": "sex",
+            "sdmxDSDcode": "SEX"
+          },
+          {
+            "_id": "http://metadata.un.org/sdg/codes/age",
+            "_type": "Code",
+            "label": "age",
+            "notation": "age",
+            "sdmxDSDcode": "AGE"
+          },
+          {
+            "_id": "http://metadata.un.org/sdg/codes/year",
+            "_type": "Code",
+            "label": null,
+            "notation": "year",
+            "sdmxDSDcode": "TIME_PERIOD"
+          }
+        ]
+      }
+    }
+  }
+}
+```
+
+In order to transform the response into a valid JSON-LD object the following steps should be applied:
+
+1. The value of the `data` key should only be used.
+2. `JSON_LD_CONTEXT` key should be renamed to `@context`
+3. An additional key-value should be added to the root: `"@id": "@graph"`
+
+As a result we obtain the following object:
+```
+{
+    "@context": "https://raw.githubusercontent.com/UNStats/LOD4Stats/master/sdg-data/sdg-series-data-cubes-context.jsonld",
+    "@id": "@graph",
+    "DataSet": {
+        "_id": "http://metadata.un.org/sdg/SL_DOM_TSPDCW",
+        "_type": "DataSet",
+        "label": "Proportion of time spent on unpaid care work, by sex, age and location (%)",
+        "structure": {
+            "_id": "http://metadata.un.org/sdg/SL_DOM_TSPDCW/dsd",
+            "_type": "DataStructureDefinition",
+            "measure": {
+                "_id": "http://purl.org/linked-data/sdmx/2009/measure#obsValue",
+                "_type": "MeasureProperty",
+                "label": "The value of the measured property at a particular period"
+            },
+            "dimension": [
+                {
+                    "_id": "http://metadata.un.org/sdg/codes/geoArea",
+                    "_type": "Code",
+                    "label": "geographical area",
+                    "notation": "geoArea",
+                    "sdmxDSDcode": "REF_AREA"
+                },
+                {
+                    "_id": "http://metadata.un.org/sdg/codes/location",
+                    "_type": "Code",
+                    "label": "location",
+                    "notation": "location",
+                    "sdmxDSDcode": "URBANISATION"
+                },
+                {
+                    "_id": "http://metadata.un.org/sdg/codes/sex",
+                    "_type": "Code",
+                    "label": "sex",
+                    "notation": "sex",
+                    "sdmxDSDcode": "SEX"
+                },
+                {
+                    "_id": "http://metadata.un.org/sdg/codes/age",
+                    "_type": "Code",
+                    "label": "age",
+                    "notation": "age",
+                    "sdmxDSDcode": "AGE"
+                },
+                {
+                    "_id": "http://metadata.un.org/sdg/codes/year",
+                    "_type": "Code",
+                    "label": null,
+                    "notation": "year",
+                    "sdmxDSDcode": "TIME_PERIOD"
+                }
+            ]
+        }
+    }
+}
+```
+Which can be straightforwardly converted to the RDF N-Triples format using the [standard JSON-LD library](https://tinyurl.com/w5jqsdj), resulting in the following RDF graph:
+
+```
+<http://metadata.un.org/sdg/SL_DOM_TSPDCW/dsd> <http://purl.org/linked-data/cube#dimension> <http://metadata.un.org/sdg/codes/age> .
+<http://metadata.un.org/sdg/SL_DOM_TSPDCW/dsd> <http://purl.org/linked-data/cube#dimension> <http://metadata.un.org/sdg/codes/geoArea> .
+<http://metadata.un.org/sdg/SL_DOM_TSPDCW/dsd> <http://purl.org/linked-data/cube#dimension> <http://metadata.un.org/sdg/codes/location> .
+<http://metadata.un.org/sdg/SL_DOM_TSPDCW/dsd> <http://purl.org/linked-data/cube#dimension> <http://metadata.un.org/sdg/codes/sex> .
+<http://metadata.un.org/sdg/SL_DOM_TSPDCW/dsd> <http://purl.org/linked-data/cube#dimension> <http://metadata.un.org/sdg/codes/year> .
+<http://metadata.un.org/sdg/SL_DOM_TSPDCW/dsd> <http://purl.org/linked-data/cube#measure> <http://purl.org/linked-data/sdmx/2009/measure#obsValue> .
+<http://metadata.un.org/sdg/SL_DOM_TSPDCW/dsd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/linked-data/cube#DataStructureDefinition> .
+<http://metadata.un.org/sdg/SL_DOM_TSPDCW> <http://purl.org/linked-data/cube#structure> <http://metadata.un.org/sdg/SL_DOM_TSPDCW/dsd> .
+<http://metadata.un.org/sdg/SL_DOM_TSPDCW> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/linked-data/cube#DataSet> .
+<http://metadata.un.org/sdg/SL_DOM_TSPDCW> <http://www.w3.org/2000/01/rdf-schema#label> "Proportion of time spent on unpaid care work, by sex, age and location (%)" .
+<http://metadata.un.org/sdg/codes/age> <http://metadata.un.org/sdg/codes#sdmxDSDcode> "AGE" .
+<http://metadata.un.org/sdg/codes/age> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://metadata.un.org/sdg/codes/age> <http://www.w3.org/2000/01/rdf-schema#label> "age" .
+<http://metadata.un.org/sdg/codes/age> <http://www.w3.org/2004/02/skos/core#notation> "age" .
+<http://metadata.un.org/sdg/codes/geoArea> <http://metadata.un.org/sdg/codes#sdmxDSDcode> "REF_AREA" .
+<http://metadata.un.org/sdg/codes/geoArea> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://metadata.un.org/sdg/codes/geoArea> <http://www.w3.org/2000/01/rdf-schema#label> "geographical area" .
+<http://metadata.un.org/sdg/codes/geoArea> <http://www.w3.org/2004/02/skos/core#notation> "geoArea" .
+<http://metadata.un.org/sdg/codes/location> <http://metadata.un.org/sdg/codes#sdmxDSDcode> "URBANISATION" .
+<http://metadata.un.org/sdg/codes/location> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://metadata.un.org/sdg/codes/location> <http://www.w3.org/2000/01/rdf-schema#label> "location" .
+<http://metadata.un.org/sdg/codes/location> <http://www.w3.org/2004/02/skos/core#notation> "location" .
+<http://metadata.un.org/sdg/codes/sex> <http://metadata.un.org/sdg/codes#sdmxDSDcode> "SEX" .
+<http://metadata.un.org/sdg/codes/sex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://metadata.un.org/sdg/codes/sex> <http://www.w3.org/2000/01/rdf-schema#label> "sex" .
+<http://metadata.un.org/sdg/codes/sex> <http://www.w3.org/2004/02/skos/core#notation> "sex" .
+<http://metadata.un.org/sdg/codes/year> <http://metadata.un.org/sdg/codes#sdmxDSDcode> "TIME_PERIOD" .
+<http://metadata.un.org/sdg/codes/year> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://metadata.un.org/sdg/codes/year> <http://www.w3.org/2004/02/skos/core#notation> "year" .
+<http://purl.org/linked-data/sdmx/2009/measure#obsValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/linked-data/cube#MeasureProperty> .
+<http://purl.org/linked-data/sdmx/2009/measure#obsValue> <http://www.w3.org/2000/01/rdf-schema#label> "The value of the measured property at a particular period" .
+```
