@@ -180,6 +180,8 @@ Finally, each observation grouped within a specific slice contains the year of t
 ```
 The complete representation of statistical data for the series release `2019.Q2.G.01` is included in the file [sdg-series-data-cubes.zip](https://github.com/UNStats/LOD4Stats/blob/master/sdg-data/sdg-series-data-cubes.zip).
 
+The script for converting the original CSV files to RDF is available as part of [this repository](https://github.com/UNStats/LOD4Stats/tree/master/sdg-data-cubes-converter).
+
 ## Querying SDG statistical series data via GraphQL
 
 In order to ease access to the RDF representation of the SDG statistical series data, it has been also exposed via a GraphQL API, available via the following playground: http://linkedsdg.org:4000/graphql.
