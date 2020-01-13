@@ -324,7 +324,7 @@ The response is the JSON object:
           {
             "_id": "http://metadata.un.org/sdg/codes/year",
             "_type": "Code",
-            "label": null,
+            "label": "year,
             "notation": "year",
             "sdmxDSDcode": "TIME_PERIOD"
           }
@@ -390,7 +390,7 @@ As a result we obtain the following object:
                 {
                     "_id": "http://metadata.un.org/sdg/codes/year",
                     "_type": "Code",
-                    "label": null,
+                    "label": "year,
                     "notation": "year",
                     "sdmxDSDcode": "TIME_PERIOD"
                 }
@@ -430,6 +430,7 @@ Which can be straightforwardly converted to the RDF N-Triples format using the [
 <http://metadata.un.org/sdg/codes/sex> <http://www.w3.org/2004/02/skos/core#notation> "sex" .
 <http://metadata.un.org/sdg/codes/year> <http://metadata.un.org/sdg/codes#sdmxDSDcode> "TIME_PERIOD" .
 <http://metadata.un.org/sdg/codes/year> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://metadata.un.org/sdg/codes/year> <http://www.w3.org/2000/01/rdf-schema#label> "year" .
 <http://metadata.un.org/sdg/codes/year> <http://www.w3.org/2004/02/skos/core#notation> "year" .
 <http://purl.org/linked-data/sdmx/2009/measure#obsValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/linked-data/cube#MeasureProperty> .
 <http://purl.org/linked-data/sdmx/2009/measure#obsValue> <http://www.w3.org/2000/01/rdf-schema#label> "The value of the measured property at a particular period" .
