@@ -184,12 +184,11 @@ The script for converting the original CSV files to RDF is available as part of 
 
 ## Querying SDG statistical series data via GraphQL
 
-In order to ease access to the RDF representation of the SDG statistical series data, it has been also exposed via a GraphQL API, available via the following playground: http://linkedsdg.org:4000/graphql.
+In order to ease access to the RDF representation of the SDG statistical series data, the data has been also exposed via a GraphQL API, available via the following Apollo Server playground: http://linkedsdg.org:4000/graphql.
 
 Example query
 ```
 {
-  JSON_LD_CONTEXT
   DataSet(series: SL_DOM_TSPDCW) {
     _id
     _type
@@ -247,11 +246,16 @@ Example query
 }
 ```
 
-The API responds with usual JSON objects, which can be mapped back to RDF using a supplied JSON-LD context. For instance consider the following query:
+The API responds with usual JSON objects, which can be mapped back to RDF using a supplied JSON-LD context. This context can be engaged by adding the following accept header to the GraphQL request:
+```
+"Accept": "application/ld+json"
+```
+
+
+For instance consider the following query:
 
 ```
 {
-  JSON_LD_CONTEXT
   DataSet(series: SL_DOM_TSPDCW) {
     _id
     _type
@@ -276,7 +280,7 @@ The API responds with usual JSON objects, which can be mapped back to RDF using 
 }
 ```
 
-The response is the JSON object:
+The basic response (with the default header) is the JSON object:
 
 ```
 {
@@ -337,71 +341,72 @@ The response is the JSON object:
 }
 ```
 
-In order to transform the response into a valid JSON-LD object the following steps should be applied:
+However, when accompanied by the `application/ld+json` accept header it is extended with two JSON-LD-specific key-value pairs:
 
-1. The value of the `data` key should only be used.
-2. `JSON_LD_CONTEXT` key should be renamed to `@context`
-3. An additional key-value should be added to the root: `"@id": "@graph"`
+1. `"@context": "https://raw.githubusercontent.com/UNStats/LOD4Stats/master/sdg-data/sdg-series-data-cubes-context.jsonld"`
+2. `"@id": "@graph"`
 
-As a result we obtain the following object:
 ```
 {
-    "@context": "https://raw.githubusercontent.com/UNStats/LOD4Stats/master/sdg-data/sdg-series-data-cubes-context.jsonld",
-    "@id": "@graph",
-    "DataSet": {
-        "_id": "http://metadata.un.org/sdg/SL_DOM_TSPDCW",
-        "_type": "DataSet",
-        "label": "Proportion of time spent on unpaid care work, by sex, age and location (%)",
-        "structure": {
-            "_id": "http://metadata.un.org/sdg/SL_DOM_TSPDCW/dsd",
-            "_type": "DataStructureDefinition",
-            "measure": {
-                "_id": "http://purl.org/linked-data/sdmx/2009/measure#obsValue",
-                "_type": "MeasureProperty",
-                "label": "The value of the measured property at a particular period"
-            },
-            "dimension": [
-                {
-                    "_id": "http://metadata.un.org/sdg/codes/geoArea",
-                    "_type": "Code",
-                    "label": "geographical area",
-                    "notation": "geoArea",
-                    "sdmxDSDcode": "REF_AREA"
+    "data": {
+        "@context": "https://raw.githubusercontent.com/UNStats/LOD4Stats/master/sdg-data/sdg-series-data-cubes-context.jsonld",
+        "@id": "@graph",
+        "DataSet": {
+            "_id": "http://metadata.un.org/sdg/SL_DOM_TSPDCW",
+            "_type": "DataSet",
+            "label": "Proportion of time spent on unpaid care work, by sex, age and location (%)",
+            "structure": {
+                "_id": "http://metadata.un.org/sdg/SL_DOM_TSPDCW/dsd",
+                "_type": "DataStructureDefinition",
+                "measure": {
+                    "_id": "http://purl.org/linked-data/sdmx/2009/measure#obsValue",
+                    "_type": "MeasureProperty",
+                    "label": "The value of the measured property at a particular period"
                 },
-                {
-                    "_id": "http://metadata.un.org/sdg/codes/location",
-                    "_type": "Code",
-                    "label": "location",
-                    "notation": "location",
-                    "sdmxDSDcode": "URBANISATION"
-                },
-                {
-                    "_id": "http://metadata.un.org/sdg/codes/sex",
-                    "_type": "Code",
-                    "label": "sex",
-                    "notation": "sex",
-                    "sdmxDSDcode": "SEX"
-                },
-                {
-                    "_id": "http://metadata.un.org/sdg/codes/age",
-                    "_type": "Code",
-                    "label": "age",
-                    "notation": "age",
-                    "sdmxDSDcode": "AGE"
-                },
-                {
-                    "_id": "http://metadata.un.org/sdg/codes/year",
-                    "_type": "Code",
-                    "label": "year,
-                    "notation": "year",
-                    "sdmxDSDcode": "TIME_PERIOD"
-                }
-            ]
+                "dimension": [
+                    {
+                        "_id": "http://metadata.un.org/sdg/codes/geoArea",
+                        "_type": "Code",
+                        "label": "geographical area",
+                        "notation": "geoArea",
+                        "sdmxDSDcode": "REF_AREA"
+                    },
+                    {
+                        "_id": "http://metadata.un.org/sdg/codes/location",
+                        "_type": "Code",
+                        "label": "location",
+                        "notation": "location",
+                        "sdmxDSDcode": "URBANISATION"
+                    },
+                    {
+                        "_id": "http://metadata.un.org/sdg/codes/sex",
+                        "_type": "Code",
+                        "label": "sex",
+                        "notation": "sex",
+                        "sdmxDSDcode": "SEX"
+                    },
+                    {
+                        "_id": "http://metadata.un.org/sdg/codes/age",
+                        "_type": "Code",
+                        "label": "age",
+                        "notation": "age",
+                        "sdmxDSDcode": "AGE"
+                    },
+                    {
+                        "_id": "http://metadata.un.org/sdg/codes/year",
+                        "_type": "Code",
+                        "label": "year",
+                        "notation": "year",
+                        "sdmxDSDcode": "TIME_PERIOD"
+                    }
+                ]
+            }
         }
     }
 }
 ```
-Which can be straightforwardly converted to the RDF N-Triples format using the [standard JSON-LD library](https://tinyurl.com/w5jqsdj), resulting in the following RDF graph:
+
+Due to this extension the `data` part of the response object can be straightforwardly converted to the RDF N-Triples format using the [standard JSON-LD library](https://tinyurl.com/w5jqsdj), resulting in the following RDF graph:
 
 ```
 <http://metadata.un.org/sdg/SL_DOM_TSPDCW/dsd> <http://purl.org/linked-data/cube#dimension> <http://metadata.un.org/sdg/codes/age> .
